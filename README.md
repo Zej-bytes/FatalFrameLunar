@@ -1,6 +1,6 @@
 # Fatal Frame: Mask of the Lunar Eclipse — Mod Suite & Manager
 
-Non-destructive enhancement suite and native Windows toggle utility for the Steam x64 release of *Fatal Frame: Mask of the Lunar Eclipse* (`FATAL_FRAME_MOL.exe`).
+Non-destructive enhancement suite and native Windows toggle utility for the Steam x64 release of *Fatal Frame: Mask of the Lunar Eclipse* (`FATAL_FRAME_MOL.exe`).  Created with the assistance of Google Neon.
 
 ## Features
 - **Automatic Game Detection:** Locates your installation via Steam Registry keys, `libraryfolders.vdf` across all drives, and mounted-drive fallback scanning.
