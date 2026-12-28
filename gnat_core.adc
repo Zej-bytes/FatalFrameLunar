@@ -1,0 +1,12 @@
+--  Unit-local strict configuration pragmas for the pure SPARK core (lunar_core.gpr).
+--  Uses Restriction_Warnings (enforced as hard compile errors via -gnatwe in
+--  lunar_core.gpr) instead of partition-wide pragma Restrictions, so desktop
+--  partitions (lunar_ktgl.gpr, lunar_manager.gpr) linking against lunar_core.gpr
+--  can retain heap, exceptions, recursion, and Win32 tasking outside src/core.
+pragma Assertion_Policy (Check);
+pragma Overflow_Mode (General => Strict, Assertions => Eliminated);
+pragma Restriction_Warnings (No_Allocators);
+pragma Restriction_Warnings (No_Implicit_Heap_Allocations);
+pragma Restriction_Warnings (No_Exception_Handlers);
+pragma Restriction_Warnings (No_Recursion);
+pragma Restriction_Warnings (No_Tasking);

@@ -1,0 +1,4 @@
+--  Project-wide configuration pragmas (desktop-safe: no global Ravenscar/Jorvik
+--  profile so SPARK_Mode => Off DLL/Win32 layers retain full Win32/COM/tasking).
+pragma Assertion_Policy (Check);
+pragma Overflow_Mode (General => Strict, Assertions => Eliminated);

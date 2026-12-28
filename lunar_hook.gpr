@@ -1,0 +1,48 @@
+library project Lunar_Hook is
+   for Source_Dirs        use ("src/core", "src/hook");
+   for Object_Dir         use "obj/hook";
+   for Library_Dir        use "bin";
+   for Library_Name       use "lunar_dinput8";
+   for Library_Kind       use "dynamic";
+   for Library_Standalone use "encapsulated";
+   for Library_Interface  use
+     ("Lunar_Types",
+      "Lunar_Config",
+      "Lunar_AI_Core",
+      "Lunar_KTSR_Core",
+      "Lunar_FPS_Core",
+      "Lunar_Gyro_Core",
+      "Lunar_HDR_Core",
+      "Lunar_Telemetry_Core",
+      "Lunar_Warp_Core",
+      "Lunar_Win32_FFI",
+      "Lunar_Hook_State",
+      "Lunar_Telemetry",
+      "Lunar_Stbin_VFS",
+      "Lunar_DX11_Hook",
+      "Lunar_XAudio_Hook",
+      "Lunar_AI_Hook",
+      "Lunar_Extras_Hook",
+      "Lunar_Render_Hook",
+      "Lunar_Warp_Hook",
+      "Lunar_Gyro_Hook",
+      "Lunar_DInput8_Proxy");
+   for Library_Auto_Init  use "False";
+   for Create_Missing_Dirs use "True";
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa", "-O2", "-gnatp",
+         "-ffile-prefix-map=src=.", "-fdebug-prefix-map=src=.");
+      for Local_Configuration_Pragmas use "gnat.adc";
+   end Compiler;
+
+   package Library is
+      for Library_Options use
+        ("-Wl,-s",
+         "-Wl,--kill-at",
+         "-Wl,--exclude-all-symbols",
+         "src/hook/dinput8.def",
+         "-lkernel32", "-luser32", "-lole32", "-ld3d11", "-ldxgi");
+   end Library;
+end Lunar_Hook;

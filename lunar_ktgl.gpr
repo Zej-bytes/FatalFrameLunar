@@ -1,0 +1,22 @@
+with "lunar_core.gpr";
+
+project Lunar_KTGL is
+   for Source_Dirs use ("src/ktgl");
+   for Object_Dir  use "obj/ktgl";
+   for Exec_Dir    use "bin";
+   for Main        use ("lunar_ktgl_main.adb");
+   for Create_Missing_Dirs use "True";
+
+   package Builder is
+      for Executable ("lunar_ktgl_main.adb") use "lunar_ktgl";
+   end Builder;
+
+   package Compiler is
+      for Default_Switches ("Ada") use ("-gnat2022", "-gnatwa", "-O2");
+   end Compiler;
+
+   package Linker is
+      for Default_Switches ("Ada") use
+        ("-Wl,-s", "-static-libgcc", "-ladvapi32", "-lshell32");
+   end Linker;
+end Lunar_KTGL;

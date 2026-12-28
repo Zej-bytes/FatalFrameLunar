@@ -1,0 +1,68 @@
+# Build artifacts
+obj/
+bin/
+lib/
+gnatprove/
+*.o
+*.ali
+*.bexch
+*.lexch
+*.stderr
+*.stdout
+*.exe
+*.dll
+*.a
+*.so
+*.pdb
+*.map
+
+# Logs & telemetry
+logs/
+*.log
+*.csv
+*.jsonl
+*.trace
+*.trace64
+
+# Local mod output / dumps / captures / backups / configs
+mods/
+lunar_mods/
+captures/
+dumps/
+backups/
+*.rdc
+*.dmp
+*.mdmp
+*.hdmp
+*.bak
+*.ini
+
+# Handover reports, audit outputs, RE notes & local documents
+# (README.md, LICENSE, CHANGELOG.md, CONTRIBUTING.md remain tracked)
+audit_reports/
+reports/
+docs/
+notes/
+HANDOVER*.md
+*_REPORT.md
+*_AUDIT*.md
+*_NOTES.md
+*.sarif
+*.txt
+*.pdf
+*.doc
+*.docx
+*.rtf
+*.odt
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
