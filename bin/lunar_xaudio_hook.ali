@@ -1,0 +1,809 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U lunar_xaudio_hook%b	lunar_xaudio_hook.adb	1d4e735e NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_audio_dsp%s	lunar_audio_dsp.adb	lunar_audio_dsp.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_telemetry%s	lunar_telemetry.adb	lunar_telemetry.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.fat_flt%s	s-fatflt.ads		s-fatflt.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U lunar_xaudio_hook%s	lunar_xaudio_hook.ads	ce42ceb4 EE NE OO PK
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_audio_dsp.ads	20261227230312 28b15760 lunar_audio_dsp%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D lunar_xaudio_hook.ads	20261226214016 ce42ceb4 lunar_xaudio_hook%s
+D lunar_xaudio_hook.adb	20261227181928 68f6cad3 lunar_xaudio_hook%b
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-fatflt.ads		20260430083320 11beb392 system.fat_flt%s
+D s-fatgen.ads		20260430083320 d28c6cfe system.fat_gen%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imageu.ads		20260430083320 95851461 system.image_u%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-imguns.ads		20260430083320 34f2a7d6 system.img_uns%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_xaudio_hooks lunar_xaudio_hook 10 14 none]
+G c Z s b [sync_reactive_reverb lunar_xaudio_hook 14 14 none]
+G c Z b b [alloc_com_mem lunar_xaudio_hook 48 13 none]
+G c Z b b [waveformatexIP lunar_xaudio_hook 63 9 none]
+G c Z b b [Twchar_256BIP lunar_xaudio_hook 73 4 none]
+G c Z b b [xapo_registration_propertiesIP lunar_xaudio_hook 76 9 none]
+G c Z b b [xapo_lock_paramIP lunar_xaudio_hook 89 9 none]
+G c Z b b [xapo_process_bufferIP lunar_xaudio_hook 94 9 none]
+G c Z b b [xaudio2_effect_descriptorIP lunar_xaudio_hook 101 9 none]
+G c Z b b [xaudio2_effect_chainIP lunar_xaudio_hook 115 9 none]
+G c Z b b [Tstate_per_channelBIP lunar_xaudio_hook 130 4 none]
+G c Z b b [Tradio_state_per_channelBIP lunar_xaudio_hook 131 4 none]
+G c Z b b [Texciter_state_per_channelBIP lunar_xaudio_hook 132 4 none]
+G c Z b b [Txapo_vtable_arrayBIP lunar_xaudio_hook 133 4 none]
+G c Z b b [lunar_xapo_objectIP lunar_xaudio_hook 144 9 none]
+G c Z b b [equal_guid lunar_xaudio_hook 157 13 none]
+G c Z b b [xapo_queryinterface lunar_xaudio_hook 173 13 none]
+G c Z b b [xapo_addref lunar_xaudio_hook 179 13 none]
+G c Z b b [xapo_release lunar_xaudio_hook 182 13 none]
+G c Z b b [xapo_getregprops lunar_xaudio_hook 185 13 none]
+G c Z b b [xapo_isformatsupported lunar_xaudio_hook 190 13 none]
+G c Z b b [xapo_initialize lunar_xaudio_hook 197 13 none]
+G c Z b b [xapo_reset lunar_xaudio_hook 203 14 none]
+G c Z b b [xapo_lockforprocess lunar_xaudio_hook 206 13 none]
+G c Z b b [xapo_unlockforprocess lunar_xaudio_hook 214 14 none]
+G c Z b b [xapo_process lunar_xaudio_hook 217 14 none]
+G c Z b b [xapo_calcframes lunar_xaudio_hook 226 13 none]
+G c Z b b [float_to_unit_q24 lunar_xaudio_hook 383 13 none]
+G c Z b b [unit_q24_to_float lunar_xaudio_hook 396 13 none]
+G c Z b b [to_xa2create lunar_xaudio_hook 739 13 none]
+G c Z b b [to_createsv lunar_xaudio_hook 740 13 none]
+G c Z b b [to_setfilter lunar_xaudio_hook 741 13 none]
+G c Z b b [to_createsm lunar_xaudio_hook 742 13 none]
+G c Z b b [to_createmv lunar_xaudio_hook 743 13 none]
+G c Z b b [to_getdetails lunar_xaudio_hook 744 13 none]
+G c Z b b [to_setchain lunar_xaudio_hook 745 13 none]
+G c Z b b [to_seteffparm lunar_xaudio_hook 746 13 none]
+G c Z b b [xaudio2_filter_parametersIP lunar_xaudio_hook 648 9 none]
+G c Z b b [xaudio2_voice_detailsIP lunar_xaudio_hook 710 9 none]
+G c Z b b [get_vt lunar_xaudio_hook 748 13 none]
+G c Z b b [apply_reverb_scaling lunar_xaudio_hook 756 13 none]
+G c Z b b [hooked_seteffectparameters lunar_xaudio_hook 913 13 none]
+G c Z b b [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none]
+G c Z b b [hooked_createsourcevoice lunar_xaudio_hook 946 13 none]
+G c Z b b [hooked_createsubmixvoice lunar_xaudio_hook 1002 13 none]
+G c Z b b [hooked_master_seteffectchain lunar_xaudio_hook 1045 13 none]
+G c Z b b [hooked_createmasteringvoice lunar_xaudio_hook 1078 13 none]
+G c Z b b [hooked_xaudio2create lunar_xaudio_hook 1191 13 none]
+G r c none [install_xaudio_hooks lunar_xaudio_hook 10 14 none] [hook_iat_by_ordinal lunar_win32_ffi 257 13 none]
+G r c none [install_xaudio_hooks lunar_xaudio_hook 10 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r s mod_config [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [mod_configIP lunar_config 12 9 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [classify_room_acoustics lunar_audio_dsp 126 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [compute_ghost_tension lunar_audio_dsp 131 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [read_u32_le lunar_types 119 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [compute_reactive_reverb_scales lunar_audio_dsp 151 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [scale_reverb lunar_audio_dsp 88 13 none]
+G r c none [sync_reactive_reverb lunar_xaudio_hook 14 14 none] [write_u32_le lunar_types 135 14 none]
+G r c none [alloc_com_mem lunar_xaudio_hook 48 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [alloc_com_mem lunar_xaudio_hook 48 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r s biquad_state [Tstate_per_channelBIP lunar_xaudio_hook 130 4 none] [biquad_stateIP lunar_audio_dsp 33 9 none]
+G r s spirit_radio_state [Tradio_state_per_channelBIP lunar_xaudio_hook 131 4 none] [spirit_radio_stateIP lunar_audio_dsp 96 9 none]
+G r s exciter_state [Texciter_state_per_channelBIP lunar_xaudio_hook 132 4 none] [exciter_stateIP lunar_audio_dsp 235 9 none]
+G r c none [xapo_getregprops lunar_xaudio_hook 185 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [xapo_getregprops lunar_xaudio_hook 185 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [compute_ghost_tension lunar_audio_dsp 131 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [slew_tension lunar_audio_dsp 138 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [compute_reactive_sub_bass_gain lunar_audio_dsp 145 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [design_low_shelf lunar_audio_dsp 50 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [classify_room_acoustics lunar_audio_dsp 126 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [compute_fdn_reverb_params lunar_audio_dsp 210 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [compute_reactive_crossfeed lunar_audio_dsp 161 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [process_low_shelf_sample lunar_audio_dsp 69 14 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [process_exciter_sample lunar_audio_dsp 243 14 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [process_fdn_reverb_stereo lunar_audio_dsp 220 14 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [process_spirit_radio_sample lunar_audio_dsp 104 14 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [blend_spirit_radio_sample lunar_audio_dsp 167 13 none]
+G r c none [xapo_process lunar_xaudio_hook 217 14 none] [process_binaural_crossfeed lunar_audio_dsp 78 14 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [read_u32_le lunar_types 119 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [classify_room_acoustics lunar_audio_dsp 126 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [compute_ghost_tension lunar_audio_dsp 131 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [compute_reactive_reverb_scales lunar_audio_dsp 151 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [scale_reverb lunar_audio_dsp 88 13 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [write_u32_le lunar_types 135 14 none]
+G r c none [apply_reverb_scaling lunar_xaudio_hook 756 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [read_u32_le lunar_types 119 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [classify_room_acoustics lunar_audio_dsp 126 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [compute_ghost_tension lunar_audio_dsp 131 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [compute_reactive_reverb_scales lunar_audio_dsp 151 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [scale_reverb lunar_audio_dsp 88 13 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [write_u32_le lunar_types 135 14 none]
+G r c none [hooked_seteffectparameters lunar_xaudio_hook 913 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [read_u32_le lunar_types 119 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [classify_room_acoustics lunar_audio_dsp 126 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [compute_ghost_tension lunar_audio_dsp 131 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [compute_reactive_reverb_scales lunar_audio_dsp 151 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [scale_reverb lunar_audio_dsp 88 13 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [write_u32_le lunar_types 135 14 none]
+G r c none [hooked_submix_seteffectparameters lunar_xaudio_hook 929 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createsourcevoice lunar_xaudio_hook 946 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createsourcevoice lunar_xaudio_hook 946 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createsubmixvoice lunar_xaudio_hook 1002 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_createsubmixvoice lunar_xaudio_hook 1002 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_master_seteffectchain lunar_xaudio_hook 1045 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createmasteringvoice lunar_xaudio_hook 1078 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createmasteringvoice lunar_xaudio_hook 1078 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createmasteringvoice lunar_xaudio_hook 1078 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_xaudio2create lunar_xaudio_hook 1191 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_xaudio2create lunar_xaudio_hook 1191 13 none] [log_line lunar_hook_state 35 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 13|3r6 49r32 739r34 740r34 741r34 742r34 743r34 744r34 745r34
+. 746r34 770r40 771r40
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 13|3w10 49r36 739r38 740r38 741r38 742r38 743r38
+. 744r38 745r38 746r38 770r44 771r44
+X 3 interfac.ads
+47K9*Interfaces 247e15 13|4w6 4r35 5r6 5r35 383r36 396r56 397r7 467r50 554r45
+. 556r45 650r21 651r21 659r20 770r79 771r66 772r30 773r30 820r44 821r24 822r44
+. 823r24 951r20 962r20
+65I9*Integer_32<integer>
+68I9*Integer_64<long_long_integer> 13|392r30
+81M9*Unsigned_8
+84M9*Unsigned_16 13|64r25 65r25 68r25 69r25 70r25 73r42
+92M9*Unsigned_32 13|21r34 66r25 67r25 80r30 81r30 82r30 83r30 84r30 85r30
+. 86r30 91r23 96r25 97r25 104r24 116r28 141r26 142r26 146r26 147r26 148r26
+. 179r66 182r67 200r14 208r17 210r17 219r17 221r17 228r16 228r36 251r66 257r67
+. 326r14 351r17 353r17 360r27 360r42 361r27 401r17 403r17 613r16 613r36 647r39
+. 649r21 658r20 667r16 671r19 672r19 677r20 678r20 679r20 680r20 687r20 688r20
+. 689r20 692r20 704r18 706r18 707r18 711r25 712r25 713r25 714r25 725r30 733r30
+. 759r18 761r18 762r18 770r66 771r88 858r22 859r22 866r13 867r15 915r18 917r18
+. 918r18 923r18 925r18 926r18 931r18 933r18 934r18 939r18 941r18 942r18 950r20
+. 961r20 972r29 1005r20 1006r20 1007r20 1008r20 1016r20 1017r20 1018r20 1019r20
+. 1081r20 1082r20 1083r20 1086r20 1092r20 1093r20 1094r20 1097r20 1100r14
+. 1101r14 1138r25 1172r31 1173r31 1193r19 1194r19 1199r19 1200r19
+95M9*Unsigned_64 13|139r26 735r30 850r22
+X 4 i-c.ads
+33K20*C 605e17 13|5w17 5r46 383r47 396r67 397r18 467r61 554r56 556r56 650r32
+. 651r32 659r31 770r90 771r77 772r41 773r41 820r55 821r35 822r55 823r35 951r31
+. 962r31
+92M9*size_t 13|45r54 48r35 270r27
+101F9*C_float<float> 13|383r49 396r69 397r20 467r63 554r58 556r58 650r34
+. 651r34 659r33 770r92 771r79 772r43 773r43 820r57 821r37 822r57 823r37 951r33
+. 962r33
+109E9*char<character> 13|30r17 30r36 30r55 30r74 31r17 31r36 31r55 31r74
+. 36r17 36r36 36r55 36r74 37r17 37r36 37r55 37r74 42r17 42r36 42r55 42r74
+. 43r17 43r36 43r55 43r74
+124A9*char_array(109E9)<92M9>
+146V13*To_C{124A9} 13|50s52 56s37
+X 5 lunar_audio_dsp.ads
+6K9*Lunar_Audio_DSP 253e20 13|10w6 10r35
+10I9*Fixed_Sample<integer>
+11I12*Unit_Sample{10I9} 13|383r65 392r17 396r36 516r42 517r33 530r45 531r36
+. 543r39 544r39 545r37 577r44 578r35 579r35 594r39 595r39 596r37
+14N4*Q24_One 13|388r17 390r18 392r61 397r48
+17R9*Biquad_Coeffs 23e14 13|466r24
+33R9*Biquad_State 36e14 13|130r68
+34i7*Z1{10I9} 13|150m59 335m34 641m39
+35i7*Z2{10I9} 13|150m68 335m43 641m48
+39I12*Reverb_Wet_Dry_Tenths{natural} 13|816r46
+40I12*Reverb_Decay_Millis{positive} 13|817r46
+42R9*Scaled_Reverb_Params 45e14 13|814r44
+43i7*Wet_Dry_Tenths{39I12} 13|821r60
+44i7*Decay_Millis{40I12} 13|823r60
+48I12*Audio_Sample_Rate_Hz{positive} 13|441r33 443r18
+50V13*Design_Low_Shelf{17R9} 13|482s23
+69U14*Process_Low_Shelf_Sample 13|519s25
+78U14*Process_Binaural_Crossfeed 13|598s22
+88V13*Scale_Reverb{42R9} 13|815s24
+89i7 Base_Wet_Tenths{39I12} 13|816r27
+90i7 Base_Decay_Ms{40I12} 13|817r27
+91i7 Wet_Scale_Pct{10|25I12} 13|818r27
+92i7 Decay_Scale_Pct{10|25I12} 13|819r27
+96R9*Spirit_Radio_State 100e14 13|131r74
+97i7*Prev_In{11I12} 13|152m21 336m40 642m39
+98i7*HP_Out{10I9} 13|152m35 336m54 642m53
+99i7*LP_Out{10I9} 13|152m48 336m67 642m66
+104U14*Process_Spirit_Radio_Sample 13|581s25
+112I12*Tension_Level{natural} 13|149r26 451r33 460r24 797r44 886r29
+114E9*Acoustic_Room_Class 118e29 13|736r30 795r44 885r29
+115n7*Acoustic_Normal{114E9} 13|736r57
+120R9*Reactive_Reverb_Scales 123e14 13|804r44
+121i7*Wet_Scale_Pct{10|25I12} 13|813m31 818r57 832r63
+122i7*Decay_Scale_Pct{10|25I12} 13|813m60 819r57 833r63
+126V13*Classify_Room_Acoustics{114E9} 13|488s32 796s24 885s52
+131V13*Compute_Ghost_Tension{112I12} 13|453s18 801s30 888s18
+138V13*Slew_Tension{112I12} 13|475s35
+145V13*Compute_Reactive_Sub_Bass_Gain{10|31I12} 13|478s18
+151V13*Compute_Reactive_Reverb_Scales{120R9} 13|806s30
+152i7 Base_Wet{10|25I12} 13|807r33
+153i7 Base_Decay{10|25I12} 13|808r33
+154e7 Room_Class{114E9} 13|809r33
+155b7 Enable_Room{boolean} 13|810r33
+156i7 Tension{112I12} 13|811r33
+157b7 Enable_Ghost{boolean} 13|812r33
+161V13*Compute_Reactive_Crossfeed{10|26I12} 13|506s18
+167V13*Blend_Spirit_Radio_Sample{11I12} 13|585s37
+180A9*FDN_Buf_0(11I12)<integer>
+181A9*FDN_Buf_1(11I12)<integer>
+182A9*FDN_Buf_2(11I12)<integer>
+183A9*FDN_Buf_3(11I12)<integer>
+185R9*FDN_Reverb_State 198e14 13|136r18
+186a7*D0{180A9} 13|339m19
+187a7*D1{181A9} 13|340m19
+188a7*D2{182A9} 13|341m19
+189a7*D3{183A9} 13|342m19
+194i7*LP0{10I9} 13|343m19
+195i7*LP1{10I9} 13|344m19
+196i7*LP2{10I9} 13|345m19
+197i7*LP3{10I9} 13|346m19
+202I12*FDN_Wet_Q10{natural}
+204R9*FDN_Reverb_Params 208e14 13|464r24
+207i7*Wet_Q10{202I12} 13|495r32
+210V13*Compute_FDN_Reverb_Params{204R9} 13|487s23
+211e7 Room_Class{114E9} 13|488r13
+212b7 Enable_Room{boolean} 13|489r13
+213i7 Tension{112I12} 13|490r13
+214b7 Enable_Ghost{boolean} 13|491r13
+215b7 Enable_Reverb{boolean} 13|492r13
+216i7 Wet_Scale_Pct{10|25I12} 13|493r13
+217i7 Decay_Scale_Pct{10|25I12} 13|494r13
+220U14*Process_FDN_Reverb_Stereo 13|547s22
+235R9*Exciter_State 241e14 13|132r76
+236i7*Prev_In{11I12} 13|154m21 338m21 644m21
+237i7*HP_In{10I9} 13|154m35 338m35 644m35
+238i7*Prev_HP{10I9} 13|154m47 338m47 644m47
+239i7*Prev_Shape{10I9} 13|154m61 338m61 644m61
+240i7*DC_Block{10I9} 13|154m78 338m78 644m78
+243U14*Process_Exciter_Sample 13|533s28
+X 6 lunar_config.ads
+6K9*Lunar_Config 171e17 13|9w6 9r35
+12R9*Mod_Config 133e14 13|408r22 764r22 851r13 967r29 1099r23
+52e7*Spatial_Mode{10|79E9} 13|430r22 592r23 1104r16
+53i7*Binaural_Crossfeed_Pct{10|26I12} 13|506r50 507r22
+56b7*Enable_Reverb_Tuning{boolean} 13|428r26 492r36 787r23 792r32 794r32
+. 860r30
+57i7*Reverb_Wet_Scale_Pct{10|25I12} 13|493r36 792r62
+58i7*Reverb_Decay_Scale_Pct{10|25I12} 13|494r36 794r62
+59b7*Enable_Sub_Bass_Boost{boolean} 13|427r19 457r20
+60i7*Sub_Bass_Freq{10|30I12} 13|482r45
+61i7*Sub_Bass_Gain_Tenths{10|31I12} 13|457r51 863r56
+64b7*Enable_Reactive_Audio{boolean} 13|432r26 448r16 450r16 787r56 798r32
+. 805r32 879r18
+65b7*Enable_Room_Acoustics{boolean} 13|450r51 810r53 860r63
+66b7*Enable_Ghost_Audio_Scale{boolean} 13|448r51 799r40 812r53 887r20
+67i7*Reactive_Audio_Pct{10|46I12} 13|454r66 802r78 889r66
+70e7*Audio_Rate_Mode{10|85E9} 13|1113r14
+71b7*Enable_Audio_Exciter{boolean} 13|429r26 463r16 862r30
+72i7*Audio_Exciter_Pct{10|26I12} 13|463r50 534r60 862r75
+104e7*Spirit_Radio_Mode{10|64E9} 13|431r22 497r17 969r13
+X 7 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40e21 13|12w6 12r35
+11R9*Live_Horror_Audio_Context 16e14 13|445r33 789r44 884r29
+12m7*Room_ID{3|92M9} 13|488r61 796r53 885r81
+13i7*Nearest_Dist_Cm{natural} 13|454r25 802r37 889r25
+14b7*Any_Blossoming{boolean} 13|454r46 802r58 889r46
+15b7*Ghost_Active{boolean} 13|452r38 800r40 887r58
+21V13*Current_Config{6|12R9} 13|408s36 764s36 856s17 878s14 967s43 1099s37
+33V13*Read_Live_Horror_Audio_Context{11R9} 13|446s12 790s24 884s58
+35U14*Log_Line 13|831s25 857s10 991s16 1037s16 1067s13 1121s10 1128s10 1171s19
+. 1182s19 1213s16 1220s16 1227s16 1239s10 1241s10
+X 8 lunar_telemetry.ads
+8K9*Lunar_Telemetry 49e20 13|13w6 13r35
+15V13*Is_AB_Bypass_Active{boolean} 13|423s10
+42U14*Record_Patch_Status 13|864s10
+X 10 lunar_types.ads
+5K9*Lunar_Types 145e16 13|8w6 8r35
+21A9*Byte_Array(3|81M9)<integer> 13|734r30 768r28 769r20 898r33
+25I12*Percent_Range{natural} 13|791r44 793r44
+26I12*Small_Percent{natural} 13|459r24
+30I12*Sub_Bass_Freq_Hz{positive}
+31I12*Sub_Bass_Gain_Tenth_dB{natural} 13|456r33 458r24
+46I12*Reactive_Audio_Range{natural}
+66n7*Radio_Voices_Wii_Remote{64E9} 13|969r33
+67n7*Radio_Full_Telephone{64E9} 13|431r43 497r37
+80n7*Spatial_Vanilla{79E9} 13|1109r15
+81n7*Spatial_Force_5_1{79E9} 13|1105r15
+82n7*Spatial_Force_7_1{79E9} 13|1107r15
+83n7*Spatial_Binaural{79E9} 13|430r38 592r38 1109r33
+87n7*Audio_Rate_HiRes_96k{85E9} 13|1113r32
+119V13*Read_U32_LE{3|92M9} 13|772s66 773s66
+135U14*Write_U32_LE 13|825s22 826s22
+X 11 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 275e20 13|11w6 11r35
+11M9*Win_HModule<3|95M9> 13|50r23
+14I9*Win_BOOL<3|65I9> 13|103r24 223r17 405r17
+15I9*Win_HRESULT<3|65I9> 13|22r34 23r34 24r34 25r41 176r37 187r37 194r39
+. 200r34 211r33 234r37 267r37 304r39 326r34 354r33 662r36 667r36 672r39 682r36
+. 692r40 700r51 707r38 762r38 899r34 918r38 926r38 934r38 942r38 954r36 965r36
+. 974r29 984r19 1010r36 1021r36 1023r21 1047r51 1052r51 1086r40 1097r40 1102r14
+. 1166r24 1182r69 1194r39 1200r39 1202r21
+19m4*Null_Module{11M9} 13|53r17
+29R9*GUID 35e6 13|28r28 34r25 40r37 77r30 157r42 163r14
+30m7*Data1{3|92M9} 13|29m7 35m7 41m7 165r19 165r29
+31m7*Data2{3|84M9} 13|29m31 35m31 41m31 166r23 166r33
+32m7*Data3{3|84M9} 13|29m50 35m50 41m50 167r23 167r33
+33a7*Data4{4|124A9} 13|30m7 36m7 42m7 168r23 168r33
+41V13*LoadLibraryA{11M9} 13|50s38
+47V13*GetProcAddress{14|67M9} 13|56s15
+102V13*GetTickCount64{3|95M9} 13|850s37
+257V13*Hook_IAT_By_Ordinal{boolean} 13|1237s10
+264V13*Hook_VTable_Slot{boolean} 13|1033s24 1150s24 1176s30 1209s24 1216s24
+. 1223s24
+X 12 lunar_xaudio_hook.ads
+3K9*Lunar_XAudio_Hook 16l5 16e22 13|15b14 1245l5 1245t22
+10U14*Install_XAudio_Hooks 13|1234b14 1243l8 1243t28
+14U14*Sync_Reactive_Reverb 13|849b14 911l8 911t28
+X 13 lunar_xaudio_hook.adb
+21m4 XAPO_BUFFER_VALID{3|92M9} 413r32
+22i4 E_NOINTERFACE{11|15I9} 248r14
+23i4 E_POINTER{11|15I9} 238r17 274r17
+24i4 E_OUTOFMEMORY{11|15I9} 279r17
+25i4 XAPO_E_FORMAT_UNSUPPORTED{11|15I9} 314r20 317r20
+28r4 IID_IUnknown{11|29R9} 242r28
+34r4 IID_IXAPO{11|29R9} 242r68
+40r4 CLSID_LunarMasterXAPO{11|29R9} 284r40
+45P9 CoTaskMemAlloc_Fn(14|67M9) 45>47 49r67
+45m47 Size{4|92M9}
+48V13 Alloc_COM_Mem{14|67M9} 48b13 48>28 61l8 61t21 276s14
+48m28 Size{4|92M9} 60r31
+49V16 To_Alloc[2|23]{45P9} 60s14
+50m7 HMod{11|11M9} 53r10 56r31
+51m7 Fn_A{14|67M9} 56m7 57r10 60r24
+63R9 WAVEFORMATEX 71e15 90r39 192r32 193r32 302r32 303r32 657r36 949r36 960r36
+64m7*wFormatTag{3|84M9}
+65m7*nChannels{3|84M9} 313r18 313r45 360r71 971r28
+66m7*nSamplesPerSec{3|92M9} 361r58
+67m7*nAvgBytesPerSec{3|92M9}
+68m7*nBlockAlign{3|84M9}
+69m7*wBitsPerSample{3|84M9} 316r18
+70m7*cbSize{3|84M9}
+73A9 WChar_256(3|84M9)<integer> 78r30 79r30
+76R9 XAPO_REGISTRATION_PROPERTIES 87e15 270r37 282r18
+77r7*clsid{11|29R9} 284m16
+78a7*FriendlyName{73A9} 285m16
+79a7*CopyrightInfo{73A9} 286m16
+80m7*MajorVersion{3|92M9} 287m16
+81m7*MinorVersion{3|92M9} 288m16
+82m7*Flags{3|92M9} 290m16
+83m7*MinInputBufferCount{3|92M9} 291m16
+84m7*MaxInputBufferCount{3|92M9} 292m16
+85m7*MinOutputBufferCount{3|92M9} 293m16
+86m7*MaxOutputBufferCount{3|92M9} 294m16
+89R9 XAPO_LOCK_PARAM 92e15 209r33 352r33
+90p7*pFormat(63R9) 358r62 360r63 361r50
+91m7*MaxFrameCount{3|92M9}
+94R9 XAPO_PROCESS_BUFFER 98e15 220r24 222r24 402r24 404r24
+95m7*pBuffer{14|67M9} 414r24 468r43
+96m7*BufferFlags{3|92M9} 413r17
+97m7*ValidFrameCount{3|92M9} 415r24 439r60
+101R9 XAUDIO2_EFFECT_DESCRIPTOR 105e15 107r8 112r8 1059r28 1159r32
+102m7*pEffect{14|67M9} 108r7 1060m16 1160m19
+103i7*InitialState{11|14I9} 109r7 1061m16 1161m19
+104m7*OutputChannels{3|92M9} 110r7 1062m16 1162m19
+115R9 XAUDIO2_EFFECT_CHAIN 118e15 120r8 124r8 125r8 700r22 1047r22 1052r22
+. 1063r28 1163r32
+116m7*EffectCount{3|92M9} 121r7 1056r46 1064m16 1164m19
+117m7*pEffectDescriptors{14|67M9} 122r7 1065m16 1165m19
+129N4 Max_XAPO_Channels 130r42 131r48 132r50 313r57 363r39 470r51 1142r77
+130A9 State_Per_Channel(5|33R9)<integer> 150r26
+131A9 Radio_State_Per_Channel(5|96R9)<integer> 151r26
+132A9 Exciter_State_Per_Channel(5|235R9)<integer> 153r26
+133A9 XAPO_VTable_Array(14|67M9)<integer> 145r33 620r28
+136r4 G_FDN_State{5|185R9} 339m7 340m7 341m7 342m7 343m7 344m7 345m7 346m7
+. 548m25 548r25
+139m4 G_XAPO_Live_Calls{3|95M9} 420m7 420r28 854r42
+140b4 G_XAPO_Logged_Live{boolean} 854r14 855m10
+141m4 G_XAPO_Lock_Rate{3|92M9} 369m16 858r41 866r32
+142m4 G_XAPO_Lock_Ch{3|92M9} 365m16 859r41 867r34
+144R9 Lunar_XAPO_Object 155e15 174r21 179r40 182r41 186r21 191r23 198r21
+. 203r40 207r24 214r51 218r24 227r23 232r21 251r40 257r41 266r21 301r23 324r21
+. 333r40 350r24 377r51 400r24 612r23 635r28
+145p7*VTable(133A9) 636m7
+146m7*RefCount{3|92M9} 243m15 243r32 253m12 253r29 254r19 259r15 260m15 260r32
+. 262r19 637m7
+147m7*Channels{3|92M9} 364m21 438r58 638m7
+148m7*Sample_Rate{3|92M9} 368m21 442r21 442r57 443r45 639m7
+149i7*Smoothed_Tension{5|112I12} 475m15 475r54 478r66 490r37 499r39 501r33
+. 506r79 640m7
+150a7*States{130A9} 335m12 519m64 641m7
+151a7*Radio_States{131A9} 336m12 581m59 642m7
+153a7*Exciter_States{132A9} 337m12 534m36 643m7
+157V13 Equal_GUID{boolean} 157b13 157>25 157>38 170l8 170t18 242s10 242s50
+157m25 A{14|67M9} 159r10 163r43
+157r38 B{11|29R9} 165r27 166r31 167r31 168r31
+163r10 G{11|29R9} 165r17 166r21 167r21 168r21
+173V13 XAPO_QueryInterface{11|15I9} 174^7 175>7 176^7 231b13 249l8 249t27
+. 621r13
+174p7 This(144R9) 232b7 243r10 243r27 244r22
+175m7 RIID{14|67M9} 233b7 242r22 242r62
+176p7 OutP(14|67M9) 234b7 237r10 244r10 247r7
+179V13 XAPO_AddRef{3|92M9} 179^26 251b13 255l8 255t19 622r13
+179p26 This(144R9) 251b26 253r7 253r24 254r14
+182V13 XAPO_Release{3|92M9} 182^27 257b13 263l8 263t20 623r13
+182p27 This(144R9) 257b27 259r10 260r10 260r27 262r14
+185V13 XAPO_GetRegProps{11|15I9} 186^7 187^7 265b13 298l8 298t24 624r13
+186p7 This(144R9) 266b7 269r28
+187p7 OutP(14|67M9) 267b7 273r10 278r10 296r7
+190V13 XAPO_IsFormatSupported{11|15I9} 191^7 192^7 193^7 194^7 300b13 321l8
+. 321t30 625r13 626r13
+191p7 This(144R9) 301b7 306r28
+192p7 FmtA(63R9) 302b7 306r34
+193p7 FmtB(63R9) 303b7 311r10 313r13 313r40 316r13
+194p7 OutFmt(14|67M9) 304b7 308r10 309r10
+197V13 XAPO_Initialize{11|15I9} 198^7 199>7 200>7 323b13 331l8 331t23 627r13
+198p7 This(144R9) 324b7 328r28
+199m7 Data{14|67M9} 325b7 328r34
+200m7 Size{3|92M9} 326b7 328r40
+203U14 XAPO_Reset 203^26 333b14 347l8 347t18 373s7 628r13
+203p26 This(144R9) 333b26 335r7 336r7 337r7
+206V13 XAPO_LockForProcess{11|15I9} 207^7 208>7 209^7 210>7 211>7 349b13
+. 375l8 375t27 629r13
+207p7 This(144R9) 350b7 364r16 368r16 373r19
+208m7 InCnt{3|92M9} 351b7 358r10
+209p7 InParms(89R9) 352b7 358r29 358r54 360r55 361r42
+210m7 OutCnt{3|92M9} 353b7 356r28
+211m7 OutPrms{14|67M9} 354b7 356r36
+214U14 XAPO_UnlockForProcess 214^37 377b14 381l8 381t29 630r13
+214p37 This(144R9) 377b37 378r28
+217U14 XAPO_Process 218^7 219>7 220^7 221>7 222^7 223>7 399b14 609l8 609t20
+. 631r13
+218p7 This(144R9) 400b7 438r53 442r16 442r52 443r40 475r10 475r49 478r61
+. 490r32 499r34 501r28 506r74 519r59 534r31 581r54
+219m7 InCnt{3|92M9} 401b7 410r30
+220p7 InBufs(94R9) 402b7 410r48 413r10 414r17 415r17 439r53 468r36
+221m7 OutCnt{3|92M9} 403b7 407r28
+222p7 OutBufs(94R9) 404b7 407r36
+223i7 Enabled{11|14I9} 405b7 410r10
+226V13 XAPO_CalcFrames{3|92M9} 227^7 228>7 611b13 618l8 618t23 632r13 633r13
+227p7 This(144R9) 612b7 615r28
+228m7 Frames{3|92M9} 613b7 617r14
+270m7 Alloc_Sz{4|92M9} 276r29
+271m7 Mem{14|67M9} 276m7 277r10 282r71 296r19
+282r10 Props{76R9} 284m10 285m10 286m10 287m10 288m10 290m10 291m10 292m10
+. 293m10 294m10
+360m13 Ch{3|92M9} 363r16 363r33 364r33 365r34
+361m13 SR{3|92M9} 367r16 367r38 368r36 369r36
+383V13 Float_To_Unit_Q24{5|11I12} 383b13 383>32 394l8 394t25 516s57 530s60
+. 543s54 544s54 560s31 562s31 565s34 567s34 577s59 594s54 595s54
+383f32 X{4|101F9} 385r14 387r13 389r13 392r49
+396V13 Unit_Q24_To_Float{4|101F9} 396b13 396>32 520s43 535s46 549s40 550s40
+. 555s31 555s59 557s31 557s59 559s46 561s46 564s49 566s49 587s43 599s40 600s40
+396i32 S{5|11I12} 397r36
+408r7 Cfg{6|12R9} 427r15 428r22 429r22 430r18 431r18 432r22 448r12 448r47
+. 450r12 450r47 454r62 457r16 457r47 463r12 463r46 482r41 492r32 493r32 494r32
+. 497r13 506r46 507r18 534r56 592r19
+438i10 Ch{natural} 440r53 470r31 470r46 495r55 511r47 514r33 526r33 528r30
+. 552r25 563r31 575r33 592r64
+439i10 Frames{natural} 440r44 509r24
+440i10 Total{natural} 467r36 470r13
+441i10 SR_Hz{5|48I12} 444r45 482r70
+444b10 Is_96k{boolean} 534r79 548r49
+445r10 Ctx{7|11R9} 452r34 454r21 454r42 488r57
+447b10 Ghost_On{boolean} 452r16 477r16 491r32 499r16 505r16
+449b10 Room_On{boolean} 489r32
+451i10 Target_Tens{5|112I12} 475r72
+456i10 Base_Gain{10|31I12} 478r50 479r18
+458i10 Eff_Gain{10|31I12} 476m10 480r22 482r60
+459i10 Eff_Cross{10|26I12} 504m10 598r62
+460i10 Radio_Mix{5|112I12} 498m13 501m13 574r19 582r28 585r79
+461b10 Run_Sub{boolean} 480m10 481r13 513r19
+462b10 Run_Exciter{boolean} 525r19
+464r10 FDN_Parms{5|204R9} 487m10 495r22 548r38
+465b10 Run_FDN{boolean} 495m10 541r19
+466r10 Coeffs{5|17R9} 482m13 519r51
+467a10 PCM(4|101F9) 516r76 520m25 530r79 535m28 543r73 544r73 549m22 550m22
+. 559m28 560r50 561m28 562r50 564m31 565r53 566m31 567r53 577r78 587m25 594r73
+. 595r73 599m22 600m22
+509i14 F{integer} 511r43
+511i16 Base{natural} 516r81 520r30 530r84 535r33 543r78 544r78 549r27 550r27
+. 559r33 560r55 561r33 562r55 564r36 565r58 566r36 567r58 577r83 587r30 594r78
+. 595r78 599r27 600r27
+514i23 C{integer} 516r88 519r72 520r37
+516i25 In_S{5|11I12} 519r76
+517i25 Out_S{5|11I12} 519m82 520r62
+526i23 C{integer} 528r47 530r91 534r52 535r40
+530i28 In_S{5|11I12} 534r87
+531i28 Out_S{5|11I12} 534m93 535r65
+543i22 L_In{5|11I12} 548r57 555r78
+544i22 R_In{5|11I12} 548r63 557r78
+545i22 L_Out{5|11I12} 548m69 549r59 555r50
+545i29 R_Out{5|11I12} 548m76 550r59 557r50
+554f28 Wet_L{4|101F9} 560r67 565r70
+556f28 Wet_R{4|101F9} 562r67 567r70
+575i23 C{integer} 577r90 581r73 587r37
+577i25 In_S{5|11I12} 581r77 585r64
+578i25 Radio_S{5|11I12} 581m83 583r37 585r70
+579i25 Out_S{5|11I12} 583m28 585m28 587r62
+594i22 L_In{5|11I12} 598r50
+595i22 R_In{5|11I12} 598r56
+596i22 L_Out{5|11I12} 598m73 599r59
+596i29 R_Out{5|11I12} 598m80 600r59
+620a4 G_XAPO_VTable{133A9} 636m27 636r27
+635r4 G_Master_XAPO{144R9} 1060m34 1060r34 1160m37 1160r37
+647m4 XAUDIO2_VOICE_USEFILTER{3|92M9} 973r37
+648R9 XAUDIO2_FILTER_PARAMETERS 652e15 666r32 982r36
+649m7*Filter_Type{3|92M9} 983m16
+650f7*Frequency{4|101F9} 983m34
+651f7*OneOverQ{4|101F9} 983m55
+654P9 CreateSourceVoice_Fn(11|15I9) 655>7 656^7 657^7 658>7 659>7 660>7 661>7
+. 662>7 718r30 740r69
+655m7 This{14|67M9}
+656p7 OutVoice(14|67M9)
+657p7 SrcFormat(63R9)
+658m7 Flags{3|92M9}
+659f7 MaxFreqRat{4|101F9}
+660m7 Callback{14|67M9}
+661m7 SendList{14|67M9}
+662m7 EffectCh{14|67M9}
+664P9 SetFilterParams_Fn(11|15I9) 665>7 666^7 667>7 741r69
+665m7 This{14|67M9}
+666p7 Params(648R9)
+667m7 OpSet{3|92M9}
+669P9 XAudio2Create_Fn(11|15I9) 670^7 671>7 672>7 717r30 739r69
+670p7 OutXA2(14|67M9)
+671m7 Flags{3|92M9}
+672m7 Processor{3|92M9}
+674P9 CreateSubmixVoice_Fn(11|15I9) 675>7 676^7 677>7 678>7 679>7 680>7 681>7
+. 682>7 719r30 742r69
+675m7 This{14|67M9}
+676p7 OutVoice(14|67M9)
+677m7 InputCh{3|92M9}
+678m7 InputRate{3|92M9}
+679m7 Flags{3|92M9}
+680m7 Stage{3|92M9}
+681m7 SendList{14|67M9}
+682m7 EffectCh{14|67M9}
+684P9 CreateMasteringVoice_Fn(11|15I9) 685>7 686^7 687>7 688>7 689>7 690>7
+. 691>7 692>7 720r30 743r69
+685m7 This{14|67M9}
+686p7 OutVoice(14|67M9)
+687m7 InputCh{3|92M9}
+688m7 InputRate{3|92M9}
+689m7 Flags{3|92M9}
+690m7 DeviceId{14|67M9}
+691m7 EffectCh{14|67M9}
+692m7 StreamCat{3|92M9}
+694P9 GetVoiceDetails_Fn 695>7 696>7 744r69
+695m7 This{14|67M9}
+696m7 Details{14|67M9}
+698P9 SetEffectChain_Fn(11|15I9) 699>7 700^7 721r30 745r69
+699m7 This{14|67M9}
+700p7 Chain(115R9)
+702P9 SetEffectParams_Fn(11|15I9) 703>7 704>7 705>7 706>7 707>7 722r30 723r30
+. 732r30 746r69 757r18
+703m7 This{14|67M9}
+704m7 Index{3|92M9}
+705m7 Params{14|67M9}
+706m7 ByteSize{3|92M9}
+707m7 OpSet{3|92M9}
+710R9 XAUDIO2_VOICE_DETAILS 715e15 1137r33
+711m7*CreationFlags{3|92M9}
+712m7*ActiveFlags{3|92M9}
+713m7*InputChannels{3|92M9} 1142r24 1142r60 1143r37
+714m7*InputSampleRate{3|92M9} 1173r58
+717p4 Orig_XAudio2Create{669P9} 1202r36 1238m10
+718p4 Orig_CreateSource{654P9} 975r9 998r17 1208r16 1212m16
+719p4 Orig_CreateSubmix{674P9} 1024r9 1215r16 1219m16
+720p4 Orig_CreateMastering{684P9} 1117r13 1123r16 1129r16 1222r16 1226m16
+721p4 Orig_Master_SetChain{698P9} 1068r20 1071r14 1074r17 1175r22 1179m22
+722p4 Orig_SetEffectParams{702P9} 927r29 1149r16 1153m16
+723p4 Orig_Submix_SetEffParms{702P9} 943r29 1032r16 1036m16
+724m4 G_Master_Voice_Ptr{14|67M9} 1055r17 1145m13
+725m4 G_Master_Actual_Ch{3|92M9} 1062r34 1146m13
+726b4 G_Logged_Reverb{boolean} 829r29 830m25
+727b4 G_Logged_Radio_Voice{boolean} 989r20 990m16
+730b4 G_Reverb_Cached{boolean} 785m16 870r14
+731m4 G_Reverb_Voice{14|67M9} 781m16 871r17 901r36
+732p4 G_Reverb_Orig_Fn{702P9} 782m16 872r17 901r18
+733m4 G_Reverb_Index{3|92M9} 783m16 901r52
+734a4 G_Reverb_Base_Raw{10|21A9} 784m16 898r57
+735m4 G_Last_Rev_Sync_Ms{3|95M9} 873r23 896m10
+736e4 G_Last_Rev_Room_Class{5|114E9} 827m22 893r23
+737i4 G_Last_Rev_Tens_Bucket{natural} 828m22 893r63
+739V13 To_XA2Create[2|23]{669P9} 1238s32
+740V13 To_CreateSV[2|23]{654P9} 1212s37
+741V13 To_SetFilter[2|23]{664P9} 988s20
+742V13 To_CreateSM[2|23]{674P9} 1219s37
+743V13 To_CreateMV[2|23]{684P9} 1226s40
+744V13 To_GetDetails[2|23]{694P9} 1141s13
+745V13 To_SetChain[2|23]{698P9} 1169s23 1179s46
+746V13 To_SetEffParm[2|23]{702P9} 1036s43 1153s40
+748V13 Get_VT{14|67M9} 748b13 748>21 748>36 753l8 753t14 988s34 1141s28 1169s36
+748m21 Obj{14|67M9} 749r44
+748i36 Slot{natural} 750r65
+749m7 VT{14|67M9} 750r44
+750m7 Fn{14|67M9} 752r14
+756V13 Apply_Reverb_Scaling{11|15I9} 756b13 757>7 758>7 759>7 760>7 761>7
+. 762>7 846l8 846t28 900s15 927s7 943s7
+757p7 Orig_Fn{702P9} 782r37 835r29 842r14 845r17
+758m7 This{14|67M9} 781r37 835r38 842r23 845r26
+759m7 Index{3|92M9} 783r37 835r44 842r29 845r32
+760m7 Params{14|67M9} 766r10 769r65 842r36 845r39
+761m7 ByteSize{3|92M9} 766r42 835r68 842r44 845r47
+762m7 OpSet{3|92M9} 835r78 842r54 845r57
+764r7 Cfg{6|12R9} 787r19 787r52 792r28 792r58 794r28 794r58 798r28 799r36
+. 802r74 805r28 810r49 812r49
+768a13 Raw{10|21A9} 775m13 825m36 825r36 826m36 826r36 835m51 835r51
+769a13 Src{10|21A9} 772r79 773r79 775r20 784r37
+770V22 U32_To_F32[2|23]{4|101F9} 772s54 773s54
+771V22 F32_To_U32[2|23]{3|92M9} 825s44 826s45
+772f13 Wet_F{4|101F9} 776r16 777r24 777r46 816r85
+773f13 Dec_F{4|101F9} 776r37 778r24 778r46 817r84
+789r22 Ctx{7|11R9} 796r49 800r36 802r33 802r54
+791i22 Base_Wet_P{10|25I12} 807r49 813r48
+793i22 Base_Dec_P{10|25I12} 808r49 813r79
+795e22 R_Class{5|114E9} 809r49 827r48
+797i22 Tens{5|112I12} 811r49 828r48
+804r22 Dyn_Scales{5|120R9} 818r46 819r46 832r52 833r52
+814r22 Scaled{5|42R9} 821r53 823r53
+820f22 New_Wet{4|101F9} 825r56
+822f22 New_Dec{4|101F9} 826r57
+850m7 Now{3|95M9} 873r17 896r32
+851r7 Cfg{6|12R9} 856m10 860r26 860r59 862r26 862r71 863r52 878m7 879r14
+. 887r16 889r62
+884r10 Ctx{7|11R9} 885r77 887r54 889r21 889r42
+885e10 R_Class{5|114E9} 893r13
+886i10 Tens{5|112I12} 891r40
+891i10 Bucket{natural} 893r54
+898a13 Base_Copy{10|21A9} 902m18 902r18
+899i13 HR{11|15I9} 903r34
+913V13 Hooked_SetEffectParameters{11|15I9} 914>7 915>7 916>7 917>7 918>7
+. 921b13 1151r35
+914m7 This{14|67M9} 927r51
+915m7 Index{3|92M9} 927r57
+916m7 Params{14|67M9} 927r64
+917m7 ByteSize{3|92M9} 927r72
+918m7 OpSet{3|92M9} 927r82
+929V13 Hooked_Submix_SetEffectParameters{11|15I9} 930>7 931>7 932>7 933>7
+. 934>7 937b13 1034r35
+930m7 This{14|67M9} 943r54
+931m7 Index{3|92M9} 943r60
+932m7 Params{14|67M9} 943r67
+933m7 ByteSize{3|92M9} 943r75
+934m7 OpSet{3|92M9} 943r85
+946V13 Hooked_CreateSourceVoice{11|15I9} 947>7 948^7 949^7 950>7 951>7 952>7
+. 953>7 954>7 957b13 1000l8 1000t32 1210r33
+947m7 This{14|67M9} 958b7 976r12 999r13
+948p7 OutVoice(14|67M9) 959b7 976r18 979r18 979r44 988r42 988r62 999r19
+949p7 SrcFormat(63R9) 960b7 970r18 971r18 976r28 999r29
+950m7 Flags{3|92M9} 961b7 973r28 973r66 999r40
+951f7 MaxFreqRat{4|101F9} 962b7 976r50 999r47
+952m7 Callback{14|67M9} 963b7 976r62 999r59
+953m7 SendList{14|67M9} 964b7 976r72 999r69
+954m7 EffectCh{14|67M9} 965b7 976r82 999r79
+967r7 Cfg{6|12R9} 969r9
+968b7 Use_Radio{boolean} 973r13 978r10
+972m7 Adj_Flags{3|92M9} 976r39
+974i7 HR{11|15I9} 978r29 995r14
+982r13 FP{648R9} 988r76
+984i13 HR2{11|15I9} 985r34 988m13
+1002V13 Hooked_CreateSubmixVoice{11|15I9} 1003>7 1004^7 1005>7 1006>7 1007>7
+. 1008>7 1009>7 1010>7 1013b13 1042l8 1042t32 1217r33
+1003m7 This{14|67M9} 1014b7 1025r12
+1004p7 OutVoice(14|67M9) 1015b7 1025r18 1027r27 1027r53 1034r18
+1005m7 InputCh{3|92M9} 1016b7 1025r28
+1006m7 InputRate{3|92M9} 1017b7 1025r37
+1007m7 Flags{3|92M9} 1018b7 1025r48
+1008m7 Stage{3|92M9} 1019b7 1025r55
+1009m7 SendList{14|67M9} 1020b7 1025r62
+1010m7 EffectCh{14|67M9} 1021b7 1025r72
+1023i7 HR{11|15I9} 1027r10 1041r14
+1029m13 Orig_SE{14|67M9} 1034m78 1034r78 1036r58
+1045V13 Hooked_Master_SetEffectChain{11|15I9} 1046>7 1047^7 1050b13 1075l8
+. 1075t36 1177r41
+1046m7 This{14|67M9} 1051b7 1055r10 1068r42 1071r36 1074r39
+1047p7 Chain(115R9) 1052b7 1056r19 1056r40 1071r42 1074r45
+1059r13 Desc{101R9} 1065m38 1065r38
+1063r13 Keep{115R9} 1068m48 1068r48
+1078V13 Hooked_CreateMasteringVoice{11|15I9} 1079>7 1080^7 1081>7 1082>7
+. 1083>7 1084>7 1085>7 1086>7 1089b13 1189l8 1189t35 1224r33
+1079m7 This{14|67M9} 1090b7 1118r10 1124r13 1130r13
+1080p7 OutVoice(14|67M9) 1091b7 1118r16 1124r19 1130r19 1133r27 1133r53 1141r36
+. 1141r55 1145r35 1151r18 1169r44 1169r63 1177r24
+1081m7 InputCh{3|92M9} 1092b7 1100r29 1127r32 1130r29
+1082m7 InputRate{3|92M9} 1093b7 1101r29 1120r34 1122r18 1130r38
+1083m7 Flags{3|92M9} 1094b7 1118r36 1124r39 1130r49
+1084m7 DeviceId{14|67M9} 1095b7 1118r43 1124r46 1130r56
+1085m7 EffectCh{14|67M9} 1096b7 1118r53 1124r56 1130r66
+1086m7 StreamCat{3|92M9} 1097b7 1118r63 1124r66 1130r76
+1099r7 Cfg{6|12R9} 1104r12 1113r10
+1100m7 Ch{3|92M9} 1106m13 1108m13 1118r26 1124r29 1127r26
+1101m7 Rate{3|92M9} 1114m10 1118r30 1120r26 1122m10 1124r33
+1102i7 HR{11|15I9} 1117m7 1120r10 1123m10 1127r10 1129m10 1133r10 1188r14
+1135m13 Orig_SE{14|67M9} 1151m71 1151r71 1153r55
+1136m13 Orig_SC{14|67M9} 1177m79 1177r79 1179r59
+1137r13 Details{710R9} 1141m69 1141r69 1142r16 1142r52 1143r29 1173r50
+1138m13 Actual_Ch{3|92M9} 1143m16 1146r35 1162r37 1172r50
+1159r16 Desc{101R9} 1165m41 1165r41
+1163r16 Chain{115R9} 1169m77 1169r77
+1166i16 HR2{11|15I9} 1169m16 1170r19 1182r88
+1191V13 Hooked_XAudio2Create{11|15I9} 1192^7 1193>7 1194>7 1197b13 1232l8
+. 1232t28 1237r51
+1192p7 OutXA2(14|67M9) 1198b7 1202r56 1204r27 1204r51 1210r18 1217r18 1224r18
+1193m7 Flags{3|92M9} 1199b7 1202r64
+1194m7 Processor{3|92M9} 1200b7 1202r71
+1202i7 HR{11|15I9} 1204r10 1231r14
+1206m13 Orig_SV{14|67M9} 1210m67 1210r67 1212r50
+1206m22 Orig_SM{14|67M9} 1217m67 1217r67 1219r50
+1206m31 Orig_MV{14|67M9} 1224m70 1224r70 1226r53
+1235m7 Orig_XA{14|67M9} 1237m81 1237r81 1238r46
+X 14 system.ads
+37K9*System 13|6w6 6r35 7r6 7r35 14|214e11
+67M9*Address 13|45r69 48r50 49r58 51r14 95r25 102r24 117r28 133r49 157r29
+. 175r14 176r21 187r21 194r23 199r14 211r17 233r14 234r21 267r21 271r18 304r23
+. 325r14 354r17 655r20 656r27 660r20 661r20 662r20 665r16 670r26 675r20 676r27
+. 681r20 682r20 685r20 686r27 690r20 691r20 695r17 696r17 699r15 703r18 705r18
+. 724r30 731r30 739r60 740r60 741r60 742r60 743r60 744r60 745r60 746r60 748r27
+. 748r59 749r12 750r12 758r18 760r18 914r18 916r18 922r18 924r18 930r18 932r18
+. 938r18 940r18 947r20 948r27 952r20 953r20 954r20 958r20 959r27 963r20 964r20
+. 965r20 1003r20 1004r27 1009r20 1010r20 1014r20 1015r27 1020r20 1021r20
+. 1029r23 1046r15 1051r15 1079r20 1080r27 1084r20 1085r20 1090r20 1091r27
+. 1095r20 1096r20 1135r25 1136r25 1192r26 1198r26 1206r41 1235r17
+69m4*Null_Address{67M9} 13|54r17 57r17 58r17 159r14 247r19 277r16 278r22
+. 309r24 414r34 724r57 731r57 766r20 871r34 979r60 1027r69 1133r69 1204r65
+81V14*"="{boolean} 13|57r15 159r12 277r14 414r32 766r17 871r32 979r57 1027r66
+. 1055r15 1133r66 1204r62
+X 25 s-stoele.ads
+43K16*Storage_Elements 13|7w13 7r42 25|104e28
+54I9*Storage_Offset<long_long_integer> 13|750r49
+74V14*"+"{14|67M9} 13|750r47
+

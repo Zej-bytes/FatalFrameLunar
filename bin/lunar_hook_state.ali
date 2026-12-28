@@ -1,0 +1,465 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U lunar_hook_state%b	lunar_hook_state.adb	e1a7b82e OO PK
+W ada%s			ada.ads			ada.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+Z lunar_config%s	lunar_config.adb	lunar_config.ali  AD
+W lunar_stbin_vfs%s	lunar_stbin_vfs.adb	lunar_stbin_vfs.ali
+W lunar_vfs_core%s	lunar_vfs_core.adb	lunar_vfs_core.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_hook_state%s	lunar_hook_state.ads	37c835a4 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-textio.ads		20260430083320 34ef47de ada.text_io%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_hook_state.adb	20261226214312 d62d4c93 lunar_hook_state%b
+D lunar_stbin_vfs.ads	20261225021634 e0cbda9d lunar_stbin_vfs%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_vfs_core.ads	20261227230404 a92d9055 lunar_vfs_core%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c b b b [b lunar_hook_state 12 1 none]
+G c Z s b [initialize_runtime_state lunar_hook_state 18 14 none]
+G c Z s b [current_config lunar_hook_state 21 13 none]
+G c Z s b [maybe_reload_config lunar_hook_state 22 14 none]
+G c Z s b [force_reload_config lunar_hook_state 23 14 none]
+G c Z s b [get_game_dir lunar_hook_state 25 13 none]
+G c Z s b [get_vfs_root lunar_hook_state 26 13 none]
+G c Z s b [get_log_dir lunar_hook_state 27 13 none]
+G c Z s b [update_live_room_id lunar_hook_state 29 14 none]
+G c Z s b [report_live_ghost_proximity lunar_hook_state 30 14 none]
+G c Z s b [read_live_horror_audio_context lunar_hook_state 33 13 none]
+G c Z s b [log_line lunar_hook_state 35 14 none]
+G c Z s b [install_vfs_hook lunar_hook_state 38 14 none]
+G c Z s s [live_horror_audio_contextIP lunar_hook_state 11 9 none]
+G c Z b b [refresh_log_paths_locked lunar_hook_state 33 14 none]
+G c Z b b [load_ini_locked lunar_hook_state 111 14 none]
+G c Z b b [try_resolve_vfs_override lunar_hook_state 353 13 none]
+G c Z b b [hooked_createfilea lunar_hook_state 394 13 none]
+G c Z b b [hooked_createfilew lunar_hook_state 441 13 none]
+G c Z b b [hooked_getfileattributesw lunar_hook_state 488 13 none]
+G c Z b b [hooked_pathfileexistsw lunar_hook_state 510 13 none]
+G r c none [b lunar_hook_state 12 1 none] [make_preset lunar_config 135 13 none]
+G r s bounded_path [b lunar_hook_state 12 1 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [initializecriticalsection lunar_win32_ffi 93 14 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [getmodulefilenamea lunar_win32_ffi 52 13 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [to_string lunar_types 98 13 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [make_preset lunar_config 135 13 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [apply_ini_line lunar_config 152 14 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [initialize_runtime_state lunar_hook_state 18 14 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [initialize_runtime_state lunar_hook_state 18 14 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r s mod_config [current_config lunar_hook_state 21 13 none] [mod_configIP lunar_config 12 9 none]
+G r c none [current_config lunar_hook_state 21 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [current_config lunar_hook_state 21 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [to_string lunar_types 98 13 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [make_preset lunar_config 135 13 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [apply_ini_line lunar_config 152 14 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [maybe_reload_config lunar_hook_state 22 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [to_string lunar_types 98 13 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [make_preset lunar_config 135 13 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [apply_ini_line lunar_config 152 14 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [force_reload_config lunar_hook_state 23 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [get_log_dir lunar_hook_state 27 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [get_log_dir lunar_hook_state 27 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [get_log_dir lunar_hook_state 27 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [report_live_ghost_proximity lunar_hook_state 30 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [read_live_horror_audio_context lunar_hook_state 33 13 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [log_line lunar_hook_state 35 14 none] [to_string lunar_types 98 13 none]
+G r c none [log_line lunar_hook_state 35 14 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [log_line lunar_hook_state 35 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [log_line lunar_hook_state 35 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [hook_iat_by_name lunar_win32_ffi 251 13 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [to_string lunar_types 98 13 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [install_vfs_hook lunar_hook_state 38 14 none] [install_stbin_vfs_hooks lunar_stbin_vfs 10 14 none]
+G r c none [refresh_log_paths_locked lunar_hook_state 33 14 none] [to_string lunar_types 98 13 none]
+G r c none [refresh_log_paths_locked lunar_hook_state 33 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [load_ini_locked lunar_hook_state 111 14 none] [to_string lunar_types 98 13 none]
+G r c none [load_ini_locked lunar_hook_state 111 14 none] [make_preset lunar_config 135 13 none]
+G r c none [load_ini_locked lunar_hook_state 111 14 none] [apply_ini_line lunar_config 152 14 none]
+G r c none [load_ini_locked lunar_hook_state 111 14 none] [make_bounded_path lunar_types 94 13 none]
+G r s bounded_path [try_resolve_vfs_override lunar_hook_state 353 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [extract_binary_relative lunar_vfs_core 11 14 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [build_override_path lunar_vfs_core 23 14 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [to_string lunar_types 98 13 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [try_resolve_vfs_override lunar_hook_state 353 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [hooked_createfilea lunar_hook_state 394 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [peek_c_string lunar_win32_ffi 271 13 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [extract_binary_relative lunar_vfs_core 11 14 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [build_override_path lunar_vfs_core 23 14 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [to_string lunar_types 98 13 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [hooked_createfilea lunar_hook_state 394 13 none] [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none]
+G r s bounded_path [hooked_createfilew lunar_hook_state 441 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [peek_wide_string lunar_win32_ffi 272 13 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [extract_binary_relative lunar_vfs_core 11 14 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [build_override_path lunar_vfs_core 23 14 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [to_string lunar_types 98 13 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [hooked_createfilew lunar_hook_state 441 13 none] [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none]
+G r s bounded_path [hooked_getfileattributesw lunar_hook_state 488 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [peek_wide_string lunar_win32_ffi 272 13 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [extract_binary_relative lunar_vfs_core 11 14 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [build_override_path lunar_vfs_core 23 14 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [to_string lunar_types 98 13 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_getfileattributesw lunar_hook_state 488 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [hooked_pathfileexistsw lunar_hook_state 510 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [peek_wide_string lunar_win32_ffi 272 13 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [extract_binary_relative lunar_vfs_core 11 14 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [build_override_path lunar_vfs_core 23 14 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [to_string lunar_types 98 13 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [outputdebugstringa lunar_win32_ffi 87 14 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_pathfileexistsw lunar_hook_state 510 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 24|3r6 4r6 5r6 75r23 76r19 89r35 90r31 113r18 117r42 121r7
+. 121r28 123r20 125r42 132r10 137r16 138r16 145r18 154r13 155r13 155r34 157r13
+. 157r36 159r10 160r10 163r16 164r16 211r26 212r22 530r31 531r31 532r31 533r31
+X 5 a-direct.ads
+76K13*Directories 524e20 24|3w10 75r27 76r23 89r39 90r35 117r46 154r17 211r30
+. 212r26
+118U14*Create_Path 24|76s35 90s47 212s38
+310V13*Exists{boolean} 24|75s39 89s51 117s58 154s29 211s42
+X 17 a-textio.ads
+58K13*Text_IO 785e16 24|4w10 113r22 121r11 121r32 123r24 125r46 132r14 137r20
+. 138r20 145r22 155r17 155r38 157r17 157r40 159r14 160r14 163r20 164r20
+67P9*File_Type 24|113r30 145r30
+69n23*In_File{69E9} 24|121r40
+69n32*Out_File{69E9} 24|157r48
+69n42*Append_File{69E9} 24|155r46
+99U14*Create 24|157s25
+115U14*Open 24|121s19 155s25
+131U14*Close 24|132s22 138s28 160s22 164s28
+176V13*Is_Open{boolean} 24|137s28 163s28
+341V13*End_Of_File{boolean} 24|123s32
+549V13*Get_Line{string} 24|125s54
+555U14*Put_Line 24|159s22
+X 18 a-unccon.ads
+23v14*Unchecked_Conversion 24|5w10 530r35 531r35 532r35 533r35
+X 19 interfac.ads
+47K9*Interfaces 247e15 23|3w6 3r24 24|6r6 6r27
+65I9*Integer_32<integer>
+92M9*Unsigned_32 23|12r25 29r45 24|25r25 26r25 27r25 30r25 31r25 287r45 297r22
+. 298r43 299r22 328r15 329r15
+95M9*Unsigned_64 24|22r23 28r25 29r25 244r22 296r22 325r24 326r24
+X 20 i-c.ads
+33K20*C 605e17 24|6w17 6r38
+109E9*char<character>
+111e4*nul{109E9} 24|171r61
+124A9*char_array(109E9)<92M9> 24|171r25 421r30
+146V13*To_C{124A9} 24|147s27 421s44
+164V13*To_Ada{string} 24|182s43
+166b7 Trim_Nul{boolean} 24|182r60
+246E9*wchar_t<wide_character>
+262A9*wchar_array(246E9)<92M9> 24|381r28 468r30 499r30
+X 22 lunar_config.ads
+6K9*Lunar_Config 171e17 23|5w6 5r24
+12R9*Mod_Config 133e14 23|21r35 24|16r23 114r18 231r35 232r14 357r26
+14b7*Enable_VFS{boolean} 24|363r18
+129r7*Telemetry_Dir{26|15R9} 24|35r59
+135V13*Make_Preset{12R9} 24|16s37 114s32
+152U14*Apply_INI_Line 24|128s19
+X 23 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40l5 40e21 24|12b14 562l5 562t21
+11R9*Live_Horror_Audio_Context 16e14 33r51 24|324r51
+12m7*Room_ID{19|92M9} 24|333m13 347m10
+13i7*Nearest_Dist_Cm{natural} 24|334m13 348m10
+14b7*Any_Blossoming{boolean} 24|335m13 349m10
+15b7*Ghost_Active{boolean} 24|336m13 350m10
+18U14*Initialize_Runtime_State 24|170b14 229l8 229t32
+21V13*Current_Config{22|12R9} 24|231b13 241l8 241t22
+22U14*Maybe_Reload_Config 24|243b14 258l8 258t27
+23U14*Force_Reload_Config 24|260b14 270l8 270t27
+25V13*Get_Game_Dir{26|15R9} 24|272b13
+26V13*Get_VFS_Root{26|15R9} 24|273b13
+27V13*Get_Log_Dir{26|15R9} 24|225s69 275b13 285l8 285t19
+29U14*Update_Live_Room_ID 29>35 24|287b14 290l8 290t27
+29m35 Room_ID{19|92M9} 24|287b35 289r25
+30U14*Report_Live_Ghost_Proximity 31>7 32>7 24|292b14 322l8 322t35
+31i7 Dist_Cm{natural} 24|293b7 298r13 298r56
+32b7 Blossoming{boolean} 24|294b7 299r41
+33V13*Read_Live_Horror_Audio_Context{11R9} 24|324b13 351l8 351t38
+35U14*Log_Line 35>24 24|143b14 168l8 168t16 225s7 386s16 539s10 545s10 551s10
+. 557s10
+35a24 Msg{string} 24|143b24 147r50 159r35
+38U14*Install_VFS_Hook 24|528b14 560l8 560t24
+X 24 lunar_hook_state.adb
+14a4 State_Lock{28|37A9} 152m29 152r29 167m29 167r29 175m37 175r37 219m29
+. 219r29 223m29 223r29 237m29 237r29 239m29 239r29 252m29 252r29 257m29 257r29
+. 265m29 265r29 269m29 269r29 281m29 281r29 283m29 283r29
+15b4 Lock_Ready{boolean} 148r14 174r14 176m10 234r14 246r14 262r14 278r14
+16r4 Active_Cfg{22|12R9} 35r48 133m10 235r17 238r15 357r40
+17r4 Game_Dir_Path{26|15R9} 34r48 200m22 272r50
+18r4 VFS_Root_Path{26|15R9} 203m22 273r50 363r37 375r28
+19r4 Ini_File_Path{26|15R9} 112r48 206m22
+20r4 Log_Dir_Path{26|15R9} 78m16 92m28 279r17 282r15
+21r4 Log_File_Path{26|15R9} 79m16 93m28 144r48 209m22
+22m4 Last_Check_Tick{19|95M9} 222m7 249r16 253r16 254m10 266m7
+25m4 G_Live_Room_ID{19|92M9} 289m7 333r32 347r29
+26m4 G_Live_Min_Dist_Cm{19|92M9} 302m10 314r17 315m13 338r15
+27m4 G_Live_Blossoming{19|92M9} 303m10 318m13 339r15
+28m4 G_Live_Ghost_Ms{19|95M9} 321m7 326r39
+29m4 G_Live_Window_Ms{19|95M9} 301r16 306m10
+30m4 G_Win_Min_Dist_Cm{19|92M9} 302r32 304m10 308r17 309m13 340r10 341r18
+31m4 G_Win_Blossoming{19|92M9} 303r32 305m10 312m13 343r10
+33U14 Refresh_Log_Paths_Locked 33b14 103l8 103t32 134s10 221s7 268s7
+34a7 Game_Dir{string} 38r16 38r41 83r22 85r59
+35a7 Custom{string} 37r13 37r36
+36a7 Desired{string} 40r34 41r34 43r10 48r19 49r27 50r27 56r19 57r27 58r27
+. 59r27 60r27 70r41
+40i7 Trim_First{positive} 47r13 48r28 49r36 50r36 52m10 52r24 55r29 65r25
+. 70r50
+41i7 Trimmed_Last{natural} 47r27 55r13 56r28 57r36 58r36 59r36 60r36 62m10
+. 62r26 65r10 70r64
+70a10 Clean_Dir{string} 71r41 73r13 75r47 76r48 78r52
+71a10 Log_Path=71:51{string} 73r58 79r52
+85a25 Fallback_Dir=85:68{string} 86r59 89r59 90r60 92r64
+86a25 Fallback_Log=86:72{string} 88r28 93r64
+105p4 Orig_CreateFileA{28|131P9} 423r20 429r14 437r17 538m10
+106p4 Orig_CreateFileW{28|141P9} 470r20 476r14 484r17 544m10
+107p4 Orig_GetFileAttributesW{28|151P9} 501r20 504r14 507r17 550m10
+108p4 Orig_PathFileExistsW{28|155P9} 522r14 525r17 556m10
+109i4 VFS_Log_Count{natural} 384r16 385m16 385r33
+111U14 Load_Ini_Locked 111b14 141l8 141t23 220s7 255s10 267s7
+112a7 Path_Str{string} 117r10 117r66 121r49
+113p7 F{17|67P9} 121m25 121r25 123r45 125r64 132m29 132r29 137r37 138m35
+. 138r35
+114r7 New_Cfg{22|12R9} 128m35 128r35 133r24
+115b7 Applied{boolean} 128m50
+125a16 Line{string} 127r19 128r44
+144a7 Path_Str{string} 148r33 154r37 155r59 157r58
+145p7 F{17|67P9} 155m31 155r31 157m33 157r33 159r32 160m29 160r29 163r37
+. 164m35 164r35
+171a7 Raw_Buf{20|124A9} 179m47 179r47 182r51
+172m7 Len{28|13M9} 179m7 180r10
+182a13 Exe_Path{string} 185r30 186r19 186r46 192r27 194r44 194r54
+183i13 Last_Sep{natural} 187m19 192r16 194r72
+185i17 I{integer} 186r29 186r56 187r31
+194a19 Dir{string} 195r44 196r44 197r44 199r22 200r58 211r50 212r51
+195a19 VFS=195:48{string} 202r22 203r58
+196a19 Ini=196:48{string} 205r22 206r58
+197a19 Log=197:48{string} 208r22 209r58
+232r7 Snap{22|12R9} 238m7 240r14
+244m7 Now{19|95M9} 249r10 253r10 254r29
+276r7 Snap{26|15R9} 282m7 284r14
+296m7 Now{19|95M9} 301r10 306r32 321r26
+297m7 D{19|92M9} 304r32 308r13 309r34 314r13 315r35
+299m7 B{19|92M9} 305r32 311r13 317r13
+325m7 Now{19|95M9} 327r55 327r77
+326m7 Last{19|95M9} 327r36 327r62 327r83
+327b7 Alive{boolean} 331r14
+328m7 Dist{19|92M9} 338m7 340r30 341m10 348r38
+329m7 Blos{19|92M9} 339m7 344m10 349r30
+353V13 Try_Resolve_VFS_Override{boolean} 353b13 354>7 355<7 392l8 392t32
+. 419s37 466s37 495s18 517s18
+354a7 Orig_Path{string} 366r10 366r39 370r32
+355r7 Override{26|15R9} 362m7 375m48 381r65
+357r7 Cfg{22|12R9} 363r14
+358r7 Rel{26|15R9} 370m43 375r43 386r58
+359b7 Matched{boolean} 370m48 371r14
+360b7 Ok{boolean} 375m58 376r14
+381a10 W_Path{20|262A9} 383r37
+394V13 Hooked_CreateFileA{28|10M9} 395>7 396>7 397>7 398>7 399>7 400>7 401>7
+. 404b13 439l8 439t26 536r41
+395m7 File_Name{29|67M9} 405b7 415r13 416r30 430r10 438r13
+396m7 Access_Flg{28|13M9} 406b7 425r16 430r21 438r24
+397m7 Share_Mode{28|13M9} 407b7 425r28 430r33 438r36
+398m7 Sec_Attrs{29|67M9} 408b7 425r40 430r45 438r48
+399m7 Disp{28|13M9} 409b7 425r51 430r56 438r59
+400m7 Flags{28|13M9} 410b7 425r57 430r62 438r65
+401m7 Template{28|10M9} 411b7 425r64 430r69 438r72
+413r7 Override{26|15R9} 419m71 419r71 421r61
+414a7 Orig_S{string} 419r10 419r63 431r10 432r39
+417m7 Res{28|10M9} 429m7 432r47 434r14
+421a13 C_Path{20|124A9} 424r16 424r24
+441V13 Hooked_CreateFileW{28|10M9} 442>7 443>7 444>7 445>7 446>7 447>7 448>7
+. 451b13 486l8 486t26 542r41
+442m7 File_Name{29|67M9} 452b7 462r13 463r33 477r10 485r13
+443m7 Access_Flg{28|13M9} 453b7 472r16 477r21 485r24
+444m7 Share_Mode{28|13M9} 454b7 472r28 477r33 485r36
+445m7 Sec_Attrs{29|67M9} 455b7 472r40 477r45 485r48
+446m7 Disp{28|13M9} 456b7 472r51 477r56 485r59
+447m7 Flags{28|13M9} 457b7 472r57 477r62 485r65
+448m7 Template{28|10M9} 458b7 472r64 477r69 485r72
+460r7 Override{26|15R9} 466m71 466r71 468r67
+461a7 Orig_S{string} 466r10 466r63 478r10 479r39
+464m7 Res{28|10M9} 476m7 479r47 481r14
+468a13 W_Path{20|262A9} 471r16 471r24
+488V13 Hooked_GetFileAttributesW{28|13M9} 488>40 491b13 508l8 508t33 548r48
+488m40 File_Name{29|67M9} 491b40 494r10 496r30 504r39 507r42
+492r7 Override{26|15R9} 496m59 496r59 499r67
+499a13 W_Path{20|262A9} 501r45 501r53
+510V13 Hooked_PathFileExistsW{28|14I9} 510>37 513b13 526l8 526t30 554r44
+510m37 File_Name{29|67M9} 513b37 516r10 518r30 522r36 525r39
+514r7 Override{26|15R9} 518m59 518r59
+529m7 Orig_Addr{29|67M9} 536m69 536r69 538r38 542m69 542r69 544r38 548m83
+. 548r83 550r46 554m76 554r76 556r43
+530V16 To_CFA[18|23]{28|131P9} 538s30
+531V16 To_CFW[18|23]{28|141P9} 544s30
+532V16 To_GFAW[18|23]{28|151P9} 550s37
+533V16 To_PFEW[18|23]{28|155P9} 556s34
+X 25 lunar_stbin_vfs.ads
+5K9*Lunar_Stbin_VFS 24|10w6 10r27 25|19e20
+10U14*Install_Stbin_VFS_Hooks 24|559s7
+15U14*Maybe_Register_Stbin_Handle 24|432s10 479s10
+X 26 lunar_types.ads
+5K9*Lunar_Types 23|4w6 4r24 26|145e16
+7N4*Max_Path_Length 24|73r33 73r77 88r51 199r36 202r36 205r36 208r36 366r58
+. 416r41 463r44 496r41 518r41
+8N4*Max_Line_Length 24|127r34
+11I12*Path_Length{natural}
+13A12*Path_Buffer{string}<integer>
+15R9*Bounded_Path 23|25r33 26r33 27r32 24|17r23 18r23 19r23 20r23 21r23 272r33
+. 273r33 275r32 276r14 355r23 358r17 413r18 460r18 492r18 514r18 26|18e14
+16a7*Data{13A12} 24|362m20
+17i7*Len{11I12} 24|362m45 363r51
+91n7*Preset_Purist_Enhanced{89E9} 24|16r50 114r45
+94V13*Make_Bounded_Path{15R9} 24|78s33 79s33 92s45 93s45 200s39 203s39 206s39
+. 209s39
+98V13*To_String{string} 24|34s37 35s37 112s37 144s37 225s58 381s54 386s47
+. 421s50 468s56 499s56
+X 27 lunar_vfs_core.ads
+5K9*Lunar_VFS_Core 24|8w6 8r27 27|34e19
+11U14*Extract_Binary_Relative 24|370s7
+23U14*Build_Override_Path 24|375s7
+X 28 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 24|9w6 9r27 28|275e20
+10M9*Win_Handle<19|95M9> 24|401r20 401r39 411r20 411r39 417r18 448r20 448r39
+. 458r20 458r39 464r18
+11M9*Win_HModule<19|95M9>
+13M9*Win_DWORD<19|92M9> 24|172r17 396r20 397r20 399r20 400r20 406r20 407r20
+. 409r20 410r20 443r20 444r20 446r20 447r20 453r20 454r20 456r20 457r20 488r68
+. 491r68
+14I9*Win_BOOL<19|65I9> 24|510r65 513r65
+19m4*Null_Module{11M9} 24|179r34
+25m4*INVALID_FILE_ATTRIBUTES{13M9} 24|383r48
+37A9*CRITICAL_SECTION_Storage(19|95M9)<integer> 24|14r31
+52V13*GetModuleFileNameA{13M9} 24|179s14
+87U14*OutputDebugStringA 24|147s7
+93U14*InitializeCriticalSection 24|175s10
+96U14*EnterCriticalSection 24|152s7 219s7 237s7 252s7 265s7 281s7
+99U14*LeaveCriticalSection 24|167s7 223s7 239s7 257s7 269s7 283s7
+102V13*GetTickCount64{19|95M9} 24|222s26 244s37 266s26 296s37 325s39
+131P9*CreateFileA_Fn(10M9) 24|105r30 530r66
+141P9*CreateFileW_Fn(10M9) 24|106r30 531r66
+151P9*GetFileAttributesW_Fn(13M9) 24|107r30 532r66
+155P9*PathFileExistsW_Fn(14I9) 24|108r30 533r66
+159V13*GetFileAttributesW_Sys{13M9} 24|383s13
+251V13*Hook_IAT_By_Name{boolean} 24|535s10 541s10 547s10 553s10
+271V13*Peek_C_String{string} 24|416s15
+272V13*Peek_Wide_String{string} 24|463s15 496s12 518s12
+273V13*To_Wide_C{20|262A9} 24|381s43 468s45 499s45
+X 29 system.ads
+37K9*System 24|7w6 7r27 29|214e11
+67M9*Address 24|395r20 398r20 405r20 408r20 442r20 445r20 452r20 455r20 488r52
+. 491r52 510r49 513r49 529r19 530r57 531r57 532r57 533r57
+69m4*Null_Address{67M9} 24|415r26 462r26 494r23 516r23 529r30
+81V14*"="{boolean} 24|415r23 462r23 494r20 516r20
+

@@ -1,0 +1,81 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_fps_core%b	lunar_fps_core.adb	988c6165 NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U lunar_fps_core%s	lunar_fps_core.ads	bf26e3de EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_fps_core.ads	20261225025340 ea1a783b lunar_fps_core%s
+D lunar_fps_core.adb	20261225025440 7296195e lunar_fps_core%b
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [compute_frame_ticks lunar_fps_core 10 13 none]
+G c Z s b [compute_coarse_sleep_ms lunar_fps_core 18 13 none]
+G c Z s b [stabilized_cloth_dt_bits lunar_fps_core 28 13 none]
+G c Z s b [target_fps_float_bits lunar_fps_core 32 13 none]
+G c Z b b [encode_positive_ratio_f32 lunar_fps_core 38 13 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r23
+92M9*Unsigned_32 5|28r77 32r74 6|40r33 95r29 95r55 99r77 102r74
+95M9*Unsigned_64 5|11r20 12r45 19r25 20r25 6|6r20 7r45 13r25 17r25 18r25
+. 20r31 21r22 39r13 40r13 45r15 46r15 48r15 49r15 100r37 103r34
+154V13*Shift_Left{92M9} 6|95s17
+179V13*Shift_Left{95M9} 6|54s57 55s57 70s40
+X 5 lunar_fps_core.ads
+6K9*Lunar_FPS_Core 35l5 35e19 6|3b14 105l5 105t19
+10V13*Compute_Frame_Ticks{4|95M9} 11>7 12>7 6|5b13 14l8 14t27
+11m7 QPC_Freq{4|95M9} 14r21 6|6b7 10r10 13r14
+12i7 Target_FPS{7|40I12} 6|7b7 13r38
+18V13*Compute_Coarse_Sleep_Ms{natural} 19>7 20>7 24r21 6|16b13
+19m7 Remaining_Ticks{4|95M9} 23r30 6|17b7 26r19
+20m7 QPC_Freq{4|95M9} 22r21 22r48 23r49 6|18b7 20r46
+28V13*Stabilized_Cloth_Dt_Bits{4|92M9} 28>39 6|99b13
+28i39 Target_FPS{7|40I12} 6|100r50
+32V13*Target_FPS_Float_Bits{4|92M9} 32>36 6|102b13
+32i36 Target_FPS{7|40I12} 6|103r47
+X 6 lunar_fps_core.adb
+20m7 Ticks_Per_Ms{4|95M9} 23r10 26r37
+21m7 Whole_Ms{4|95M9} 26m7 27r10 29r13 32r26
+38V13 Encode_Positive_Ratio_F32{4|92M9} 38b13 39>7 40>7 97l8 97t33 100s7
+. 103s7
+39m7 Num{4|95M9} 42r21 42r39 45r30
+40m7 Den{4|95M9} 43r30 43r48 46r30
+45m7 N{4|95M9} 54r33 54r44 56r13 59r16 60m13 60r20 68r20 68r36 68r51
+46m7 D{4|95M9} 55r33 55r44 56r18 57m13 57r20 59r20 68r25 68r40 68r55 71r41
+. 74r22 76r30 81r23
+47i7 Exp{integer} 53r33 53r61 58m13 58r20 61m13 61r20 86m13 86r21 90r10 92r13
+. 95r42
+48m7 Mant{4|95M9} 70r33 72m10 72r19 75m13 75r22 82r13 83m13 83r21 85m13 95r68
+49m7 Rem_N{4|95M9} 68m7 71r33 73m10 73r19 74r13 76m13 76r22 81r10
+52i11 Step{integer} 53r47 53r75 54r72 55r72
+69i11 Bit{integer} 70r55
+X 7 lunar_types.ads
+5K9*Lunar_Types 5|4w6 4r23 7|145e16
+40I12*FPS_Target_Range{natural} 5|12r20 28r52 32r49 6|7r20 99r52 102r49
+

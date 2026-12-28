@@ -1,0 +1,179 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+
+U lunar_warp_core%b	lunar_warp_core.adb	dd4e2363 OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.bignums%s	s-bignum.adb		s-bignum.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_warp_core%s	lunar_warp_core.ads	0b6c05c3 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_warp_core.ads	20261226212610 9a7dfc02 lunar_warp_core%s
+D lunar_warp_core.adb	20261226212610 4733df61 lunar_warp_core%b
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-bignum.ads		20260430083320 6cce4bfd system.bignums%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-shabig.ads		20260430083320 5417e075 system.shared_bignums%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [get_room_entry lunar_warp_core 54 13 none]
+G c Z s s [room_matches_filter lunar_warp_core 57 13 none]
+G c Z s s [is_valid_room_id lunar_warp_core 64 13 none]
+G c Z s b [is_known_retail_room lunar_warp_core 68 13 none]
+G c Z s b [find_room_index lunar_warp_core 71 13 none]
+G c Z s s [is_valid_coord_mm lunar_warp_core 75 13 none]
+G c Z s s [is_valid_position_mm lunar_warp_core 79 13 none]
+G c Z s s [is_bridge_live lunar_warp_core 85 13 none]
+G c Z s s [room_catalog_entryIP lunar_warp_core 42 9 none]
+G c Z s s [warp_bridge_blockIP lunar_warp_core 99 9 none]
+G c Z b b [pad_label lunar_warp_core 5 13 none]
+G c Z b b [mk lunar_warp_core 17 13 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r22
+65I9*Integer_32<integer> 5|27r37 75r36 79r45 109r27 110r27 111r27 117r27
+. 118r27 119r27
+92M9*Unsigned_32 5|7r35 8r35 11r37 12r37 13r37 14r37 17r37 18r37 19r37 20r37
+. 21r37 22r37 23r37 26r37 43r17 64r36 68r40 71r35 86r22 87r22 88r22 100r27
+. 101r27 103r27 104r27 105r27 106r27 107r27 108r27 112r27 114r27 115r27 116r27
+. 121r27 122r27 123r27 124r27 6|18r14 131r35 142r40
+95M9*Unsigned_64 5|29r37 89r22 90r22 102r27 125r27 126r27 127r27 128r27
+X 5 lunar_warp_core.ads
+5K9*Lunar_Warp_Core 132l5 132e20 6|3b14 145l5 145t20
+7m4*Warp_Bridge_Magic{4|92M9} 91r16
+8m4*Warp_Bridge_Version{4|92M9} 92r27
+11m4*Warp_Cmd_None{4|92M9}
+12m4*Warp_Cmd_Room{4|92M9}
+13m4*Warp_Cmd_Unlock_Doors{4|92M9}
+14m4*Warp_Cmd_Set_Pos{4|92M9}
+17m4*Warp_Res_Idle{4|92M9}
+18m4*Warp_Res_OK{4|92M9}
+19m4*Warp_Res_Busy{4|92M9}
+20m4*Warp_Res_Same_Room{4|92M9}
+21m4*Warp_Res_Invalid_Room{4|92M9}
+22m4*Warp_Res_Not_In_Game{4|92M9}
+23m4*Warp_Res_Invalid_Pos{4|92M9}
+26m4*Max_Room_ID{4|92M9} 65r30
+27i4*Max_Coord_Abs_MM{4|65I9} 76r13 76r44
+28i4*Max_Door_Walk_Steps{natural}
+29m4*Heartbeat_Stale_Ms{4|95M9} 95r44
+31E9*Area_Filter_Kind 37e29 44r17 58r20 59r20 6|19r14
+32n7*Area_All_Playable{31E9} 60r20
+33n7*Area_Haibara_Infirmary{31E9} 6|34r22 35r22 36r22 37r22 38r22 39r22 40r22
+. 41r22 42r22 43r22 44r22 45r22 46r22 47r22 48r22 49r22 50r22 51r22 52r22
+. 53r22 54r22 55r22 56r22
+34n7*Area_Rogetsu_Hall{31E9} 6|59r22 60r22 61r22 62r22 63r22 64r22 65r22
+. 66r22 67r22 68r22 69r22 70r22 71r22 72r22 73r22 74r22 75r22 76r22 77r22
+. 78r22 79r22 80r22 81r22 82r22 83r22 84r22 85r22 86r22 87r22 88r22 89r22
+. 90r22 91r22 92r22 93r22
+35n7*Area_Yomotsuki_Temple{31E9} 6|96r22 97r22 98r22 99r22 100r22 101r22
+. 102r22 103r22 104r22 105r22 106r22 107r22 108r22 109r22 110r22 111r22
+36n7*Area_Lighthouse_Shrine{31E9} 6|114r22 115r22 116r22 117r22 118r22
+37n7*Area_Special_Cutscene{31E9} 60r57 6|121r22 122r22 123r22 124r22 125r22
+39I12*Room_Name_Length{natural} 46r17 6|6r30 21r33
+40A12*Room_Name_String{string}<integer> 45r17 6|5r43 8r13
+42R9*Room_Catalog_Entry 47e14 54r62 6|20r29 31r53 128r62
+43m7*Room_ID{4|92M9} 6|25m10 135r25
+44e7*Area{31E9} 6|26m10
+45a7*Label{40A12} 6|27m10
+46i7*Len{39I12} 6|28m10
+51N4*Room_Catalog_Count 52r54 73r47
+52I12*Room_Catalog_Index{positive} 54r35 6|31r30 128r35 133r16 134r38
+54V13*Get_Room_Entry{42R9} 54>29 6|128b13
+54i29 Idx{52I12} 6|129r16
+57V13*Room_Matches_Filter{boolean} 57b13 58>7 59>7
+58e7 Entry_Area{31E9} 60r43 61r13
+59e7 Filter{31E9} 60r11 61r26
+64V13*Is_Valid_Room_ID{boolean} 64b13 64>31
+64m31 ID{4|92M9} 65r7 65r24
+68V13*Is_Known_Retail_Room{boolean} 68>35 6|142b13
+68m35 ID{4|92M9} 6|143r24
+71V13*Find_Room_Index{natural} 71>30 73r21 6|131b13 143s7
+71m30 ID{4|92M9} 6|131b30 135r35
+75V13*Is_Valid_Coord_MM{boolean} 75b13 75>32 80s7 81s16 82s16
+75i32 V{4|65I9} 76r7 76r39
+79V13*Is_Valid_Position_MM{boolean} 79b13 79>35 79>38 79>41
+79i35 X{4|65I9} 80r26
+79i38 Y{4|65I9} 81r35
+79i41 Z{4|65I9} 82r35
+85V13*Is_Bridge_Live{boolean} 85b13 86>7 87>7 88>7 89>7 90>7
+86m7 Magic{4|92M9} 91r8
+87m7 Version{4|92M9} 92r17
+88m7 In_Game{4|92M9} 93r17
+89m7 Heartbeat_Ms{4|95M9} 94r27 95r27
+90m7 Now_Ms{4|95M9} 94r17 95r18
+99R9*Warp_Bridge_Block 130e6
+100m7*Magic{4|92M9}
+101m7*Version{4|92M9}
+102m7*Heartbeat_Ms{4|95M9}
+103m7*In_Game{4|92M9}
+104m7*Transition_Busy{4|92M9}
+105m7*Current_Room_ID{4|92M9}
+106m7*Previous_Room_ID{4|92M9}
+107m7*Door_Count{4|92M9}
+108m7*Hook_Ready{4|92M9}
+109i7*Pos_X_MM{4|65I9}
+110i7*Pos_Y_MM{4|65I9}
+111i7*Pos_Z_MM{4|65I9}
+112m7*Reserved_Status{4|92M9}
+114m7*Cmd_Seq{4|92M9}
+115m7*Cmd_Type{4|92M9}
+116m7*Target_Room_ID{4|92M9}
+117i7*Target_X_MM{4|65I9}
+118i7*Target_Y_MM{4|65I9}
+119i7*Target_Z_MM{4|65I9}
+121m7*Ack_Seq{4|92M9}
+122m7*Last_Result_Code{4|92M9}
+123m7*Last_Result_Value{4|92M9}
+124m7*Reserved_Tail_0{4|92M9}
+125m7*Reserved_Tail_1{4|95M9}
+126m7*Reserved_Tail_2{4|95M9}
+127m7*Reserved_Tail_3{4|95M9}
+128m7*Reserved_Tail_4{4|95M9}
+X 6 lunar_warp_core.adb
+5V13 Pad_Label{5|40A12} 5b13 5>24 15l8 15t17 27s21
+5a24 S{string} 6r18 10r21 11r37 12r25 12r28
+8a7 Res{5|40A12} 12m10 14r14
+10i11 I{integer} 11r33 12r19 12r38
+17V13 Mk{5|42R9} 17b13 18>7 19>7 20>7 29l8 29t10 34s13 35s13 36s13 37s13
+. 38s13 39s13 40s13 41s13 42s13 43s13 44s13 45s13 46s13 47s13 48s13 49s13
+. 50s13 51s13 52s13 53s13 54s13 55s13 56s13 59s13 60s13 61s13 62s13 63s13
+. 64s13 65s13 66s13 67s13 68s13 69s13 70s13 71s13 72s13 73s13 74s13 75s13
+. 76s13 77s13 78s13 79s13 80s13 81s13 82s13 83s13 84s13 85s13 86s13 87s13
+. 88s13 89s13 90s13 91s13 92s13 93s13 96s13 97s13 98s13 99s13 100s13 101s13
+. 102s13 103s13 104s13 105s13 106s13 107s13 108s13 109s13 110s13 111s13 114s13
+. 115s13 116s13 117s13 118s13 121s13 122s13 123s13 124s13 125s13
+18m7 ID{4|92M9} 25r21
+19e7 Area{5|31E9} 26r21
+20a7 Text{string} 21r18 27r32 28r21
+31a4 Catalog(5|42R9) 129r7 135r13
+133i11 I{5|52I12} 134r33 135r22 136r20
+

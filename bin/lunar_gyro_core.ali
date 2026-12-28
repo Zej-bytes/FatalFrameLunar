@@ -1,0 +1,127 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U lunar_gyro_core%b	lunar_gyro_core.adb	7711c818 NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.bignums%s	s-bignum.adb		s-bignum.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_gyro_core%s	lunar_gyro_core.ads	e72c51dc EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_gyro_core.ads	20261227230404 b210ca39 lunar_gyro_core%s
+D lunar_gyro_core.adb	20261227230404 c5010221 lunar_gyro_core%b
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-bignum.ads		20260430083320 6cce4bfd system.bignums%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-shabig.ads		20260430083320 5417e075 system.shared_bignums%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [reset_filter lunar_gyro_core 31 14 none]
+G c Z s b [parse_hid_imu_report lunar_gyro_core 37 14 none]
+G c Z s b [process_gyro_sample lunar_gyro_core 47 14 none]
+G c Z s s [raw_imu_sampleIP lunar_gyro_core 16 9 none]
+G c Z s s [gyro_filter_stateIP lunar_gyro_core 23 9 none]
+G c Z b b [clamp_pix lunar_gyro_core 76 13 none]
+G r c none [parse_hid_imu_report lunar_gyro_core 37 14 none] [read_i16_le lunar_types 113 13 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r23
+62I9*Integer_16<short_integer> 5|17r20 18r20
+65I9*Integer_32<integer> 5|8r32
+68I9*Integer_64<long_long_integer> 5|25r19 26r19 27r19 28r19 6|6r27 7r27
+. 76r28 89r15 90r15 91r24 92r24 102r17 103r17 124r24 128r24 157r39 158r39
+81M9*Unsigned_8 6|19r13
+X 5 lunar_gyro_core.ads
+6K9*Lunar_Gyro_Core 59l5 59e20 6|3b14 170l5 170t20
+8I12*Pixel_Delta_Type{4|65I9} 52r24 53r24 6|76r47 79r12 86r24 87r24
+10E9*Controller_IMU_Kind 14e22 38r16 6|15r16
+11n7*IMU_None{10E9} 6|22r17 70r15
+12n7*IMU_DualSense{10E9} 6|29r15
+13n7*IMU_DualShock4{10E9} 6|45r15
+14n7*IMU_Switch_Pro{10E9} 6|60r15
+16R9*Raw_IMU_Sample 21e14 40r20 49r20 6|17r20 83r20
+17i7*Pitch_Rate{4|62I9} 6|21m18 33m23 39m23 48m23 54m23 64m23 103r36
+18i7*Yaw_Rate{4|62I9} 6|21m35 34m23 40m23 49m23 55m23 65m23 102r36
+19b7*Aim_Held{boolean} 6|21m50 35m23 41m23 50m23 56m23 66m23
+20b7*Valid{boolean} 6|21m69 36m23 42m23 51m23 57m23 67m23 97r21
+23R9*Gyro_Filter_State 29e14 31r37 48r27 6|9r37 82r27
+24i7*Cal_Count{natural} 6|11m14 106r13 113m19 113r35 114r22
+25i7*Bias_X{4|68I9} 6|11m30 108r19 108r52 111m19 111r35 115m22 115r35 125r19
+. 126r22 127r21
+26i7*Bias_Y{4|68I9} 6|11m43 109r27 109r60 112m19 112r35 116m22 116r35 129r19
+. 130r22 131r21
+27i7*Acc_X{4|68I9} 6|11m56 149r13 149r45 150m13 157m10 157r22 160r19 163m10
+. 163r22
+28i7*Acc_Y{4|68I9} 6|11m68 152r13 152r45 153m13 158m10 158r22 161r19 164m10
+. 164r22
+31U14*Reset_Filter 31<28 6|9b14 12l8 12t20
+31r28 St{23R9} 33r23 6|9b28 11m7
+37U14*Parse_HID_IMU_Report 38>7 39>7 40<7 6|14b14 74l8 74t28
+38e7 Kind{10E9} 42r34 6|15b7 22r10 28r12
+39a7 Report{7|21A9} 42r40 43r22 43r48 6|16b7 22r34 26r14 30r38 33r50 34r50
+. 35r37 37r41 39r50 40r50 41r37 46r38 48r50 49r50 50r37 52r41 54r50 55r50
+. 56r37 61r38 64r50 65r50 66r38
+40r7 Sample{16R9} 42r23 6|17b7 21m7 33m16 34m16 35m16 36m16 39m16 40m16 41m16
+. 42m16 48m16 49m16 50m16 51m16 54m16 55m16 56m16 57m16 64m16 65m16 66m16
+. 67m16
+47U14*Process_Gyro_Sample 48=7 49>7 50>7 51>7 52<7 53<7 6|81b14 168l8 168t27
+48r7 St{23R9} 55r23 56r35 57r35 6|82b7 106r10 108r16 108r49 109r24 109r57
+. 111m16 111r32 112m16 112r32 113m16 113r32 114r19 115m19 115r32 116m19 116r32
+. 125r16 126r19 127r18 129r16 130r19 131r18 149r10 149r42 150m10 152r10 152r42
+. 153m10 157m7 157r19 158m7 158r19 160r16 161r16 163m7 163r19 164m7 164r19
+49r7 Sample{16R9} 55r36 56r39 57r39 6|83b7 97r14 102r29 103r29
+50i7 Sens_Pct{7|41I12} 55r44 56r47 57r47 6|84b7 157r51 158r51
+51b7 Invert_Y{boolean} 55r54 57r57 6|85b7 144r10
+52i7 Delta_X{8I12} 56r23 6|86b7 94m7 166m7
+53i7 Delta_Y{8I12} 57r23 6|87b7 95m7 167m7
+X 6 lunar_gyro_core.adb
+5N4 Cal_Samples 106r25 114r34 115r44 116r44
+6i4 Deadzone{4|68I9} 137r23 140r23
+7i4 Sub_Scale{4|68I9} 160r27 161r27 163r38 164r38
+19m7 RID{4|81M9} 26m7 30r16 37r19 46r16 52r19 61r16
+76V13 Clamp_Pix{5|8I12} 76b13 76>24 166s18 167s18
+76i24 V{4|68I9} 77r10 78r13 79r30
+89i7 Raw_X{4|68I9} 102m7 107r17 111r44 133r20
+90i7 Raw_Y{4|68I9} 103m7 107r45 112r44 134r20
+91i7 Corr_X{4|68I9} 133m10 137r14 138m10 157r30
+91i15 Corr_Y{4|68I9} 134m10 140r14 141m10 145m10 145r21 158r30
+92i7 Out_X{4|68I9} 160m7 163r30 166r29
+92i14 Out_Y{4|68I9} 161m7 164r30 167r29
+124i10 BX{4|68I9} 133r28
+128i10 BY{4|68I9} 134r28
+X 7 lunar_types.ads
+5K9*Lunar_Types 5|4w6 4r23 7|145e16
+21A9*Byte_Array(4|81M9)<integer> 5|39r16 6|16r16
+41I12*Gyro_Sens_Range{natural} 5|50r20 6|84r20
+113V13*Read_I16_LE{4|62I9} 6|33s37 34s37 39s37 40s37 48s37 49s37 54s37 55s37
+. 64s37 65s37
+

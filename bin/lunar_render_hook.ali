@@ -1,0 +1,557 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_render_hook%b	lunar_render_hook.adb	7cdbcfc9 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_hdr_core%s	lunar_hdr_core.adb	lunar_hdr_core.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_telemetry%s	lunar_telemetry.adb	lunar_telemetry.ali
+W lunar_telemetry_core%s  lunar_telemetry_core.adb  lunar_telemetry_core.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+U lunar_render_hook%s	lunar_render_hook.ads	fcc7417b EE NE OO PK
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hdr_core.ads	20261226213804 ab546cf5 lunar_hdr_core%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_render_hook.ads	20261226185538 7e053f63 lunar_render_hook%s
+D lunar_render_hook.adb	20261226214312 ae528ed3 lunar_render_hook%b
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_render_hooks lunar_render_hook 11 14 none]
+G c Z s b [sync_render_hot_config lunar_render_hook 15 14 none]
+G c Z b b [to_hdr_fn lunar_render_hook 94 13 none]
+G c Z b b [to_rebuild_rts_fn lunar_render_hook 95 13 none]
+G c Z b b [u64_to_addr lunar_render_hook 96 13 none]
+G c Z b b [read_u8 lunar_render_hook 111 13 none]
+G c Z b b [write_u8 lunar_render_hook 117 14 none]
+G c Z b b [read_u16 lunar_render_hook 123 13 none]
+G c Z b b [read_u32 lunar_render_hook 129 13 none]
+G c Z b b [read_i32 lunar_render_hook 135 13 none]
+G c Z b b [write_i32 lunar_render_hook 141 14 none]
+G c Z b b [read_f32 lunar_render_hook 147 13 none]
+G c Z b b [write_f32 lunar_render_hook 153 14 none]
+G c Z b b [read_addr lunar_render_hook 159 13 none]
+G c Z b b [patch_u32_safe lunar_render_hook 165 13 none]
+G c Z b b [patch_direct_slot lunar_render_hook 180 13 none]
+G c Z b b [f32_to_milli lunar_render_hook 204 13 none]
+G c Z b b [hooked_hdr_update lunar_render_hook 219 14 none]
+G c Z b b [sync_adaptation_dt lunar_render_hook 414 14 none]
+G c Z b b [sync_native_fxaa_gate lunar_render_hook 438 14 none]
+G c Z b b [sync_shadow_tier lunar_render_hook 457 14 none]
+G c Z b b [verify_adapt_site lunar_render_hook 525 13 none]
+G c Z b b [verify_fxaa_site lunar_render_hook 535 13 none]
+G c Z b b [verify_shadow_sites lunar_render_hook 546 13 none]
+G c Z b b [hooked_rebuild_internal_rts lunar_render_hook 571 14 none]
+G c Z b b [alloc_near_trampoline lunar_render_hook 622 13 none]
+G c Z b b [install_supersampling_hook lunar_render_hook 653 14 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [getmodulehandlea lunar_win32_ffi 44 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [compute_adaptation_dt_bits lunar_hdr_core 43 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [get_shadow_tier_dims lunar_hdr_core 28 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [virtualalloc lunar_win32_ffi 65 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [getcurrentprocess lunar_win32_ffi 72 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [flushinstructioncache lunar_win32_ffi 75 13 none]
+G r c none [install_render_hooks lunar_render_hook 11 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [compute_adaptation_dt_bits lunar_hdr_core 43 13 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [get_shadow_tier_dims lunar_hdr_core 28 13 none]
+G r c none [sync_render_hot_config lunar_render_hook 15 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [patch_u32_safe lunar_render_hook 165 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [patch_direct_slot lunar_render_hook 180 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [hooked_hdr_update lunar_render_hook 219 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_hdr_update lunar_render_hook 219 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [hooked_hdr_update lunar_render_hook 219 14 none] [current_ab_postfx_mode lunar_telemetry 16 13 none]
+G r c none [hooked_hdr_update lunar_render_hook 219 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_hdr_update lunar_render_hook 219 14 none] [update_live_hdr_telemetry lunar_telemetry 22 14 none]
+G r c none [sync_adaptation_dt lunar_render_hook 414 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [sync_adaptation_dt lunar_render_hook 414 14 none] [compute_adaptation_dt_bits lunar_hdr_core 43 13 none]
+G r c none [sync_adaptation_dt lunar_render_hook 414 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_adaptation_dt lunar_render_hook 414 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [sync_native_fxaa_gate lunar_render_hook 438 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [sync_native_fxaa_gate lunar_render_hook 438 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [sync_shadow_tier lunar_render_hook 457 14 none] [get_shadow_tier_dims lunar_hdr_core 28 13 none]
+G r c none [sync_shadow_tier lunar_render_hook 457 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_shadow_tier lunar_render_hook 457 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [sync_shadow_tier lunar_render_hook 457 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [hooked_rebuild_internal_rts lunar_render_hook 571 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_rebuild_internal_rts lunar_render_hook 571 14 none] [compute_supersampled_res lunar_hdr_core 78 13 none]
+G r c none [hooked_rebuild_internal_rts lunar_render_hook 571 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [alloc_near_trampoline lunar_render_hook 622 13 none] [virtualalloc lunar_win32_ffi 65 13 none]
+G r c none [install_supersampling_hook lunar_render_hook 653 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [install_supersampling_hook lunar_render_hook 653 14 none] [virtualalloc lunar_win32_ffi 65 13 none]
+G r c none [install_supersampling_hook lunar_render_hook 653 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [install_supersampling_hook lunar_render_hook 653 14 none] [getcurrentprocess lunar_win32_ffi 72 13 none]
+G r c none [install_supersampling_hook lunar_render_hook 653 14 none] [flushinstructioncache lunar_win32_ffi 75 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 9|3r6 94r30 95r38 96r32
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 9|3w10 94r34 95r42 96r36
+X 3 interfac.ads
+47K9*Interfaces 247e15 9|4w6 4r35 5r6 5r35 147r46 148r11 153r47 154r11 204r33
+. 205r16 253r35 254r35 255r35 256r35 257r35 258r35 259r35 260r35 261r35 262r35
+. 263r35 264r35 265r35 266r35 267r35 268r35 269r35 270r35 291r35 292r24 307r35
+. 308r24 318r35 319r24 326r35 327r24 391r29
+65I9*Integer_32<integer> 9|135r46 136r11 141r47 142r11 204r62 209r17 576r16
+. 577r16 595r39 596r43 601r19 601r53
+68I9*Integer_64<long_long_integer> 9|657r19 685r17 685r51
+81M9*Unsigned_8 9|111r45 112r11 117r46 118r11 252r35 271r35 703r20
+84M9*Unsigned_16 9|123r46 124r11
+92M9*Unsigned_32 9|107r27 129r46 130r11 165r55 168r18 416r26 428r44 451r37
+. 469r38 470r50 471r50 472r50 475r50 476r50 477r50 478r50 482r43 484r44 488r41
+. 490r41 492r41 494r41 498r40 500r40 502r40 504r40 509r52 520r52 600r19 658r19
+. 672r51 680r51 688r51 709r21 711r21 718r51 722r51 755r48 759r48 764r45 775r44
+. 785r40 796r55 801r52
+95M9*Unsigned_64 9|96r58 659r19 700r19 709r34 729r51
+184V13*Shift_Right{95M9} 9|703s32
+X 4 i-c.ads
+33K20*C 605e17 9|5w17 5r46 147r57 148r22 153r58 154r22 204r44 205r27 253r46
+. 254r46 255r46 256r46 257r46 258r46 259r46 260r46 261r46 262r46 263r46 264r46
+. 265r46 266r46 267r46 268r46 269r46 270r46 291r46 292r35 307r46 308r35 318r46
+. 319r35 326r46 327r35 391r40
+92M9*size_t 9|191r24 197r24
+101F9*C_float<float> 9|147r59 148r24 153r60 154r24 204r46 205r29 253r48 254r48
+. 255r48 256r48 257r48 258r48 259r48 260r48 261r48 262r48 263r48 264r48 265r48
+. 266r48 267r48 268r48 269r48 270r48 291r48 292r37 307r48 308r37 318r48 319r37
+. 326r48 327r37 391r42
+X 5 lunar_config.ads
+6K9*Lunar_Config 171e17 8|3w6 3r24
+12R9*Mod_Config 133e14 8|15r44 9|230r25 414r40 438r43 457r38 575r25 730r27
+. 812r44
+40e7*AA_Mode{12|74E9} 9|442r22
+90b7*Enable_FPS_Unlock{boolean} 9|419r17 433r26
+91i7*Target_FPS{12|40I12} 9|419r40 433r53
+110b7*Enable_HDR_PostFX_Hook{boolean} 9|245r25
+111b7*Fix_HDR_Adaptation_FPS{boolean} 9|419r56 431r24
+112b7*Native_FXAA_Off{boolean} 9|441r22
+113b7*Disable_Film_Grain{boolean} 9|274r23
+114b7*Disable_Vignette{boolean} 9|277r23
+115b7*Disable_DOF{boolean} 9|283r23
+116b7*Disable_Frameskip_FX{boolean} 9|286r23
+117i7*HDR_Exposure_Scale_Pct{12|42I12} 9|289r23 292r50 296r29
+118i7*HDR_Bloom_Scale_Pct{12|25I12} 9|305r23 308r50
+119i7*HDR_Darkness_Scale_Pct{12|25I12} 9|316r23 319r50
+120i7*HDR_Adapt_Speed_Pct{12|43I12} 9|324r23 327r50
+123e7*Shadow_Quality_Tier{12|48E9} 9|458r47 792r17
+125i7*Render_Scale_Pct{12|45I12} 9|584r50 593r63 603r48
+X 6 lunar_hdr_core.ads
+6K9*Lunar_HDR_Core 90e19 9|9w6 9r35
+8I12*Shadow_Dim_Range{positive}
+11m4*Retail_Adapt_Dt_30FPS_Bits{3|92M9} 9|107r42 417r25 429r27 532r59
+15R9*Shadow_Tier_Dims 26e14 9|459r23
+16i7*Cascade_W_Low{8I12} 9|469r56 470r68 511r47
+17i7*Cascade_W_High{8I12} 9|471r68 472r68 513r43
+18i7*Cascade_H_Low0{8I12} 9|475r68
+19i7*Cascade_H_Low1{8I12} 9|476r68 512r36
+20i7*Cascade_H_High0{8I12} 9|477r68
+21i7*Cascade_H_High1{8I12} 9|478r68 514r36
+22i7*Primary_Spot_Low{8I12} 9|482r61
+23i7*Primary_Spot_High{8I12} 9|484r62 515r50
+24i7*Secondary_Spot{8I12} 9|488r59 490r59 492r59 494r59 516r50
+25i7*High_Spot{8I12} 9|498r58 500r58 502r58 504r58 517r49
+28V13*Get_Shadow_Tier_Dims{15R9} 9|459s43
+31V13*Shadow_Tier_Name{string} 9|510s26
+43V13*Compute_Adaptation_Dt_Bits{3|92M9} 9|418s15
+68I12*Render_Width_Range{positive}
+69I12*Render_Height_Range{positive}
+71R9*Scaled_Resolution 74e14 9|591r31
+72i7*Width{68I12} 9|595r55 602r49
+73i7*Height{69I12} 9|596r59 602r84
+78V13*Compute_Supersampled_Res{71R9} 9|592s18
+X 7 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40e21 9|12w6 12r35
+21V13*Current_Config{5|12R9} 9|230s39 575s39 730s41
+35U14*Log_Line 9|240s10 809s10
+X 8 lunar_render_hook.ads
+5K9*Lunar_Render_Hook 17l5 17e22 9|15b14 825l5 825t22
+11U14*Install_Render_Hooks 9|727b14 810l8 810t28
+15U14*Sync_Render_Hot_Config 15>38 9|812b14 823l8 823t30
+15r38 Cfg{5|12R9} 9|812b38 817r27 818r30 819r25
+X 9 lunar_render_hook.adb
+19i4 RVA_HDR_VTable_Slot2{21|54I9} 748r49 755r61 759r61 764r58
+20i4 RVA_HDR_Slot2_Thunk{21|54I9} 749r49
+25i4 RVA_HDR_Adapt_OpPrefix{21|54I9} 526r39
+26i4 RVA_HDR_Adapt_Dt_Imm{21|54I9} 425r41 428r57 532r35 775r57
+30i4 RVA_FXAA_Getter_Code{21|54I9} 536r39
+31i4 RVA_FXAA_Enable_Byte{21|54I9} 448r32 451r50 785r53
+34i4 RVA_Cascade_W_Table{21|54I9} 460r49 509r65 520r65 547r39 796r68 801r65
+35i4 RVA_Cascade_H_Table{21|54I9} 461r49 548r39
+38i4 RVA_Rebuild_RT_Prefix{21|54I9} 654r46
+39i4 RVA_Rebuild_RT_Call{21|54I9} 600r32 655r46 672r64 680r64 688r64 718r64
+. 722r64
+40i4 RVA_Rebuild_RT_Thunk{21|54I9} 706r55
+41i4 RVA_Spot_Pri_Low{21|54I9} 482r25 558r35
+42i4 RVA_Spot_Pri_High{21|54I9} 484r25 559r35
+43i4 RVA_Spot_Sec_1{21|54I9} 488r25 560r35
+44i4 RVA_Spot_Sec_2{21|54I9} 490r25 561r35
+45i4 RVA_Spot_Sec_3{21|54I9} 492r25 562r35
+46i4 RVA_Spot_Sec_4{21|54I9} 494r25 563r35
+47i4 RVA_Spot_Hi_1{21|54I9} 498r25 564r34 565r35
+48i4 RVA_Spot_Hi_2{21|54I9} 500r25 566r35
+49i4 RVA_Spot_Hi_3{21|54I9} 502r25 567r35
+50i4 RVA_Spot_Hi_4{21|54I9} 504r25 568r35
+53i4 Off_Out_Exposure{21|54I9} 393r70
+54i4 Off_Out_Range_Min{21|54I9} 394r70
+55i4 Off_Out_Range_Max{21|54I9} 395r70
+56i4 Off_Out_Adapt_Rate{21|54I9} 396r70
+57i4 Off_Out_Adapt_Dt{21|54I9} 391r70
+58i4 Off_Out_Bloom_Weight{21|54I9} 398r70
+60i4 Off_In_Grain_Enable{21|54I9} 252r65 275r36 334r33 342r33 364r31 402r56
+61i4 Off_In_Vignette_0{21|54I9} 253r76 278r37 335r34 343r34 365r31 401r70
+62i4 Off_In_Vignette_1{21|54I9} 254r76 279r37 336r34 344r34 366r31
+63i4 Off_In_Vignette_2{21|54I9} 255r76 280r37 337r34 345r34 367r31
+64i4 Off_In_Vignette_3{21|54I9} 256r76 281r37 338r34 346r34 368r31
+65i4 Off_Out_Darkness{21|54I9} 399r70
+66i4 Off_In_Darkness{21|54I9} 257r76 321r40 353r34 369r31
+67i4 Off_In_Dof_Weight{21|54I9} 258r76 284r37 339r34 347r34 370r31 400r70
+69i4 Off_In_Exp_Base{21|54I9} 259r76 294r40 371r31
+70i4 Off_In_RngMin_Base{21|54I9} 261r76 300r43 373r31
+71i4 Off_In_RngMax_Base{21|54I9} 263r76 297r43 375r31
+72i4 Off_In_Adapt_Base{21|54I9} 265r76 329r40 377r31
+73i4 Off_In_BloomW_Base{21|54I9} 267r76 310r40 349r34 379r31
+74i4 Off_In_BloomS_Base{21|54I9} 269r76 312r40 351r34 381r31
+76i4 Off_In_Exp_Delta{21|54I9} 260r76 295r40 372r31
+77i4 Off_In_RngMin_Delta{21|54I9} 262r76 301r43 374r31
+78i4 Off_In_RngMax_Delta{21|54I9} 264r76 298r43 376r31
+79i4 Off_In_Adapt_Delta{21|54I9} 266r76 330r40 378r31
+80i4 Off_In_BloomW_Delta{21|54I9} 268r76 311r40 350r34 380r31
+81i4 Off_In_BloomS_Delta{21|54I9} 270r76 313r40 352r34 382r31
+83i4 Off_In_Frameskip_En{21|54I9} 271r65 287r36 340r33 348r33 383r31 404r56
+85P9 HDR_Update_Fn 86>7 87>7 88>7 94r65 105r27
+86m7 This{14|67M9}
+87m7 Param_2{14|67M9}
+88m7 Param_3{14|67M9}
+91P9 Rebuild_RTs_Fn 91>45 95r73 106r27
+91m45 Screen_Ctx{14|67M9}
+94V13 To_HDR_Fn[2|23]{85P9} 753s37
+95V13 To_Rebuild_RTs_Fn[2|23]{91P9} 706s29
+96V13 U64_To_Addr[2|23]{14|67M9} 729s38
+98m4 G_Image_Base{14|67M9} 425r26 448r17 460r34 461r34 482r10 484r10 488r10
+. 490r10 492r10 494r10 498r10 500r10 502r10 504r10 743m7
+99b4 G_Installed{boolean} 733r10 744m7 814r14
+100b4 G_Logged_HDR_Frame{boolean} 238r14 239m10
+101b4 G_Adapt_Site_Valid{boolean} 421r14 771m10
+102b4 G_FXAA_Site_Valid{boolean} 444r14 781m10
+103b4 G_Shadow_Sites_Valid{boolean} 464r14 791m10
+105p4 G_Orig_HDR_Update{85P9} 234r10 248r10 357r16 753m16
+106p4 G_Orig_Rebuild_RTs{91P9} 580r10 608r7 706m7
+107m4 G_Adapt_Dt_Applied{3|92M9} 421r51 426m10
+108b4 G_FXAA_Disabled_Now{boolean} 403r39 444r55 449m7
+109e4 G_Shadow_Tier_Now{12|48E9} 464r50 507m10
+111V13 Read_U8{3|81M9} 111b13 111>22 115l8 115t15 252s49 271s49 402s40 404s40
+. 529s14 530s18 539s14 540s18 541s18 543s18 564s18 664s10 665s17 666s17 667s17
+. 668s17
+111m22 Addr{14|67M9} 112r38
+112m7 V{3|81M9} 114r14
+117U14 Write_U8 117b14 117>24 117>40 121l8 121t16 275s19 287s19 334s16 340s16
+. 342s16 348s16 364s13 383s13 448s7 694s7 695s7 696s7 697s7 698s7 699s7 702s10
+117m24 Addr{14|67M9} 118r38
+117m40 Val{3|81M9} 120r12
+118m7 V{3|81M9} 120m7
+123V13 Read_U16{3|84M9} 123b13 123>23 127l8 127t16 737s10
+123m23 Addr{14|67M9} 124r39
+124m7 V{3|84M9} 126r14
+129V13 Read_U32{3|92M9} 129b13 129>23 133l8 133t16 531s18 532s18 542s18 550s14
+. 551s18 552s18 553s18 554s18 555s18 556s18 557s18 558s18 559s18 560s18 561s18
+. 562s18 563s18 565s18 566s18 567s18 568s18 669s17
+129m23 Addr{14|67M9} 130r39
+130m7 V{3|92M9} 132r14
+135V13 Read_I32{3|65I9} 135b13 135>23 139l8 139t16 585s20 586s20
+135m23 Addr{14|67M9} 136r38
+136i7 V{3|65I9} 138r14
+141U14 Write_I32 141b14 141>25 141>41 145l8 145t17 595s16 596s16 611s10 612s10
+. 617s13 618s13
+141m25 Addr{14|67M9} 142r38
+141i41 Val{3|65I9} 144r12
+142i7 V{3|65I9} 144m7
+147V13 Read_F32{4|101F9} 147b13 147>23 151l8 151t16 253s59 254s59 255s59
+. 256s59 257s59 258s59 259s59 260s59 261s59 262s59 263s59 264s59 265s59 266s59
+. 267s59 268s59 269s59 270s59 391s53 393s53 394s53 395s53 396s53 398s53 399s53
+. 400s53 401s53
+147m23 Addr{14|67M9} 148r48
+148f7 V{4|101F9} 150r14
+153U14 Write_F32 153b14 153>25 153>41 157l8 157t17 278s19 279s19 280s19 281s19
+. 284s19 294s22 295s22 297s25 298s25 300s25 301s25 310s22 311s22 312s22 313s22
+. 321s22 329s22 330s22 335s16 336s16 337s16 338s16 339s16 343s16 344s16 345s16
+. 346s16 347s16 349s16 350s16 351s16 352s16 353s16 365s13 366s13 367s13 368s13
+. 369s13 370s13 371s13 372s13 373s13 374s13 375s13 376s13 377s13 378s13 379s13
+. 380s13 381s13 382s13
+153m25 Addr{14|67M9} 154r48
+153f41 Val{4|101F9} 156r12
+154f7 V{4|101F9} 156m7
+159V13 Read_Addr{14|67M9} 159b13 159>24 163l8 163t17 751s13
+159m24 Addr{14|67M9} 160r35
+160m7 V{14|67M9} 162r14
+165V13 Patch_U32_Safe{boolean} 165b13 165>29 165>45 178l8 178t22 425s10 469s13
+. 470s25 471s25 472s25 475s25 476s25 477s25 478s25 481s25 483s25 487s25 489s25
+. 491s25 493s25 497s25 499s25 501s25 503s25 714s10
+165m29 Addr{14|67M9} 168r46 170r26 174r26
+165m45 New_Val{3|92M9} 173r17
+166m7 Old_Prot{13|13M9} 170m51 170r51 174r35
+167m7 Dummy{13|13M9} 174m45 174r45
+168m7 Target{3|92M9} 173m7
+180V13 Patch_Direct_Slot{boolean} 180b13 181>7 182>7 183<7 202l8 202t25 752s16
+181m7 Slot_Addr{14|67M9} 187r42 191r13 197r13
+182m7 Replacement{14|67M9} 195r19
+183m7 Original{14|67M9} 189m7
+185m7 Old_Prot{13|13M9} 191m67 191r67 197r51
+186m7 Dummy{13|13M9} 197m61 197r61
+187m7 Slot_Val{14|67M9} 189r19 195m7
+204V13 F32_To_Milli{3|65I9} 204b13 204>27 217l8 217t20 393s39 394s39 395s39
+. 396s39 397s39 398s39 399s39 400s39 401s39
+204f27 Val{4|101F9} 207r10 207r34 208r20 210r13 212r13
+205f7 Scaled{4|101F9} 208m10 209r29
+219U14 Hooked_HDR_Update 220>7 221>7 222>7 225b14 412l8 412t25 752r46
+220m7 This{14|67M9} 226b7 243r10 248r29 252r58 253r69 254r69 255r69 256r69
+. 257r69 258r69 259r69 260r69 261r69 262r69 263r69 264r69 265r69 266r69 267r69
+. 268r69 269r69 270r69 271r58 275r29 278r30 279r30 280r30 281r30 284r30 287r29
+. 294r33 295r33 297r36 298r36 300r36 301r36 310r33 311r33 312r33 313r33 321r33
+. 329r33 330r33 334r26 335r27 336r27 337r27 338r27 339r27 340r26 342r26 343r27
+. 344r27 345r27 346r27 347r27 348r26 349r27 350r27 351r27 352r27 353r27 357r35
+. 364r24 365r24 366r24 367r24 368r24 369r24 370r24 371r24 372r24 373r24 374r24
+. 375r24 376r24 377r24 378r24 379r24 380r24 381r24 382r24 383r24 388r10 391r63
+. 393r63 394r63 395r63 396r63 398r63 399r63 400r63 401r63 402r49 404r49
+221m7 Param_2{14|67M9} 227b7 248r35 357r41
+222m7 Param_3{14|67M9} 228b7 248r44 357r50
+230r7 Cfg{5|12R9} 245r21 274r19 277r19 283r19 286r19 289r19 292r46 296r25
+. 305r19 308r46 316r19 319r46 324r19 327r46
+231b7 Bypass{boolean} 244r17
+232e7 Mode{12|53E9} 246r17 273r16 333r19 341r19
+252m13 S_Grain{3|81M9} 364r52
+253f13 S_Vig0{4|101F9} 365r50
+254f13 S_Vig1{4|101F9} 366r50
+255f13 S_Vig2{4|101F9} 367r50
+256f13 S_Vig3{4|101F9} 368r50
+257f13 S_Dark{4|101F9} 321r57 369r48
+258f13 S_Dof{4|101F9} 370r50
+259f13 S_ExpB{4|101F9} 294r57 371r48
+260f13 S_ExpD{4|101F9} 295r58 372r49
+261f13 S_RMinB{4|101F9} 300r63 373r51
+262f13 S_RMinD{4|101F9} 301r64 374r52
+263f13 S_RMaxB{4|101F9} 297r63 375r51
+264f13 S_RMaxD{4|101F9} 298r64 376r52
+265f13 S_AdpB{4|101F9} 329r59 377r50
+266f13 S_AdpD{4|101F9} 330r60 378r51
+267f13 S_BlmWB{4|101F9} 310r60 379r51
+268f13 S_BlmWD{4|101F9} 311r61 380r52
+269f13 S_BlmSB{4|101F9} 312r60 381r51
+270f13 S_BlmSD{4|101F9} 313r61 382r52
+271m13 S_Fskip{3|81M9} 383r52
+291f22 K{4|101F9} 294r66 295r67 297r73 298r74 300r73 301r74
+307f22 K{4|101F9} 310r70 311r71 312r70 313r71
+318f22 K{4|101F9} 321r66
+326f22 K{4|101F9} 329r68 330r69
+390r13 Snap{11|14R9} 393m13 394m13 395m13 396m13 397m13 398m13 399m13 400m13
+. 401m13 402m13 403m13 404m13 405m13 406r40
+391f13 Dt_S{4|101F9} 397r53
+414U14 Sync_Adaptation_Dt 414b14 414>34 436l8 436t26 772s10 817s7
+414r34 Cfg{5|12R9} 419r13 419r36 419r52 431r20 433r22 433r49
+415b7 Bypass{boolean} 417r13 430r17
+416m7 Desired{3|92M9} 421r41 425r63 426r32 429r17
+438U14 Sync_Native_FXAA_Gate 438b14 438>37 455l8 455t29 782s10 818s7
+438r37 Cfg{5|12R9} 441r18 442r18
+439b7 Want_Disable{boolean} 444r40 448r58 449r30 452r14 453r14
+457U14 Sync_Shadow_Tier 457b14 457>32 523l8 523t24 793s13 819s7
+457r32 Cfg{5|12R9} 458r43
+458e7 Tier{12|48E9} 459r65 464r43 507r31 510r44
+459r7 Dims{6|15R9} 469r51 470r63 471r63 472r63 475r63 476r63 477r63 478r63
+. 482r56 484r57 488r54 490r54 492r54 494r54 498r53 500r53 502r53 504r53 511r42
+. 512r31 513r38 514r31 515r45 516r45 517r44
+460m7 CW{14|67M9} 469r29 470r41 471r41 472r41
+461m7 CH{14|67M9} 475r41 476r41 477r41 478r41
+462b7 Ok{boolean} 469m7 470m7 470r13 471m7 471r13 472m7 472r13 475m7 475r13
+. 476m7 476r13 477m7 477r13 478m7 478r13 481m7 481r13 483m7 483r13 487m7
+. 487r13 489m7 489r13 491m7 491r13 493m7 493r13 497m7 497r13 499m7 499r13
+. 501m7 501r13 503m7 503r13 506r10
+525V13 Verify_Adapt_Site{boolean} 525b13 525>32 533l8 533t25 770s10
+525m32 Base{14|67M9} 526r32 532r28
+526m7 Op{14|67M9} 529r23 530r27 531r28
+535V13 Verify_FXAA_Site{boolean} 535b13 535>31 544l8 544t24 780s10
+535m31 Base{14|67M9} 536r32
+536m7 Op{14|67M9} 539r23 540r27 541r27 542r28 543r27
+546V13 Verify_Shadow_Sites{boolean} 546b13 546>34 569l8 569t27 790s10
+546m34 Base{14|67M9} 547r32 548r32 558r28 559r28 560r28 561r28 562r28 563r28
+. 564r27 565r28 566r28 567r28 568r28
+547m7 CW{14|67M9} 550r24 551r28 552r28 553r28
+548m7 CH{14|67M9} 554r28 555r28 556r28 557r28
+571U14 Hooked_Rebuild_Internal_RTs 571>43 574b14 620l8 620t35 700r44
+571m43 Screen_Ctx{14|67M9} 574b43 584r10 585r30 586r30 595r27 596r27 608r27
+. 610r26 611r21 612r21 616r29 617r24 618r24
+575r7 Cfg{5|12R9} 584r46 593r59 603r44
+576i7 Base_W{3|65I9} 585m10 587r13 587r36 593r31 601r37 611r33 617r36
+577i7 Base_H{3|65I9} 586m10 588r21 588r44 593r50 601r71 612r37 618r40
+578b7 Scaled{boolean} 597m16 610r10 616r13
+591r16 Res{6|71R9} 595r51 596r55 602r45 602r80
+622V13 Alloc_Near_Trampoline{14|67M9} 622b13 622>36 651l8 651t29 677s16
+622m36 Anchor{14|67M9} 623r60
+623m7 Anchor_Int{21|92M9} 630r13 631r27 642r24
+624m7 Step{21|92M9} 630r26 631r40 642r37
+625m7 Try_Addr{21|92M9} 631m13 633r28 642m10 644r25
+626m7 Got{14|67M9} 632m13 635r16 636r23 643m10 646r13 647r20
+629i11 K{integer} 630r50 631r64
+641i11 K{integer} 642r61
+653U14 Install_Supersampling_Hook 653b14 653>42 725l8 725t34 806s7
+653m42 Base{14|67M9} 654r39 655r39 677r39 706r48
+654m7 Prefix{14|67M9} 664r19 665r26 666r26 667r26
+655m7 Call_Site{14|67M9} 668r26 669r27 685r75 714r26 716r59
+656m7 Tramp{14|67M9} 677m7 678r10 685r41 694r17 695r17 696r17 697r17 698r17
+. 699r17 702r20 715r59
+657i7 Rel_64{3|68I9} 685m7 686r10 686r42 708r10 709r65 711r34
+658m7 Rel_U32{3|92M9} 709m10 711m10 714r41
+659m7 Target_U{3|95M9} 700m7 703r45
+660i7 Ign{13|14I9} 661r28 715m10 716m10
+701i11 B{integer} 702r48 703r55
+728m7 HMod{13|11M9} 729r64 733r30
+729m7 Base{14|67M9} 733r57 737r20 743r23 748r42 749r42 770r29 780r28 790r31
+. 806r35
+730r7 Cfg{5|12R9} 772r30 782r33 792r13 793r31
+731m7 Orig_Ptr{14|67M9} 752m73 752r73 753r48
+748m10 Slot_Addr{14|67M9} 751r24 752r35
+749m10 Expected{14|67M9} 751r37
+X 10 lunar_telemetry.ads
+8K9*Lunar_Telemetry 9|13w6 13r35 10|49e20
+15V13*Is_AB_Bypass_Active{boolean} 9|231s36 415s37 440s13
+16V13*Current_AB_PostFX_Mode{12|53E9} 9|232s48
+22U14*Update_Live_HDR_Telemetry 9|406s13
+42U14*Record_Patch_Status 9|427s10 450s7 508s10 519s10 598s16 671s10 679s10
+. 687s10 717s10 721s10 738s10 754s16 758s16 763s13 774s10 784s10 795s13 800s10
+X 11 lunar_telemetry_core.ads
+6K9*Lunar_Telemetry_Core 9|10w6 10r35 11|111e25
+14R9*HDR_Telemetry_Sample 9|390r20 11|28e14
+15i7*Exposure_Milli{3|65I9} 9|393m18
+16i7*Range_Min_Milli{3|65I9} 9|394m18
+17i7*Range_Max_Milli{3|65I9} 9|395m18
+18i7*Adapt_Rate_Milli{3|65I9} 9|396m18
+19i7*Adapt_Dt_Ms_Milli{3|65I9} 9|397m18
+20i7*Bloom_W_Milli{3|65I9} 9|398m18
+21i7*Darkness_Milli{3|65I9} 9|399m18
+22i7*Dof_Milli{3|65I9} 9|400m18
+23i7*Vignette_Milli{3|65I9} 9|401m18
+24b7*Grain_On{boolean} 9|402m18
+25b7*Fxaa_Disabled{boolean} 9|403m18
+26b7*Frameskip_On{boolean} 9|404m18
+27b7*Valid{boolean} 9|405m18
+X 12 lunar_types.ads
+5K9*Lunar_Types 9|8w6 8r35 12|145e16
+25I12*Percent_Range{natural}
+40I12*FPS_Target_Range{natural}
+42I12*Exposure_Scale_Range{positive}
+43I12*Adapt_Speed_Range{positive}
+45I12*Render_Scale_Range{positive}
+48E9*Shadow_Tier_Kind 9|109r27 458r23 12|51e20
+49n7*Shadow_Vanilla{48E9} 9|109r47 792r40
+53E9*AB_PostFX_Mode_Kind 9|232r25 12|57e29
+54n7*AB_All_Modded{53E9} 9|273r23
+55n7*AB_Vanilla_HDR_Only{53E9} 9|246r24
+56n7*AB_Clean_No_Grain_Vig_DOF{53E9} 9|333r26
+57n7*AB_Raw_Minimal_PostFX{53E9} 9|341r26
+75n7*AA_Vanilla_FXAA{74E9} 9|442r33
+X 13 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 9|11w6 11r35 13|275e20
+10M9*Win_Handle<3|95M9>
+11M9*Win_HModule<3|95M9> 9|728r27
+13M9*Win_DWORD<3|92M9> 9|166r26 167r26 185r26 186r26
+14I9*Win_BOOL<3|65I9> 9|660r19
+19m4*Null_Module{11M9} 9|733r37
+21m4*PAGE_READWRITE{13M9} 9|170r35 191r51
+22m4*PAGE_EXECUTE_READWRITE{13M9} 9|634r43 645r40
+23m4*MEM_COMMIT{13M9} 9|634r16 645r13
+24m4*MEM_RESERVE{13M9} 9|634r30 645r27
+44V13*GetModuleHandleA{11M9} 9|728s42
+58V13*VirtualProtect{14I9} 9|170s10 174s10 190s10 196s10
+65V13*VirtualAlloc{14|67M9} 9|632s20 643s17
+72V13*GetCurrentProcess{10M9} 9|715s40 716s40
+75V13*FlushInstructionCache{14I9} 9|715s17 716s17
+X 14 system.ads
+37K9*System 9|6w6 6r35 7r6 7r35 14|214e11
+67M9*Address 9|86r17 87r17 88r17 91r58 94r56 95r64 96r71 98r27 111r29 117r31
+. 123r30 129r30 135r30 141r32 147r30 153r32 159r31 159r47 160r11 165r36 181r21
+. 182r21 183r25 187r18 191r32 197r32 220r17 221r17 222r17 226r17 227r17 228r17
+. 460r23 461r23 525r39 526r21 535r38 536r21 546r41 547r21 548r21 571r56 574r56
+. 622r45 622r61 626r20 653r49 654r28 655r28 656r19 729r27 731r18 748r31 749r31
+69m4*Null_Address{67M9} 9|98r38 243r17 388r18 584r24 610r40 616r43 635r23
+. 646r20 650r14 678r18 728r60 731r29 733r64
+81V14*"="{boolean} 9|243r15 388r15 584r21 610r37 616r40 635r20 646r17 678r16
+. 733r62 751r35
+X 21 s-stoele.ads
+43K16*Storage_Elements 9|7w13 7r42 21|104e28
+54I9*Storage_Offset<long_long_integer> 9|19r38 20r38 25r38 26r38 30r38 31r38
+. 34r38 35r38 38r38 39r38 40r38 41r38 42r38 43r38 44r38 45r38 46r38 47r38
+. 48r38 49r38 50r38 53r38 54r38 55r38 56r38 57r38 58r38 60r38 61r38 62r38
+. 63r38 64r38 65r38 66r38 67r38 69r38 70r38 71r38 72r38 73r38 74r38 76r38
+. 77r38 78r38 79r38 80r38 81r38 83r38 702r28
+74V14*"+"{14|67M9} 9|252r63 253r74 254r74 255r74 256r74 257r74 258r74 259r74
+. 260r74 261r74 262r74 263r74 264r74 265r74 266r74 267r74 268r74 269r74 270r74
+. 271r63 275r34 278r35 279r35 280r35 281r35 284r35 287r34 294r38 295r38 297r41
+. 298r41 300r41 301r41 310r38 311r38 312r38 313r38 321r38 329r38 330r38 334r31
+. 335r32 336r32 337r32 338r32 339r32 340r31 342r31 343r32 344r32 345r32 346r32
+. 347r32 348r31 349r32 350r32 351r32 352r32 353r32 364r29 365r29 366r29 367r29
+. 368r29 369r29 370r29 371r29 372r29 373r29 374r29 375r29 376r29 377r29 378r29
+. 379r29 380r29 381r29 382r29 383r29 391r68 393r68 394r68 395r68 396r68 398r68
+. 399r68 400r68 401r68 402r54 404r54 425r39 448r30 460r47 461r47 469r32 470r44
+. 471r44 472r44 475r44 476r44 477r44 478r44 482r23 484r23 488r23 490r23 492r23
+. 494r23 498r23 500r23 502r23 504r23 526r37 529r26 530r30 531r31 532r33 536r37
+. 539r26 540r30 541r30 542r31 543r30 547r37 548r37 550r27 551r31 552r31 553r31
+. 554r31 555r31 556r31 557r31 558r33 559r33 560r33 561r33 562r33 563r33 564r32
+. 565r33 566r33 567r33 568r33 586r41 596r38 612r32 618r35 654r44 655r44 664r26
+. 665r33 666r33 667r33 668r36 669r37 685r85 694r23 695r23 696r23 697r23 698r23
+. 699r23 702r26 706r53 714r36 748r47 749r47
+79V14*"-"{14|67M9} 9|564r48
+92M9*Integer_Address 9|623r29 624r29 625r20 630r33 631r47 642r44
+96V13*To_Address{14|67M9} 9|633s16 644s13
+100V13*To_Integer{92M9} 9|623s48 685s29 685s63 700s32
+

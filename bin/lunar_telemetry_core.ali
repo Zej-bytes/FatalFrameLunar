@@ -1,0 +1,241 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_telemetry_core%b  lunar_telemetry_core.adb  29eac36a NE OO PK
+W lunar_hdr_core%s	lunar_hdr_core.adb	lunar_hdr_core.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.bignums%s	s-bignum.adb		s-bignum.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_telemetry_core%s  lunar_telemetry_core.ads  436dd728 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_hdr_core.ads	20261226213804 ab546cf5 lunar_hdr_core%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_telemetry_core.adb  20261227230734 94efe352 lunar_telemetry_core%b
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-bignum.ads		20260430083320 6cce4bfd system.bignums%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-shabig.ads		20260430083320 5417e075 system.shared_bignums%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G c Z s b [format_frametime_csv lunar_telemetry_core 34 14 none]
+G c Z s b [format_tex_alloc_jsonl lunar_telemetry_core 53 14 none]
+G c Z s b [format_patch_jsonl lunar_telemetry_core 72 14 none]
+G c Z s b [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none]
+G c Z s s [hdr_telemetry_sampleIP lunar_telemetry_core 14 9 none]
+G c Z b b [append_str lunar_telemetry_core 7 14 none]
+G c Z b b [append_json_string lunar_telemetry_core 27 14 none]
+G c Z b b [append_u64 lunar_telemetry_core 58 14 none]
+G c Z b b [append_hex32 lunar_telemetry_core 86 14 none]
+G c Z b b [append_milli lunar_telemetry_core 106 14 none]
+G c Z b b [append_tenth lunar_telemetry_core 138 14 none]
+G c Z b b [append_bool_json lunar_telemetry_core 153 14 none]
+G r c none [format_frametime_csv lunar_telemetry_core 34 14 none] [ab_mode_name lunar_hdr_core 34 13 none]
+G r c none [format_frametime_csv lunar_telemetry_core 34 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [format_tex_alloc_jsonl lunar_telemetry_core 53 14 none] [classify_texture_alloc lunar_hdr_core 50 13 none]
+G r c none [format_tex_alloc_jsonl lunar_telemetry_core 53 14 none] [dxgi_format_name lunar_hdr_core 64 13 none]
+G r c none [format_tex_alloc_jsonl lunar_telemetry_core 53 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none] [ab_mode_name lunar_hdr_core 34 13 none]
+G r c none [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 6|3w6 3r23
+65I9*Integer_32<integer> 6|15r27 16r27 17r27 18r27 19r27 20r27 21r27 22r27
+. 23r27 7|109r13 120r17 182r25 182r39
+92M9*Unsigned_32 6|56r22 57r22 58r22 59r22 60r22 61r22 76r22 7|89r13 95r15
+. 215r22 216r22 217r22 218r22 219r22 220r22 257r22
+95M9*Unsigned_64 6|35r22 36r22 54r22 55r22 73r22 92r22 93r22 7|61r13 68r13
+. 113r15 114r15 115r15 123r20 126r17 145r24 145r39 170r22 171r22 213r22 214r22
+. 235r29 237r29 239r29 245r29 247r29 254r22 282r22 283r22
+159V13*Shift_Right{92M9} 7|101s17
+X 5 lunar_hdr_core.ads
+6K9*Lunar_HDR_Core 90e19 7|3w6 3r26
+31V13*Shadow_Tier_Name{string} 7|209s31 249s37 310s37
+34V13*AB_Mode_Name{string} 7|195s31 306s37
+50V13*Classify_Texture_Alloc{string} 7|233s37
+64V13*DXGI_Format_Name{string} 7|241s37
+X 6 lunar_telemetry_core.ads
+6K9*Lunar_Telemetry_Core 111l5 111e25 7|5b14 342l5 342t25
+8N4*Max_Telemetry_Line 9r56 10r50 7|15r37 19r40 20r19 37r40 46r25
+9I12*Telemetry_Line_Length{natural} 45r26 64r26 80r26 102r26 7|9r20 29r20
+. 60r20 88r20 108r20 140r20 155r20 180r26 223r26 261r26 292r26
+10A12*Telemetry_Line_Buffer{string}<integer> 44r26 63r26 79r26 101r26 7|8r20
+. 28r20 59r20 87r20 107r20 139r20 154r20 179r26 222r26 260r26 291r26
+14R9*HDR_Telemetry_Sample 28e14 43r22 99r22 7|178r22 289r22
+15i7*Exposure_Milli{4|65I9} 7|197r40 314r40
+16i7*Range_Min_Milli{4|65I9} 7|316r40
+17i7*Range_Max_Milli{4|65I9} 7|318r40
+18i7*Adapt_Rate_Milli{4|65I9} 7|320r40
+19i7*Adapt_Dt_Ms_Milli{4|65I9} 7|207r40 322r40
+20i7*Bloom_W_Milli{4|65I9} 7|199r40 324r40
+21i7*Darkness_Milli{4|65I9} 7|201r40 326r40
+22i7*Dof_Milli{4|65I9} 7|203r40 328r40
+23i7*Vignette_Milli{4|65I9} 7|205r40 330r40
+24b7*Grain_On{boolean} 7|204r44 332r44
+25b7*Fxaa_Disabled{boolean} 7|334r44
+26b7*Frameskip_On{boolean} 7|336r44
+27b7*Valid{boolean} 7|312r44
+31V13*Frametimes_CSV_Header{string} 7|164b13
+34U14*Format_Frametime_CSV 35>7 36>7 37>7 38>7 39>7 40>7 41>7 42>7 43>7 44<7
+. 45<7 7|169b14 210l8 210t28
+35m7 Frame_Idx{4|95M9} 47r38 7|170b7 186r31
+36m7 Timestamp_Ms{4|95M9} 47r49 7|171b7 188r31
+37i7 Dt_Ms_Milli{natural} 47r63 7|172b7 182r51
+38i7 FPS_Tenth{natural} 48r38 7|173b7 192r31
+39b7 AB_Bypass{boolean} 48r49 7|174b7 194r35
+40e7 AB_Mode{8|53E9} 48r60 7|175b7 195r45
+41b7 HDR_Active{boolean} 48r69 7|176b7 196r35
+42e7 Shadow_Tier{8|48E9} 49r38 7|177b7 209r49
+43r7 HDR_Snap{14R9} 49r51 7|178b7 197r31 199r31 201r31 203r31 204r35 205r31
+. 207r31
+44a7 Buf{10A12} 47r24 7|179b7 184m7 186m21 187m21 188m21 189m21 190m21 191m21
+. 192m21 193m21 194m21 195m21 196m21 197m21 198m21 199m21 200m21 201m21 202m21
+. 203m21 204m21 205m21 206m21 207m21 208m21 209m21
+45i7 Len{9I12} 47r29 7|180b7 185m7 186m26 187m26 188m26 189m26 190m26 191m26
+. 192m26 193m26 194m26 195m26 196m26 197m26 198m26 199m26 200m26 201m26 202m26
+. 203m26 204m26 205m26 206m26 207m26 208m26 209m26
+53U14*Format_Tex_Alloc_JSONL 54>7 55>7 56>7 57>7 58>7 59>7 60>7 61>7 62>7
+. 63<7 64<7 7|212b14 251l8 251t30
+54m7 Timestamp_Ms{4|95M9} 66r38 7|213b7 229r29
+55m7 Frame_Idx{4|95M9} 66r52 7|214b7 231r29
+56m7 Width{4|92M9} 66r63 7|215b7 233r61 235r42
+57m7 Height{4|92M9} 66r70 7|216b7 233r68 237r42
+58m7 Format{4|92M9} 67r38 7|217b7 233r76 239r42 241r55
+59m7 Bind_Flags{4|92M9} 67r46 7|218b7 233r84 243r31
+60m7 Mip_Levels{4|92M9} 67r58 7|219b7 245r42
+61m7 Sample_Count{4|92M9} 68r38 7|220b7 247r42
+62e7 Shadow_Tier{8|48E9} 68r52 7|221b7 249r55
+63a7 Buf{10A12} 66r24 7|222b7 226m7 228m19 229m19 230m19 231m19 232m19 233m27
+. 234m19 235m19 236m19 237m19 238m19 239m19 240m19 241m27 242m19 243m21 244m19
+. 245m19 246m19 247m19 248m19 249m27 250m19
+64i7 Len{9I12} 66r29 7|223b7 227m7 228m24 229m24 230m24 231m24 232m24 233m32
+. 234m24 235m24 236m24 237m24 238m24 239m24 240m24 241m32 242m24 243m26 244m24
+. 245m24 246m24 247m24 248m24 249m32 250m24
+72U14*Format_Patch_JSONL 73>7 74>7 75>7 76>7 77>7 78>7 79<7 80<7 7|253b14
+. 279l8 279t26
+73m7 Timestamp_Ms{4|95M9} 82r38 7|254b7 267r29
+74a7 Subsystem{string} 82r52 85r22 7|255b7 269r37
+75a7 Target_Name{string} 82r63 86r31 7|256b7 271r37
+76m7 RVA{4|92M9} 82r76 7|257b7 273r31
+77a7 Status{string} 83r38 87r31 7|258b7 275r37
+78a7 Detail{string} 83r46 88r31 7|259b7 277r37
+79a7 Buf{10A12} 82r24 7|260b7 264m7 266m19 267m19 268m19 269m27 270m19 271m27
+. 272m19 273m21 274m19 275m27 276m19 277m27 278m19
+80i7 Len{9I12} 82r29 7|261b7 265m7 266m24 267m24 268m24 269m32 270m24 271m32
+. 272m24 273m26 274m24 275m32 276m24 277m32 278m24
+91U14*Format_AB_Snapshot_JSONL 92>7 93>7 94>7 95>7 96>7 97>7 98>7 99>7 100>7
+. 101<7 102<7 7|281b14 340l8 340t32
+92m7 Timestamp_Ms{4|95M9} 104r38 7|282b7 300r29
+93m7 Frame_Idx{4|95M9} 104r52 7|283b7 302r29
+94a7 Event_Name{string} 104r63 108r22 7|284b7 298r37
+95b7 AB_Bypass{boolean} 105r38 7|285b7 304r35
+96e7 AB_Mode{8|53E9} 105r49 7|286b7 306r51
+97i7 FPS_Tenth{natural} 105r58 7|287b7 308r31
+98e7 Shadow_Tier{8|48E9} 106r38 7|288b7 310r55
+99r7 HDR_Snap{14R9} 106r51 7|289b7 312r35 314r31 316r31 318r31 320r31 322r31
+. 324r31 326r31 328r31 330r31 332r35 334r35 336r35
+100a7 Note{string} 106r61 109r31 7|290b7 338r37
+101a7 Buf{10A12} 104r24 7|291b7 295m7 297m19 298m27 299m19 300m19 301m19
+. 302m19 303m19 304m25 305m19 306m27 307m19 308m21 309m19 310m27 311m19 312m25
+. 313m19 314m21 315m19 316m21 317m19 318m21 319m19 320m21 321m19 322m21 323m19
+. 324m21 325m19 326m21 327m19 328m21 329m19 330m21 331m19 332m25 333m19 334m25
+. 335m19 336m25 337m19 338m27 339m19
+102i7 Len{9I12} 104r29 7|292b7 296m7 297m24 298m32 299m24 300m24 301m24 302m24
+. 303m24 304m30 305m24 306m32 307m24 308m26 309m24 310m32 311m24 312m30 313m24
+. 314m26 315m24 316m26 317m24 318m26 319m24 320m26 321m24 322m26 323m24 324m26
+. 325m24 326m26 327m24 328m26 329m24 330m26 331m24 332m30 333m24 334m30 335m24
+. 336m30 337m24 338m32 339m24
+X 7 lunar_telemetry_core.adb
+7U14 Append_Str 7b14 8=7 9=7 10>7 25l8 25t18 35s7 42s16 44s16 51s16 55s7
+. 71s10 83s7 97s7 103s7 119s10 135s7 150s7 161s7 187s7 189s7 191s7 193s7
+. 194s7 195s7 196s7 198s7 200s7 202s7 204s7 206s7 208s7 209s7 228s7 230s7
+. 232s7 234s7 236s7 238s7 240s7 242s7 244s7 246s7 248s7 250s7 266s7 268s7
+. 270s7 272s7 274s7 276s7 278s7 297s7 299s7 301s7 303s7 305s7 307s7 309s7
+. 311s7 313s7 315s7 317s7 319s7 321s7 323s7 325s7 327s7 329s7 331s7 333s7
+. 335s7 337s7 339s7
+8a7 Buf{6|10A12} 12r23 22m13
+9i7 Len{6|9I12} 12r32 12r41 15r31 19r33 20r13 21m13 21r20 22r18
+10a7 S{string} 12r37 12r49 15r10 18r16 22r26
+18i11 I{integer} 22r29
+27U14 Append_JSON_String 27b14 28=7 29=7 30>7 56l8 56t26 233s7 241s7 249s7
+. 269s7 271s7 275s7 277s7 298s7 306s7 310s7 338s7
+28a7 Buf{6|10A12} 32r23 35m19 42m28 44m28 48m19 51m28 55m19
+29i7 Len{6|9I12} 32r32 32r41 35m24 37r33 42m33 44m33 46r19 47m19 47r26 48r24
+. 51m33 55m24
+30a7 S{string} 32r37 32r49 36r16 39r40
+36i11 I{integer} 39r43
+39e13 Ch{character} 41r16 43r19 45r34 45r68 48r32
+58U14 Append_U64 58b14 59=7 60=7 61>7 84l8 84t18 134s7 149s7 186s7 188s7
+. 229s7 231s7 235s7 237s7 239s7 245s7 247s7 267s7 300s7 302s7
+59a7 Buf{6|10A12} 63r23 71m22 83m19
+60i7 Len{6|9I12} 63r32 63r41 71m27 83m24
+61m7 V{4|95M9} 63r37 63r49 68r28
+66a7 Tmp{string} 77m10 83r29
+67i7 Pos{positive} 74r30 75r33 77r15 80m13 80r20 83r34
+68m7 Cur{4|95M9} 70r10 74r13 76r44 77r69 78m10 78r17 79r13
+86U14 Append_Hex32 86b14 87=7 88=7 89>7 104l8 104t20 243s7 273s7
+87a7 Buf{6|10A12} 91r23 97m19 103m19
+88i7 Len{6|9I12} 91r32 91r41 97m24 103m24
+89m7 V{4|92M9} 91r37 91r49 95r30
+93a7 Hex{string} 100r23
+94a7 Out_S{string} 100m10 103r29
+95m7 Cur{4|92M9} 100r37 101m10 101r30
+98i11 I{integer} 99r33 100r17
+106U14 Append_Milli 106b14 107=7 108=7 109>7 136l8 136t20 190s7 197s7 199s7
+. 201s7 203s7 205s7 207s7 314s7 316s7 318s7 320s7 322s7 324s7 326s7 328s7
+. 330s7
+107a7 Buf{6|10A12} 111r23 119m22 134m19 135m19
+108i7 Len{6|9I12} 111r32 111r41 119m27 134m24 135m24
+109i7 V{4|65I9} 111r37 111r49 118r10 120r13 123r34 126r30
+113m7 Mag{4|95M9} 121m13 123m13 126m10 129r16 130r16
+114m7 Whole{4|95M9} 129m7 134r29
+115m7 Frac{4|95M9} 130m7 131r59 132r60 133r59
+116e7 D1{character} 131m7 135r35
+116e11 D2{character} 132m7 135r40
+116e15 D3{character} 133m7 135r45
+138U14 Append_Tenth 138b14 139=7 140=7 141>7 151l8 151t20 192s7 308s7
+139a7 Buf{6|10A12} 143r23 149m19 150m19
+140i7 Len{6|9I12} 143r32 143r41 149m24 150m24
+141i7 V{natural} 143r37 143r49 145r52 147r47
+145m7 Whole{4|95M9} 149r29
+146e7 Digit{character} 150r35
+153U14 Append_Bool_JSON 153b14 154=7 155=7 156>7 162l8 162t24 304s7 312s7
+. 332s7 334s7 336s7
+154a7 Buf{6|10A12} 158r23 161m19
+155i7 Len{6|9I12} 158r32 158r41 161m24
+156b7 V{boolean} 158r37 158r49 161r33
+182i7 Dt_I32{4|65I9} 190r31
+X 8 lunar_types.ads
+5K9*Lunar_Types 6|4w6 4r23 8|145e16
+48E9*Shadow_Tier_Kind 6|42r22 62r22 98r22 7|177r22 221r22 288r22 8|51e20
+53E9*AB_PostFX_Mode_Kind 6|40r22 96r22 7|175r22 286r22 8|57e29
+

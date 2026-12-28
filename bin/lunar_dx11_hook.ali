@@ -1,0 +1,1130 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_OBSOLESCENT_FEATURES
+
+U lunar_dx11_hook%b	lunar_dx11_hook.adb	ba0cda31 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_extras_hook%s	lunar_extras_hook.adb	lunar_extras_hook.ali
+W lunar_fps_core%s	lunar_fps_core.adb	lunar_fps_core.ali
+W lunar_hdr_core%s	lunar_hdr_core.adb	lunar_hdr_core.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_kslt_core%s	lunar_kslt_core.adb	lunar_kslt_core.ali
+W lunar_render_hook%s	lunar_render_hook.adb	lunar_render_hook.ali
+W lunar_telemetry%s	lunar_telemetry.adb	lunar_telemetry.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_llu%s	s-imgllu.ads		s-imgllu.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U lunar_dx11_hook%s	lunar_dx11_hook.ads	8c32767b EE NE OO PK
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_dx11_hook.ads	20261224002600 8c32767b lunar_dx11_hook%s
+D lunar_dx11_hook.adb	20261226202510 2b4bd936 lunar_dx11_hook%b
+D lunar_extras_hook.ads	20261225024916 d1d3e62f lunar_extras_hook%s
+D lunar_fps_core.ads	20261225025340 ea1a783b lunar_fps_core%s
+D lunar_hdr_core.ads	20261226213804 ab546cf5 lunar_hdr_core%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_kslt_core.ads	20261227230314 60a698a7 lunar_kslt_core%s
+D lunar_render_hook.ads	20261226185538 7e053f63 lunar_render_hook%s
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imageu.ads		20260430083320 95851461 system.image_u%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-imgllu.ads		20260430083320 047fb1fb system.img_llu%s
+D s-imguns.ads		20260430083320 34f2a7d6 system.img_uns%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_dx11_hooks lunar_dx11_hook 10 14 none]
+G c Z b b [createwindowexa lunar_dx11_hook 210 13 none]
+G c Z b b [destroywindow lunar_dx11_hook 222 13 none]
+G c Z b b [win_sleep lunar_dx11_hook 479 14 none]
+G c Z b b [Tshader_addr_arrayBIP lunar_dx11_hook 488 4 none]
+G c Z b b [to_createfactory lunar_dx11_hook 517 13 none]
+G c Z b b [to_createdevice lunar_dx11_hook 518 13 none]
+G c Z b b [to_createsc lunar_dx11_hook 519 13 none]
+G c Z b b [to_present lunar_dx11_hook 520 13 none]
+G c Z b b [to_resize lunar_dx11_hook 521 13 none]
+G c Z b b [to_createtex2d lunar_dx11_hook 522 13 none]
+G c Z b b [to_createdsv lunar_dx11_hook 523 13 none]
+G c Z b b [to_createps lunar_dx11_hook 524 13 none]
+G c Z b b [to_createsampler lunar_dx11_hook 525 13 none]
+G c Z b b [to_pssetshader lunar_dx11_hook 526 13 none]
+G c Z b b [Tfloat_4BIP lunar_dx11_hook 65 4 none]
+G c Z b b [d3d11_sampler_descIP lunar_dx11_hook 67 9 none]
+G c Z b b [dxgi_sample_descIP lunar_dx11_hook 80 9 none]
+G c Z b b [d3d11_texture2d_descIP lunar_dx11_hook 85 9 none]
+G c Z b b [d3d11_buffer_descIP lunar_dx11_hook 98 9 none]
+G c Z b b [d3d11_shader_resource_view_desc_tex2dIP lunar_dx11_hook 107 9 none]
+G c Z b b [d3d11_depth_stencil_view_desc_tex2dIP lunar_dx11_hook 116 9 none]
+G c Z b b [dxgi_rationalIP lunar_dx11_hook 125 9 none]
+G c Z b b [dxgi_mode_descIP lunar_dx11_hook 130 9 none]
+G c Z b b [dxgi_swap_chain_descIP lunar_dx11_hook 139 9 none]
+G c Z b b [d3d11_viewportIP lunar_dx11_hook 150 9 none]
+G c Z b b [postfx_cb_dataIP lunar_dx11_hook 159 9 none]
+G c Z b b [get_vtable_entry lunar_dx11_hook 528 13 none]
+G c Z b b [safe_release lunar_dx11_hook 535 14 none]
+G c Z b b [compile_shader_blob lunar_dx11_hook 641 13 none]
+G c Z b b [ensure_postfx_shaders lunar_dx11_hook 674 14 none]
+G c Z b b [release_backbuffer_resources lunar_dx11_hook 755 14 none]
+G c Z b b [run_postfx_on_present lunar_dx11_hook 764 14 none]
+G c Z b b [hooked_createsamplerstate lunar_dx11_hook 985 13 none]
+G c Z b b [hooked_createtexture2d lunar_dx11_hook 1022 13 none]
+G c Z b b [hooked_createdepthstencilview lunar_dx11_hook 1119 13 none]
+G c Z b b [hooked_createpixelshader lunar_dx11_hook 1154 13 none]
+G c Z b b [is_tracked_fxaa lunar_dx11_hook 1196 13 none]
+G c Z b b [hooked_pssetshader lunar_dx11_hook 1206 14 none]
+G c Z b b [hooked_present lunar_dx11_hook 1240 13 none]
+G c Z b b [hooked_resizebuffers lunar_dx11_hook 1434 13 none]
+G c Z b b [attach_device_and_context_hooks lunar_dx11_hook 1461 14 none]
+G c Z b b [hooked_createswapchain lunar_dx11_hook 1514 13 none]
+G c Z b b [hooked_createdxgifactory lunar_dx11_hook 1612 13 none]
+G c Z b b [hooked_d3d11createdevice lunar_dx11_hook 1638 13 none]
+G c Z b b [install_com_vtable_hooks_via_dummy lunar_dx11_hook 1683 14 none]
+G r c none [install_dx11_hooks lunar_dx11_hook 10 14 none] [hook_iat_by_name lunar_win32_ffi 251 13 none]
+G r c none [install_dx11_hooks lunar_dx11_hook 10 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [install_dx11_hooks lunar_dx11_hook 10 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [install_dx11_hooks lunar_dx11_hook 10 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [install_dx11_hooks lunar_dx11_hook 10 14 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [compile_shader_blob lunar_dx11_hook 641 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [compile_shader_blob lunar_dx11_hook 641 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [ensure_postfx_shaders lunar_dx11_hook 674 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [ensure_postfx_shaders lunar_dx11_hook 674 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [ensure_postfx_shaders lunar_dx11_hook 674 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [run_postfx_on_present lunar_dx11_hook 764 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [run_postfx_on_present lunar_dx11_hook 764 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [run_postfx_on_present lunar_dx11_hook 764 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [run_postfx_on_present lunar_dx11_hook 764 14 none] [should_run_native_hdr lunar_config 147 13 none]
+G r c none [run_postfx_on_present lunar_dx11_hook 764 14 none] [dxgi_format_name lunar_hdr_core 64 13 none]
+G r c none [hooked_createsamplerstate lunar_dx11_hook 985 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createsamplerstate lunar_dx11_hook 985 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createtexture2d lunar_dx11_hook 1022 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createtexture2d lunar_dx11_hook 1022 13 none] [should_log_texture_alloc lunar_hdr_core 57 13 none]
+G r c none [hooked_createtexture2d lunar_dx11_hook 1022 13 none] [record_texture_allocation lunar_telemetry 32 14 none]
+G r c none [hooked_createtexture2d lunar_dx11_hook 1022 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createpixelshader lunar_dx11_hook 1154 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createpixelshader lunar_dx11_hook 1154 13 none] [hash_fnv1a_64 lunar_kslt_core 81 13 none]
+G r c none [hooked_createpixelshader lunar_dx11_hook 1154 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_pssetshader lunar_dx11_hook 1206 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_pssetshader lunar_dx11_hook 1206 14 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [hooked_pssetshader lunar_dx11_hook 1206 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [hooked_pssetshader lunar_dx11_hook 1206 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [hooked_pssetshader lunar_dx11_hook 1206 14 none] [log_line lunar_hook_state 35 14 none]
+G r s mod_config [hooked_present lunar_dx11_hook 1240 13 none] [mod_configIP lunar_config 12 9 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [maybe_reload_config lunar_hook_state 22 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [poll_dev_hotkeys lunar_telemetry 19 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [sync_telemetry_dir lunar_telemetry 11 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [sync_extras_hot_config lunar_extras_hook 14 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [sync_render_hot_config lunar_render_hook 15 14 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [should_run_native_postfx lunar_config 140 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [is_ab_bypass_active lunar_telemetry 15 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [should_run_native_hdr lunar_config 147 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [dxgi_format_name lunar_hdr_core 64 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [queryperformancefrequency lunar_win32_ffi 105 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [compute_frame_ticks lunar_fps_core 10 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [compute_coarse_sleep_ms lunar_fps_core 18 13 none]
+G r c none [hooked_present lunar_dx11_hook 1240 13 none] [record_present_frame lunar_telemetry 25 14 none]
+G r c none [hooked_resizebuffers lunar_dx11_hook 1434 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_resizebuffers lunar_dx11_hook 1434 13 none] [should_run_native_hdr lunar_config 147 13 none]
+G r c none [attach_device_and_context_hooks lunar_dx11_hook 1461 14 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [attach_device_and_context_hooks lunar_dx11_hook 1461 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createswapchain lunar_dx11_hook 1514 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_createswapchain lunar_dx11_hook 1514 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_createswapchain lunar_dx11_hook 1514 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_createswapchain lunar_dx11_hook 1514 13 none] [should_run_native_hdr lunar_config 147 13 none]
+G r c none [hooked_createdxgifactory lunar_dx11_hook 1612 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_createdxgifactory lunar_dx11_hook 1612 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_d3d11createdevice lunar_dx11_hook 1638 13 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G r c none [hooked_d3d11createdevice lunar_dx11_hook 1638 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [install_com_vtable_hooks_via_dummy lunar_dx11_hook 1683 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [install_com_vtable_hooks_via_dummy lunar_dx11_hook 1683 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [install_com_vtable_hooks_via_dummy lunar_dx11_hook 1683 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [install_com_vtable_hooks_via_dummy lunar_dx11_hook 1683 14 none] [hook_vtable_slot lunar_win32_ffi 264 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 7|3r6 517r37 518r37 519r37 520r37 521r37 522r37 523r37 524r37
+. 525r37 526r37 536r30 650r31 675r30 676r31 677r31 678r31 765r33 766r33 767r33
+. 768r33 769r33 770r33 771r33 772r33 773r33 774r33 775r33 776r33 777r33 778r33
+. 779r33 780r33 781r33 782r33 783r33 784r33 785r33 786r33 787r33 788r33 789r33
+. 790r33 794r34 1086r46 1265r42 1266r42 1462r33 1552r42 1553r42 1684r38
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 7|3w10 517r41 518r41 519r41 520r41 521r41 522r41
+. 523r41 524r41 525r41 526r41 536r34 650r35 675r34 676r35 677r35 678r35 765r37
+. 766r37 767r37 768r37 769r37 770r37 771r37 772r37 773r37 774r37 775r37 776r37
+. 777r37 778r37 779r37 780r37 781r37 782r37 783r37 784r37 785r37 786r37 787r37
+. 788r37 789r37 790r37 794r38 1086r50 1265r46 1266r46 1462r37 1552r46 1553r46
+. 1684r42
+X 3 interfac.ads
+47K9*Interfaces 247e15 7|4w6 4r35 5r6 5r35 65r38 72r24 76r24 77r24 151r18
+. 152r18 153r18 154r18 155r18 156r18 160r25 161r25 162r25 163r25 164r25 165r25
+. 166r25 167r25 168r25 169r25 170r25 171r25 852r41 855r41 858r41 861r41 863r35
+. 864r35 867r63 868r63 895r28 896r28
+65I9*Integer_32<integer> 7|215r20
+68I9*Integer_64<long_long_integer> 7|482r35 483r35 484r35 1345r34 1368r48
+. 1369r51 1392r31
+81M9*Unsigned_8
+84M9*Unsigned_16
+92M9*Unsigned_32 7|22r46 23r46 24r46 25r46 26r46 27r46 28r49 30r55 32r42
+. 33r42 34r42 36r47 37r47 39r53 68r24 69r24 70r24 71r24 73r24 74r24 81r17
+. 82r17 86r24 87r24 88r24 89r24 90r24 92r24 93r24 94r24 95r24 99r29 100r29
+. 101r29 102r29 103r29 104r29 108r27 109r27 110r27 111r27 112r27 113r27 117r23
+. 118r23 119r23 120r23 121r23 122r23 126r21 127r21 131r26 132r26 134r26 135r26
+. 136r26 142r22 143r22 146r22 147r22 181r25 183r25 185r25 186r25 193r25 195r25
+. 197r25 198r25 233r19 234r19 238r21 239r21 240r21 241r21 242r21 246r16 255r63
+. 260r20 319r18 325r18 329r19 330r19 335r19 336r19 341r19 342r19 347r16 353r16
+. 359r14 363r21 367r21 368r21 372r15 377r22 392r20 398r27 403r17 408r24 438r18
+. 441r18 442r18 452r21 453r21 495r24 507r24 508r24 509r24 537r17 878r34 882r34
+. 884r34 891r34 937r28 937r65 939r34 1008r42 1063r24 1064r24 1105r37 1106r37
+. 1210r18 1217r18 1242r17 1243r17 1248r17 1249r17 1252r21 1436r21 1437r21
+. 1438r21 1439r21 1440r21 1445r21 1446r21 1447r21 1448r21 1449r21 1452r13
+. 1546r63 1580r60 1640r25 1642r25 1644r25 1645r25 1653r25 1655r25 1657r25
+. 1658r25
+95M9*Unsigned_64 7|475r32 476r32 1177r29 1184r41 1351r27 1352r27 1355r43
+. 1355r58 1356r43 1358r43 1359r24 1363r48 1398r39 1399r21 1400r39 1400r54
+. 1401r39 1413r44 1414r40 1416r47
+X 4 i-c.ads
+33K20*C 605e17 7|5w17 5r46 65r49 72r35 76r35 77r35 151r29 152r29 153r29 154r29
+. 155r29 156r29 160r36 161r36 162r36 163r36 164r36 165r36 166r36 167r36 168r36
+. 169r36 170r36 171r36 852r52 855r52 858r52 861r52 863r46 864r46 867r74 868r74
+. 895r39 896r39
+92M9*size_t 7|295r15 302r15 446r21 459r68 662r10 1157r15 1165r15 1184r75
+101F9*C_float<float> 7|65r51 72r37 76r37 77r37 151r31 152r31 153r31 154r31
+. 155r31 156r31 160r38 161r38 162r38 163r38 164r38 165r38 166r38 167r38 168r38
+. 169r38 170r38 171r38 852r54 855r54 858r54 861r54 863r48 864r48 867r76 868r76
+. 895r41 896r41
+109E9*char<character> 7|46r17 46r36 46r55 46r74 47r17 47r36 47r55 47r74 54r17
+. 54r36 54r55 54r74 55r17 55r36 55r55 55r74 62r17 62r36 62r55 62r74 63r17
+. 63r36 63r55 63r74
+124A9*char_array(109E9)<92M9> 7|212r20 213r20 450r21 451r21
+146V13*To_C{124A9} 7|645s52 655s37 664s10 664s25 1686s55 1699s43 1705s13
+. 1705s30
+X 5 lunar_config.ads
+6K9*Lunar_Config 171e17 7|9w6 9r35
+12R9*Mod_Config 133e14 7|764r57 996r22 1035r22 1170r22 1219r22 1251r21 1451r22
+. 1527r22
+15b7*Yield_To_External_Overlay{boolean} 7|1055r26 1314r21
+16b7*Log_Shader_Hashes{boolean} 7|1183r20
+34i7*HDR_Peak_Nits{16|28I12} 7|864r61
+35i7*HDR_Paper_White_Nits{16|29I12} 7|863r61
+38b7*Enable_Aniso_Override{boolean} 7|998r14
+39i7*Aniso_Level{16|24I12} 7|1008r59 1012r51
+40e7*AA_Mode{16|74E9} 7|860r43 942r57 1224r22 1312r62
+41i7*CAS_Sharpening_Pct{16|26I12} 7|861r67
+42m7*FXAA_Shader_Hash{3|95M9} 7|1181r28 1181r67
+45b7*Enable_Depth_AO{boolean} 7|851r43 943r56 1054r14
+46i7*AO_Strength_Pct{16|26I12} 7|852r67
+47b7*Enable_Black_Floor_Cal{boolean} 7|854r43 857r43 944r62
+48i7*Black_Floor_Lift_Pct{16|26I12} 7|855r67
+49i7*Contrast_Pct{16|25I12} 7|858r67
+90b7*Enable_FPS_Unlock{boolean} 7|1319r14 1342r14 1545r20 1576r39
+91i7*Target_FPS{16|40I12} 7|1324r44 1357r57 1545r51 1546r80 1576r70 1580r77
+124b7*Log_Shadow_Allocs{boolean} 7|1040r23
+128b7*Enable_Telemetry{boolean} 7|1040r53
+140V13*Should_Run_Native_PostFX{boolean} 7|1312s19
+147V13*Should_Run_Native_HDR{boolean} 7|865s61 940s75 1429s47 1455s32 1535s32
+X 6 lunar_dx11_hook.ads
+3K9*Lunar_DX11_Hook 12l5 12e20 7|19b14 1816l5 1816t20
+10U14*Install_DX11_Hooks 7|1796b14 1814l8 1814t26
+X 7 lunar_dx11_hook.adb
+22m4 DXGI_FORMAT_R16G16B16A16_FLOAT{3|92M9} 1456r17 1540r43
+23m4 DXGI_FORMAT_R32_TYPELESS{3|92M9} 1074r41 1076r38
+24m4 DXGI_FORMAT_D32_FLOAT{3|92M9} 1073r37 1079r38
+25m4 DXGI_FORMAT_R32_FLOAT{3|92M9} 1078r38
+26m4 DXGI_FORMAT_R24G8_TYPELESS{3|92M9} 1067r41 1069r38
+27m4 DXGI_FORMAT_D24_UNORM_S8_UINT{3|92M9} 1066r34 1072r38
+28m4 DXGI_FORMAT_R24_UNORM_X8_TYPELESS{3|92M9} 1071r38
+30m4 DXGI_COLOR_SPACE_RGB_FULL_G10_NONE_P709{3|92M9} 1561r30
+32m4 D3D11_BIND_SHADER_RESOURCE{3|92M9} 828r36 1070r60 1077r60
+33m4 D3D11_BIND_DEPTH_STENCIL{3|92M9} 1057r38
+34m4 D3D11_BIND_CONSTANT_BUFFER{3|92M9} 727r36
+36m4 D3D11_FILTER_MIN_MAG_MIP_LINEAR{3|92M9} 732r31 1001r27
+37m4 D3D11_FILTER_ANISOTROPIC{3|92M9} 1002r34 1007r42
+39m4 D3D11_PRIMITIVE_TOPOLOGY_TRIANGLELIST{3|92M9} 878r49 922r70
+42r4 IID_ID3D11Device{17|29R9} 1273r25
+50r4 IID_ID3D11Texture2D{17|29R9} 810r17
+58r4 IID_IDXGISwapChain3{17|29R9} 1558r40
+65A9 Float_4(4|101F9)<integer> 75r24 881r34 898r34
+67R9 D3D11_SAMPLER_DESC 78e15 312r23 731r29 987r23 993r23 1005r35
+68m7*Filter{3|92M9} 732m13 1001r18 1002r25 1007m25
+69m7*AddressU{3|92M9} 733m13
+70m7*AddressV{3|92M9} 734m13
+71m7*AddressW{3|92M9} 735m13
+72f7*MipLODBias{4|101F9} 736m13
+73m7*MaxAnisotropy{3|92M9} 737m13 1008m25
+74m7*ComparisonFunc{3|92M9} 738m13
+75a7*BorderColor{65A9} 739m13
+76f7*MinLOD{4|101F9} 740m13
+77f7*MaxLOD{4|101F9} 741m13
+80R9 DXGI_SAMPLE_DESC 83e15 91r24 141r22
+81m7*Count{3|92M9} 1051r45 1059r34 1720m30
+82m7*Quality{3|92M9} 1720m42
+85R9 D3D11_TEXTURE2D_DESC 96e15 270r23 793r40 797r26 826r33 1024r23 1031r23
+. 1062r32
+86m7*Width{3|92M9} 817r17 821r31 1042r17 1046r34 1058r23 1105r61
+87m7*Height{3|92M9} 817r50 822r31 1042r29 1047r34 1058r51 1106r61
+88m7*MipLevels{3|92M9} 1050r34
+89m7*ArraySize{3|92M9}
+90m7*Format{3|92M9} 818r24 823r31 1042r42 1048r34 1066r25 1067r32 1069m25
+. 1073r28 1074r32 1076m25
+91r7*SampleDesc{80R9} 1051r34 1059r23
+92m7*Usage{3|92M9} 829m23
+93m7*BindFlags{3|92M9} 828m23 1042r55 1049r34 1057r24 1070m25 1070r47 1077m25
+. 1077r47
+94m7*CPUAccessFlags{3|92M9} 830m23
+95m7*MiscFlags{3|92M9} 831m23
+98R9 D3D11_BUFFER_DESC 105e15 264r23 724r28
+99m7*ByteWidth{3|92M9} 725m13
+100m7*Usage{3|92M9} 726m13
+101m7*BindFlags{3|92M9} 727m13
+102m7*CPUAccessFlags{3|92M9} 728m13
+103m7*MiscFlags{3|92M9} 729m13
+104m7*StructureByteStride{3|92M9} 730m13
+107R9 D3D11_SHADER_RESOURCE_VIEW_DESC_Tex2D 114e15 1087r41
+108m7*Format{3|92M9} 1088m25
+109m7*ViewDimension{3|92M9} 1089m25
+110m7*MostDetailedMip{3|92M9} 1090m25
+111m7*MipLevels{3|92M9} 1091m25
+112m7*Pad0{3|92M9} 1092m25
+113m7*Pad1{3|92M9} 1093m25
+116R9 D3D11_DEPTH_STENCIL_VIEW_DESC_Tex2D 123e15 1139r32
+117m7*Format{3|92M9} 1140m16
+118m7*ViewDimension{3|92M9} 1141m16
+119m7*Flags{3|92M9} 1142m16
+120m7*MipSlice{3|92M9} 1143m16
+121m7*Pad0{3|92M9} 1144m16
+122m7*Pad1{3|92M9} 1145m16
+125R9 DXGI_RATIONAL 128e15 133r26
+126m7*Numerator{3|92M9} 1546m48 1580m45 1716m51
+127m7*Denominator{3|92M9} 1547m48 1581m45 1716m68
+130R9 DXGI_MODE_DESC 137e15 140r22
+131m7*Width{3|92M9} 1714m30
+132m7*Height{3|92M9} 1715m30
+133r7*RefreshRate{125R9} 1546m36 1547m36 1580m33 1581m33 1716m30
+134m7*Format{3|92M9} 1540m33 1717m30
+135m7*ScanlineOrdering{3|92M9} 1718m30
+136m7*Scaling{3|92M9} 1719m30
+139R9 DXGI_SWAP_CHAIN_DESC 148e15 199r32 228r29 1517r29 1524r29 1537r32 1578r32
+. 1713r25
+140r7*BufferDesc{130R9} 1540m22 1546m25 1547m25 1580m22 1581m22 1714m13
+141r7*SampleDesc{80R9} 1720m13
+142m7*BufferUsage{3|92M9} 1721m13
+143m7*BufferCount{3|92M9} 1542r25 1543m25 1722m13
+144m7*OutputWindow{17|12M9} 1723m13
+145i7*Windowed{17|14I9} 1724m13
+146m7*SwapEffect{3|92M9} 1541m22 1725m13
+147m7*Flags{3|92M9} 1726m13
+150R9 D3D11_VIEWPORT 157e15 373r22 378r22 892r34 893r34
+151f7*TopLeftX{4|101F9} 894m16
+152f7*TopLeftY{4|101F9} 894m33
+153f7*Width{4|101F9} 895m16
+154f7*Height{4|101F9} 896m16
+155f7*MinDepth{4|101F9} 897m16
+156f7*MaxDepth{4|101F9} 897m33
+159R9 PostFX_CB_Data 172e15 725r36 850r26
+160f7*AO_Strength{4|101F9} 851m16
+161f7*Black_Lift{4|101F9} 854m16
+162f7*Contrast{4|101F9} 857m16
+163f7*CAS_Sharp{4|101F9} 860m16
+164f7*HDR_Paper_White{4|101F9} 863m16
+165f7*HDR_Peak_Scale{4|101F9} 864m16
+166f7*Enable_HDR{4|101F9} 865m16
+167f7*Has_Depth{4|101F9} 866m16
+168f7*Inv_Width{4|101F9} 867m16
+169f7*Inv_Height{4|101F9} 868m16
+170f7*Is_SRGB{4|101F9} 869m16
+171f7*Pad1{4|101F9} 870m16
+175P9 CreateDXGIFactory_Fn(17|15I9) 176>7 177^7 463r29 517r72
+176m7 RIID{18|67M9}
+177p7 Factory(18|67M9)
+179P9 D3D11CreateDevice_Fn(17|15I9) 180>7 181>7 182>7 183>7 184>7 185>7 186>7
+. 187^7 188>7 189^7 464r29 518r72
+180m7 Adapter{18|67M9}
+181m7 DriverType{3|92M9}
+182m7 Software{17|11M9}
+183m7 Flags{3|92M9}
+184m7 FeatureLevels{18|67M9}
+185m7 NumLevels{3|92M9}
+186m7 SDKVersion{3|92M9}
+187p7 OutDevice(18|67M9)
+188m7 OutFeatureLevel{18|67M9}
+189p7 OutContext(18|67M9)
+191P9 D3D11CreateDeviceAndSwapChain_Fn(17|15I9) 192>7 193>7 194>7 195>7 196>7
+. 197>7 198>7 199^7 200^7 201^7 202>7 203^7 1685r19 1727r31
+192m7 Adapter{18|67M9}
+193m7 DriverType{3|92M9}
+194m7 Software{17|11M9}
+195m7 Flags{3|92M9}
+196m7 FeatureLevels{18|67M9}
+197m7 NumLevels{3|92M9}
+198m7 SDKVersion{3|92M9}
+199p7 SwapChainDesc(139R9)
+200p7 OutSwapChain(18|67M9)
+201p7 OutDevice(18|67M9)
+202m7 OutFeatureLevel{18|67M9}
+203p7 OutContext(18|67M9)
+205P9 SC_GetDevice_Fn(17|15I9) 206>7 207>7 208^7 1265r77
+206m7 This{18|67M9}
+207m7 RIID{18|67M9}
+208p7 OutDev(18|67M9)
+210V13 CreateWindowExA{17|12M9} 211>7 212>7 213>7 214>7 215>7 215>10 215>13
+. 215>16 216>7 217>7 218>7 219>7 1704s18
+211m7 ExStyle{17|13M9}
+212a7 ClassName{4|124A9}
+213a7 WinName{4|124A9}
+214m7 Style{17|13M9}
+215i7 X{3|65I9}
+215i10 Y{3|65I9}
+215i13 W{3|65I9}
+215i16 H{3|65I9}
+216m7 Parent{17|12M9}
+217m7 Menu{17|10M9}
+218m7 Inst{17|11M9}
+219m7 Param{18|67M9}
+222V13 DestroyWindow{17|14I9} 222>28 1785s16 1792s22
+222m28 W{17|12M9}
+225P9 CreateSwapChain_Fn(17|15I9) 226>7 227>7 228^7 229^7 465r29 519r72
+226m7 This{18|67M9}
+227m7 Device{18|67M9}
+228p7 Desc(139R9)
+229p7 OutSwapChain(18|67M9)
+231P9 Present_Fn(17|15I9) 232>7 233>7 234>7 466r29 520r72
+232m7 This{18|67M9}
+233m7 SyncInt{3|92M9}
+234m7 Flags{3|92M9}
+236P9 ResizeBuffers_Fn(17|15I9) 237>7 238>7 239>7 240>7 241>7 242>7 467r29
+. 521r72
+237m7 This{18|67M9}
+238m7 BufferCount{3|92M9}
+239m7 Width{3|92M9}
+240m7 Height{3|92M9}
+241m7 NewFormat{3|92M9}
+242m7 SwapFlags{3|92M9}
+244P9 GetBuffer_Fn(17|15I9) 245>7 246>7 247>7 248^7 765r68
+245m7 This{18|67M9}
+246m7 Index{3|92M9}
+247m7 RIID{18|67M9}
+248p7 OutBuf(18|67M9)
+250P9 QueryInterface_Fn(17|15I9) 251>7 252>7 253^7 1552r77
+251m7 This{18|67M9}
+252m7 RIID{18|67M9}
+253p7 OutP(18|67M9)
+255P9 Release_Fn(3|92M9) 255>40 536r65
+255m40 This{18|67M9}
+258P9 SetColorSpace1_Fn(17|15I9) 259>7 260>7 1553r77
+259m7 This{18|67M9}
+260m7 ColorSpace{3|92M9}
+262P9 CreateBuffer_Fn(17|15I9) 263>7 264^7 265>7 266^7 676r66
+263m7 This{18|67M9}
+264p7 Desc(98R9)
+265m7 Init{18|67M9}
+266p7 OutBuf(18|67M9)
+268P9 CreateTexture2D_Fn(17|15I9) 269>7 270^7 271>7 272^7 468r29 522r72
+269m7 This{18|67M9}
+270p7 Desc(85R9)
+271m7 Init{18|67M9}
+272p7 OutTex(18|67M9)
+274P9 CreateSRV_Fn(17|15I9) 275>7 276>7 277>7 278^7 767r68 1086r81
+275m7 This{18|67M9}
+276m7 Res{18|67M9}
+277m7 Desc{18|67M9}
+278p7 OutSRV(18|67M9)
+280P9 CreateRTV_Fn(17|15I9) 281>7 282>7 283>7 284^7 766r68
+281m7 This{18|67M9}
+282m7 Res{18|67M9}
+283m7 Desc{18|67M9}
+284p7 OutRTV(18|67M9)
+286P9 CreateDSV_Fn(17|15I9) 287>7 288>7 289>7 290^7 469r29 523r72
+287m7 This{18|67M9}
+288m7 Res{18|67M9}
+289m7 Desc{18|67M9}
+290p7 OutDSV(18|67M9)
+292P9 CreateVS_Fn(17|15I9) 293>7 294>7 295>7 296>7 297^7 675r65
+293m7 This{18|67M9}
+294m7 Code{18|67M9}
+295m7 Len{4|92M9}
+296m7 Link{18|67M9}
+297p7 OutVS(18|67M9)
+299P9 CreatePS_Fn(17|15I9) 300>7 301>7 302>7 303>7 304^7 470r29 524r72
+300m7 This{18|67M9}
+301m7 Code{18|67M9}
+302m7 Len{4|92M9}
+303m7 Link{18|67M9}
+304p7 OutPS(18|67M9)
+306P9 GetImmediateContext_Fn 307>7 308^7 1266r77 1462r68
+307m7 This{18|67M9}
+308p7 OutCtx(18|67M9)
+310P9 CreateSampler_Fn(17|15I9) 311>7 312^7 313^7 471r29 525r72
+311m7 This{18|67M9}
+312p7 Desc(67R9)
+313p7 OutSmp(18|67M9)
+315P9 PSSetShader_Fn 316>7 317>7 318>7 319>7 472r29 526r72
+316m7 This{18|67M9}
+317m7 Shader{18|67M9}
+318m7 ClassIns{18|67M9}
+319m7 NumClass{3|92M9}
+321P9 VSSetShader_Fn 322>7 323>7 324>7 325>7 770r68
+322m7 This{18|67M9}
+323m7 Shader{18|67M9}
+324m7 ClassIns{18|67M9}
+325m7 NumClass{3|92M9}
+327P9 PSSetSRVs_Fn 328>7 329>7 330>7 331>7 771r68
+328m7 This{18|67M9}
+329m7 StartSlot{3|92M9}
+330m7 NumViews{3|92M9}
+331m7 SRVs{18|67M9}
+333P9 PSSetSamplers_Fn 334>7 335>7 336>7 337>7 772r68
+334m7 This{18|67M9}
+335m7 StartSlot{3|92M9}
+336m7 NumSmps{3|92M9}
+337m7 Samplers{18|67M9}
+339P9 PSSetCBs_Fn 340>7 341>7 342>7 343>7 773r68
+340m7 This{18|67M9}
+341m7 StartSlot{3|92M9}
+342m7 NumBufs{3|92M9}
+343m7 Bufs{18|67M9}
+345P9 OMSetRTs_Fn 346>7 347>7 348>7 349>7 774r68
+346m7 This{18|67M9}
+347m7 NumRTs{3|92M9}
+348m7 RTVs{18|67M9}
+349m7 DSV{18|67M9}
+351P9 OMGetRTs_Fn 352>7 353>7 354>7 355>7 775r68
+352m7 This{18|67M9}
+353m7 NumRTs{3|92M9}
+354m7 RTVs{18|67M9}
+355m7 DSV{18|67M9}
+357P9 IASetTopo_Fn 358>7 359>7 776r68
+358m7 This{18|67M9}
+359m7 Topo{3|92M9}
+361P9 IAGetTopo_Fn 362>7 363^7 777r68
+362m7 This{18|67M9}
+363p7 Topo(3|92M9)
+365P9 Draw_Fn 366>7 367>7 368>7 778r68
+366m7 This{18|67M9}
+367m7 VertexCount{3|92M9}
+368m7 StartVertex{3|92M9}
+370P9 RSSetViewports_Fn 371>7 372>7 373^7 779r68
+371m7 This{18|67M9}
+372m7 NumVP{3|92M9}
+373p7 VPs(150R9)
+375P9 RSGetViewports_Fn 376>7 377^7 378^7 780r68
+376m7 This{18|67M9}
+377p7 NumVP(3|92M9)
+378p7 VPs(150R9)
+380P9 IASetInputLayout_Fn 381>7 382>7 781r68
+381m7 This{18|67M9}
+382m7 Layout{18|67M9}
+384P9 IAGetInputLayout_Fn 385>7 386^7 782r68
+385m7 This{18|67M9}
+386p7 Layout(18|67M9)
+388P9 OMSetBlend_Fn 389>7 390>7 391>7 392>7 783r68
+389m7 This{18|67M9}
+390m7 BlendState{18|67M9}
+391m7 Factor{18|67M9}
+392m7 SampleMask{3|92M9}
+394P9 OMGetBlend_Fn 395>7 396^7 397>7 398^7 784r68
+395m7 This{18|67M9}
+396p7 BlendState(18|67M9)
+397m7 Factor{18|67M9}
+398p7 SampleMask(3|92M9)
+400P9 OMSetDS_Fn 401>7 402>7 403>7 785r68
+401m7 This{18|67M9}
+402m7 DSState{18|67M9}
+403m7 Stencil{3|92M9}
+405P9 OMGetDS_Fn 406>7 407^7 408^7 786r68
+406m7 This{18|67M9}
+407p7 DSState(18|67M9)
+408p7 Stencil(3|92M9)
+410P9 RSSetState_Fn 411>7 412>7 787r68
+411m7 This{18|67M9}
+412m7 RSState{18|67M9}
+414P9 RSGetState_Fn 415>7 416^7 788r68
+415m7 This{18|67M9}
+416p7 RSState(18|67M9)
+418P9 PSGetShader_Fn 419>7 420^7 421>7 422>7 789r68
+419m7 This{18|67M9}
+420p7 Shader(18|67M9)
+421m7 Cls{18|67M9}
+422m7 NumCls{18|67M9}
+424P9 VSGetShader_Fn 425>7 426^7 427>7 428>7 790r68
+425m7 This{18|67M9}
+426p7 Shader(18|67M9)
+427m7 Cls{18|67M9}
+428m7 NumCls{18|67M9}
+430P9 CopyResource_Fn 431>7 432>7 433>7 768r68
+431m7 This{18|67M9}
+432m7 Dst{18|67M9}
+433m7 Src{18|67M9}
+435P9 UpdateSubresource_Fn 436>7 437>7 438>7 439>7 440>7 441>7 442>7 769r68
+436m7 This{18|67M9}
+437m7 DstRes{18|67M9}
+438m7 SubRes{3|92M9}
+439m7 DstBox{18|67M9}
+440m7 SrcData{18|67M9}
+441m7 RowPitch{3|92M9}
+442m7 DepPitch{3|92M9}
+444P9 D3DCompile_Fn(17|15I9) 445>7 446>7 447>7 448>7 449>7 450>7 451>7 452>7
+. 453>7 454^7 455^7 650r66
+445m7 SrcData{18|67M9}
+446m7 SrcLen{4|92M9}
+447m7 SrcName{18|67M9}
+448m7 Defines{18|67M9}
+449m7 Include{18|67M9}
+450a7 EntryPoint{4|124A9}
+451a7 Target{4|124A9}
+452m7 Flags1{3|92M9}
+453m7 Flags2{3|92M9}
+454p7 CodeBlob(18|67M9)
+455p7 ErrBlob(18|67M9)
+457P9 Blob_GetPtr_Fn(18|67M9) 457>44 677r66
+457m44 This{18|67M9}
+459P9 Blob_GetSize_Fn(4|92M9) 459>45 678r66
+459m45 This{18|67M9}
+463p4 Orig_CreateDXGIFactory{175P9} 1621r36 1802m10
+464p4 Orig_D3D11CreateDevice{179P9} 1664r9 1809m10
+465p4 Orig_CreateSwapChain{225P9} 1549r19 1573r22 1582r19 1584r22 1588r16
+. 1627r16 1630m16
+466p4 Orig_Present{231P9} 1330r13 1596r16 1599m16 1744r16 1747m16
+467p4 Orig_ResizeBuffers{236P9} 1458r14 1601r16 1604m16 1749r16 1752m16
+468p4 Orig_CreateTexture2D{268P9} 832r19 1083r22 1115r14 1470r16 1473m16
+. 1754r16 1757m16
+469p4 Orig_CreateDSV{286P9} 1147r20 1150r14 1475r16 1478m16 1759r16 1762m16
+470p4 Orig_CreatePixelShader{299P9} 702r16 715r16 1169r37 1480r16 1483m16
+. 1764r16 1767m16
+471p4 Orig_CreateSampler{310P9} 748r16 1014r23 1018r14 1485r16 1488m16 1769r16
+. 1772m16
+472p4 Orig_PSSetShader{315P9} 927r13 962r13 1233r13 1237r7 1280r28 1287m34
+. 1504r16 1507m16
+475m4 FXAA_Hash_InGame{3|95M9} 1179r19
+476m4 FXAA_Hash_RTM{3|95M9} 1180r27
+479U14 Win_Sleep 479>25 1372s31
+479m25 Ms{17|13M9}
+482i4 G_QPC_Freq{3|68I9} 1332r10 1334m69 1334r69 1343r13 1351r40 1352r40
+. 1355r71 1390r10 1400r67
+483i4 G_Last_Present_QPC{3|68I9} 1350r19 1350r62 1359r47 1369r30 1382m16
+. 1386m10
+484i4 G_Last_Telemetry_QPC{3|68I9} 1396r16 1396r60 1399r44 1421m13
+485b4 G_Logged_FPS_Unlock{boolean} 1321r17 1322m13 1327m10
+487N4 Max_FXAA_Slots 488r42 1186r48
+488A9 Shader_Addr_Array(18|67M9)<integer> 505r24
+491m4 G_Device{18|67M9} 682r34 689r42 690r13 703r13 716r13 743r43 744r13
+. 748r36 800r10 832r41 834r49 835r19 837r46 838r16 1259r76 1263r13 1275m19
+. 1277r51 1277r67 1465r39 1466m10 1471r42 1476r42 1481r42 1486r42 1495r42
+. 1495r58
+492m4 G_Context{18|67M9} 800r42 847r37 847r54 901r42 901r59 902r42 902r59
+. 903r42 903r59 904r42 904r59 905r42 905r59 906r42 906r59 907r42 907r59 908r42
+. 908r59 909r42 909r59 910r42 910r59 911r42 911r59 912r42 912r60 914r42 915r16
+. 916r42 916r59 917r42 917r59 918r42 918r59 919r42 919r59 920r42 920r59 921r42
+. 921r59 922r42 922r59 923r42 923r59 924r42 924r59 925r42 925r59 926r42 926r59
+. 927r31 928r42 928r59 929r42 929r59 930r42 930r59 932r42 932r59 948r42 948r59
+. 949r42 949r59 950r42 950r59 951r42 951r59 952r42 952r59 954r45 954r62 956r42
+. 956r59 957r42 957r59 958r42 958r59 959r42 959r59 960r42 960r59 961r42 961r59
+. 962r31 1276r22 1279m25 1285r37 1499r39 1500m10 1505r42
+493m4 G_SwapChain{18|67M9} 1259r41 1260r13 1261m13 1592m10 1597r42 1602r42
+494m4 G_Depth_Tex{18|67M9} 1101m25 1135r24
+495m4 G_Depth_Orig_Fmt{3|92M9} 1102m25 1136r18 1140r33
+496m4 G_Depth_SRV{18|67M9} 866r39 871r74 941r58 1100m39 1100r39 1103m25
+497m4 G_Copy_Tex{18|67M9} 759m21 759r21 832m83 832r83 833r33 835r29 845r10
+. 847r65
+498m4 G_Copy_SRV{18|67M9} 758m21 758r21 835m55 835r55 845r46 871r62
+499m4 G_Back_RTV{18|67M9} 757m21 757r21 818r53 838m50 838r50 845r82 875r62
+500m4 G_Post_VS{18|67M9} 693m27 693r27 805r10 923r70
+501m4 G_Post_PS{18|67M9} 706m27 706r27 805r43 927r42
+502m4 G_Post_CB{18|67M9} 744m53 744r53 805r76 874r62 915r27
+503m4 G_Post_Sampler{18|67M9} 748m63 748r63 873r62
+504m4 G_FXAA_Passthru{18|67M9} 719m27 719r27 1228r13 1233r37
+505a4 G_FXAA_Shaders{488A9} 1188m16 1199r13
+506i4 G_FXAA_Count{natural} 1186r33 1187m16 1187r32 1188r32 1189r79 1198r21
+. 1222r18
+507m4 G_Back_W{3|92M9} 760m7 817r26 821m10 867r39 867r85 895r50 937r47
+508m4 G_Back_H{3|92M9} 761m7 817r60 822m10 868r39 868r85 896r50 937r84
+509m4 G_Back_Fmt{3|92M9} 818r34 823m10 869r39 869r63 938r56 939r53
+510b4 G_HDR_Active{boolean} 865r39 940r53 1429r25 1455r10 1563m25
+511b4 G_Post_Compiled{boolean} 682r10 685m7
+512b4 G_Logged_AF{boolean} 1009r23 1010m19
+513b4 G_Logged_PostFX{boolean} 934r20 935m16
+514b4 G_Logged_FXAA_Sub{boolean} 1229r20 1230m16
+517V13 To_CreateFactory[2|23]{175P9} 1802s36
+518V13 To_CreateDevice[2|23]{179P9} 1809s36
+519V13 To_CreateSC[2|23]{225P9} 1630s40
+520V13 To_Present[2|23]{231P9} 1599s32 1747s32
+521V13 To_Resize[2|23]{236P9} 1604s38 1752s38
+522V13 To_CreateTex2D[2|23]{268P9} 1473s40 1757s40
+523V13 To_CreateDSV[2|23]{286P9} 1478s34 1762s34
+524V13 To_CreatePS[2|23]{299P9} 1483s42 1767s42
+525V13 To_CreateSampler[2|23]{310P9} 1488s38 1772s38
+526V13 To_PSSetShader[2|23]{315P9} 1287s54 1507s36
+528V13 Get_VTable_Entry{18|67M9} 528b13 528>31 528>46 533l8 533t24 541s29
+. 689s24 691s21 692s21 704s21 705s21 717s21 718s21 743s25 809s24 815s19 834s31
+. 837s28 847s19 901s24 902s24 903s24 904s24 905s24 906s24 907s24 908s24 909s24
+. 910s24 911s24 912s24 914s24 916s24 917s24 918s24 919s24 920s24 921s24 922s24
+. 923s24 924s24 925s24 926s24 928s24 929s24 930s24 932s24 948s24 949s24 950s24
+. 951s24 952s24 954s27 956s24 957s24 958s24 959s24 960s24 961s24 1097s38
+. 1272s37 1277s33 1495s24 1557s33 1560s37
+528m31 Obj{18|67M9} 529r46
+528i46 Slot{natural} 530r67
+529m7 VT{18|67M9} 530r46
+530m7 Func{18|67M9} 532r14
+535U14 Safe_Release 535b14 535=28 544l8 544t20 666s7 668s10 694s10 707s10
+. 720s10 757s7 758s7 759s7 964s13 965s13 966s13 967s13 968s13 969s13 970s13
+. 971s13 972s13 973s13 974s13 978s7 981s10 1100s25 1568s22 1782s7 1783s7
+. 1784s7 1788s10 1789s10 1790s10
+535m28 Obj{18|67M9} 540r10 541r47 541r57 542m10
+536V16 To_Rel[2|23]{255P9} 541s21
+537m7 Ignored{3|92M9} 538r28 541m10
+547a4 VS_Fullscreen_HLSL{string} 687r39
+558a4 PS_PostFX_HLSL{string} 700r39
+634a4 PS_Passthru_HLSL{string} 713r41
+641V13 Compile_Shader_Blob{18|67M9} 641b13 642>7 643>7 672l8 672t27 687s18
+. 700s18 713s20
+642a7 Source{string} 661r10 661r18 662r18
+643a7 Target{string} 664r31
+645m7 HMod{17|11M9} 652r10 655r31
+646m7 Fn_A{18|67M9} 655m7 656r10 660r22
+647m7 Code{18|67M9} 665m16 665r16 668m24 668r24 671r14
+648m7 Err{18|67M9} 665m29 665r29 666m21 666r21
+649i7 HR{17|15I9} 660m7 667r10
+650V16 To_Comp[2|23]{444P9} 660s13
+674U14 Ensure_PostFX_Shaders 674b14 753l8 753t29 804s7 1227s10
+675V16 To_CVS[2|23]{292P9} 689s16
+676V16 To_CBuf[2|23]{262P9} 743s16
+677V16 To_Ptr[2|23]{457P9} 691s13 704s13 717s13
+678V16 To_Sz[2|23]{459P9} 692s13 705s13 718s13
+679m7 VS_Blob{18|67M9} 687m7 688r10 691r39 691r53 692r39 692r53 694m24 694r24
+679m16 PS_Blob{18|67M9} 700m7 701r10 704r39 704r53 705r39 705r53 707m24 707r24
+679m25 Pass_Blob{18|67M9} 713m7 714r10 717r39 717r55 718r39 718r55 720m24
+. 720r24
+680i7 HR{17|15I9} 689m10 695r13 702m10 708r13 715m10 743m10 745r13 748m10
+. 749r13
+724r10 CB_Desc{98R9} 744m23 744r23
+731r10 Smp_Desc{67R9} 748m46 748r46
+755U14 Release_Backbuffer_Resources 755b14 762l8 762t36 820s10 1454s7
+764U14 Run_PostFX_On_Present 764b14 764>37 764>51 982l8 982t29 1315s13
+764m37 SC{18|67M9} 809r42 810r10
+764r51 Cfg{5|12R9} 851r39 852r63 854r39 855r63 857r39 858r63 860r39 861r63
+. 863r57 864r57 865r84 940r98 942r53 943r52 944r58
+765V16 To_GetBuf[2|23]{244P9} 809s13
+766V16 To_CRTV[2|23]{280P9} 837s19
+767V16 To_CSRV[2|23]{274P9} 834s22
+768V16 To_Copy[2|23]{430P9} 847s10
+769V16 To_Upd[2|23]{435P9} 914s13
+770V16 To_VSSet[2|23]{321P9} 923s13 924s13 925s13 926s13 958s13 959s13 960s13
+. 961s13
+771V16 To_SRVs[2|23]{327P9} 928s13 948s13
+772V16 To_Smps[2|23]{333P9} 929s13
+773V16 To_CBs[2|23]{339P9} 930s13
+774V16 To_OMSet[2|23]{345P9} 916s13 949s13
+775V16 To_OMGet[2|23]{351P9} 901s13
+776V16 To_IASet[2|23]{357P9} 922s13 957s13
+777V16 To_IAGet[2|23]{361P9} 902s13
+778V16 To_Draw[2|23]{365P9} 932s13
+779V16 To_RSSetV[2|23]{370P9} 920s13 954s16
+780V16 To_RSGetV[2|23]{375P9} 907s13
+781V16 To_IASetL[2|23]{380P9} 921s13 956s13
+782V16 To_IAGetL[2|23]{384P9} 903s13
+783V16 To_OMSetB[2|23]{388P9} 917s13 950s13
+784V16 To_OMGetB[2|23]{394P9} 904s13
+785V16 To_OMSetD[2|23]{400P9} 918s13 951s13
+786V16 To_OMGetD[2|23]{405P9} 905s13
+787V16 To_RSSetS[2|23]{410P9} 919s13 952s13
+788V16 To_RSGetS[2|23]{414P9} 906s13
+789V16 To_PSGet[2|23]{418P9} 908s13
+790V16 To_VSGet[2|23]{424P9} 909s13 910s13 911s13 912s13
+792P12 Tex2D_GetDesc_Fn 793>10 793^26 794r69
+793m10 This{18|67M9}
+793p26 Desc(85R9)
+794V16 To_GetDesc[2|23]{792P12} 815s7
+796m7 Back_Tex{18|67M9} 810m46 810r46 811r25 815r37 815r53 838r26 847r77
+. 978m21 978r21 981m24 981r24
+797r7 B_Desc{85R9} 815m63 815r63 817r10 817r43 818r17 821r24 822r24 823r24
+. 826r57
+798i7 HR{17|15I9} 809m7 811r10 832m13 833r16 834m16 837m13 839r16
+826r13 Copy_Desc{85R9} 828m13 829m13 830m13 831m13 832m51 832r51
+850r13 CB{159R9} 915m55 915r55
+871a13 SRVs(18|67M9) 928m76 928r76
+872a13 NullSRVs(18|67M9) 948m76 948r76
+873a13 Smps(18|67M9) 929m76 929r76
+874a13 CBs(18|67M9) 930m76 930r76
+875a13 RTVs(18|67M9) 916m73 916r73
+876m13 Prev_RT{18|67M9} 901m73 901r73 949m73 949r73 964m27 964r27
+877m13 Prev_DSV{18|67M9} 901m90 901r90 949r90 965m27 965r27
+878m13 Prev_Top{3|92M9} 902m70 902r70 957r70
+879m13 Prev_IL{18|67M9} 903m70 903r70 956r70 966m27 966r27
+880m13 Prev_Blend{18|67M9} 904m70 904r70 950r70 967m27 967r27
+881a13 Prev_BFac{65A9} 904m89 904r89 950m82 950r82
+882m13 Prev_Mask{3|92M9} 904m108 904r108 950r101
+883m13 Prev_DSS{18|67M9} 905m70 905r70 951r70 968m27 968r27
+884m13 Prev_SRef{3|92M9} 905m87 905r87 951r80
+885m13 Prev_RS{18|67M9} 906m70 906r70 952r70 969m27 969r27
+886m13 Prev_PS{18|67M9} 908m70 908r70 962r42 970m27 970r27
+887m13 Prev_VS{18|67M9} 909m70 909r70 958r70 971m27 971r27
+888m13 Prev_GS{18|67M9} 910m70 910r70 959r70 972m27 972r27
+889m13 Prev_HS{18|67M9} 911m70 911r70 960r70 973m27 973r27
+890m13 Prev_DS{18|67M9} 912m71 912r71 961r70 974m27 974r27
+891m13 Prev_VP_N{3|92M9} 907m70 907r70 953r16
+892r13 Prev_VP{150R9} 907m88 907r88 954m76 954r76
+893r13 Full_VP{150R9} 920m73 920r73
+898a13 Zero_BFac{65A9} 917m84 917r84
+985V13 Hooked_CreateSamplerState{17|15I9} 986>7 987^7 988^7 991b13 1019l8
+. 1019t33 1486r56 1770r55
+986m7 This{18|67M9} 992b7 1014r43 1018r34
+987p7 Desc(67R9) 993b7 998r45 1001r13 1002r20 1005r57 1018r40
+988p7 OutSmp(18|67M9) 994b7 1014r66 1018r46
+996r7 Cfg{5|12R9} 998r10 1008r55 1012r47
+1005r16 Mod_Desc{67R9} 1007m16 1008m16 1014m49 1014r49
+1022V13 Hooked_CreateTexture2D{17|15I9} 1023>7 1024^7 1025>7 1026^7 1029b13
+. 1116l8 1116t30 1471r55 1755r54
+1023m7 This{18|67M9} 1030b7 1083r44 1097r56 1098r25 1115r36
+1024p7 Desc(85R9) 1031b7 1039r10 1042r12 1042r24 1042r37 1042r50 1046r29
+. 1047r29 1048r29 1049r29 1050r29 1051r29 1056r18 1057r19 1058r18 1058r46
+. 1059r18 1062r56 1105r56 1106r56 1115r42
+1025m7 Init{18|67M9} 1032b7 1083r67 1115r48
+1026p7 OutTex(18|67M9) 1033b7 1083r73 1084r36 1084r60 1098r31 1101r45 1115r54
+1035r7 Cfg{5|12R9} 1040r19 1040r49 1045r29 1054r10 1055r22
+1036i7 HR{17|15I9} 1083m16 1084r19 1109r26
+1062r13 Mod_Desc{85R9} 1066r16 1067r23 1069m16 1070m16 1070r38 1073r19 1074r23
+. 1076m16 1077m16 1077r38 1083m50 1083r50
+1063m13 SRV_Fmt{3|92M9} 1071m16 1078m16 1082r16 1088r44
+1064m13 DSV_Fmt{3|92M9} 1072m16 1079m16 1102r45
+1086V31 To_CSRV[2|23]{274P9} 1097s29
+1087r22 SRV_Desc{107R9} 1098m43 1098r43
+1094m22 New_SRV{18|67M9} 1098m61 1098r61 1099r43 1103r45
+1095i22 HR2{17|15I9} 1097m22 1099r25
+1119V13 Hooked_CreateDepthStencilView{17|15I9} 1120>7 1121>7 1122>7 1123^7
+. 1126b13 1151l8 1151t37 1476r56 1760r55
+1120m7 This{18|67M9} 1127b7 1147r36 1150r30
+1121m7 Res{18|67M9} 1128b7 1134r18 1135r18 1147r42 1150r36
+1122m7 Desc{18|67M9} 1129b7 1133r10 1150r41
+1123p7 OutDSV(18|67M9) 1130b7 1147r65 1150r47
+1139r13 DSV_Desc{116R9} 1147m47 1147r47
+1154V13 Hooked_CreatePixelShader{17|15I9} 1155>7 1156>7 1157>7 1158>7 1159^7
+. 1162b13 1194l8 1194t32 1481r56 1765r55
+1155m7 This{18|67M9} 1163b7 1169r61
+1156m7 Code{18|67M9} 1164b7 1169r67 1172r27 1176r80
+1157m7 Len{4|92M9} 1165b7 1169r73 1172r57 1172r74 1176r46 1184r89
+1158m7 Link{18|67M9} 1166b7 1169r78
+1159p7 OutPS(18|67M9) 1167b7 1169r84 1173r18 1173r41 1188r49
+1169i7 HR{17|15I9} 1172r10 1193r14
+1170r7 Cfg{5|12R9} 1181r24 1181r63 1183r16
+1176a13 View{16|21A9} 1177r59
+1177m13 H{3|95M9} 1179r15 1180r23 1181r59 1184r60
+1178b13 Is_FXAA{boolean} 1186r16
+1196V13 Is_Tracked_FXAA{boolean} 1196b13 1196>30 1204l8 1204t23 1225s18
+1196m30 Shader{18|67M9} 1199r34
+1198i11 I{integer} 1199r29
+1206U14 Hooked_PSSetShader 1207>7 1208>7 1209>7 1210>7 1213b14 1238l8 1238t26
+. 1285r51 1505r56
+1207m7 This{18|67M9} 1214b7 1233r31 1237r25
+1208m7 Shader{18|67M9} 1215b7 1221r10 1225r35 1237r31
+1209m7 ClassIns{18|67M9} 1216b7 1237r39
+1210m7 NumClass{3|92M9} 1217b7 1237r49
+1219r7 Cfg{5|12R9} 1224r18
+1240V13 Hooked_Present{17|15I9} 1241>7 1242>7 1243>7 1246b13 1432l8 1432t22
+. 1597r58 1745r53
+1241m7 This{18|67M9} 1247b7 1259r10 1261r28 1272r55 1273r19 1315r36 1330r27
+1242m7 SyncInt{3|92M9} 1248b7 1252r36
+1243m7 Flags{3|92M9} 1249b7 1330r43
+1251r7 Cfg{5|12R9} 1304m7 1305r25 1306m7 1308r31 1309r31 1312r45 1312r58
+. 1314r17 1315r42 1319r10 1324r40 1342r10 1357r53 1426r25 1429r70
+1252m7 Eff_Sync{3|92M9} 1320m10 1330r33
+1253i7 HR{17|15I9} 1330m7 1431r14
+1254i7 Dt_Ms_Milli{natural} 1407m22 1409m22 1411r22 1414r53 1427r25
+1255i7 FPS_Tenth{natural} 1416m25 1428r25
+1265V25 To_GetDev[2|23]{205P9} 1272s26
+1266V25 To_GetCtx[2|23]{306P9} 1277s22
+1267m16 Live_Dev{18|67M9} 1273m51 1273r51 1274r40 1275r31
+1268m16 Live_Ctx{18|67M9} 1277m77 1277r77 1278r25 1279r38
+1269i16 HR_Dev{17|15I9} 1272m16 1274r19
+1282m31 O_SetPS{18|67M9} 1285m79 1285r79 1287r70
+1334i13 Ign_F{17|14I9} 1335r34
+1345i16 Now_QPC{3|68I9} 1349m50 1349r50 1350r51 1359r37 1375m65 1375r65 1376r41
+. 1382r38
+1346i16 Ign_Q{17|14I9} 1347r37 1349m16 1375m31
+1355m22 Freq_U{3|95M9} 1357r45 1365r43 1366r68
+1356m22 Target_T{3|95M9} 1361r25 1361r59 1363r63 1369r63
+1358m22 Elapsed_T{3|95M9} 1361r47 1363r74
+1363m28 Rem_T{3|95M9} 1365r34 1366r61
+1364i28 Sleep_Ms{natural} 1371r31 1372r53
+1368i28 Deadline{3|68I9} 1376r52
+1374i32 Spin{integer}
+1392i13 Tel_QPC{3|68I9} 1393m69 1393r69 1396r50 1399r34 1421r37
+1393i13 Ign_T{17|14I9} 1394r34
+1398m19 Delta_T{3|95M9} 1402r25 1403r28
+1400m19 Freq_U{3|95M9} 1402r41 1403r51
+1401m19 Dt_U64{3|95M9} 1406r22 1407r46
+1413m25 FPS_U64{3|95M9} 1416r64
+1434V13 Hooked_ResizeBuffers{17|15I9} 1435>7 1436>7 1437>7 1438>7 1439>7
+. 1440>7 1443b13 1459l8 1459t28 1602r59 1750r54
+1435m7 This{18|67M9} 1444b7 1458r34
+1436m7 BufferCount{3|92M9} 1445b7 1458r40
+1437m7 Width{3|92M9} 1446b7 1458r53
+1438m7 Height{3|92M9} 1447b7 1458r60
+1439m7 NewFormat{3|92M9} 1448b7 1452r28
+1440m7 SwapFlags{3|92M9} 1449b7 1458r73
+1451r7 Cfg{5|12R9} 1455r55
+1452m7 Fmt{3|92M9} 1456m10 1458r68
+1461U14 Attach_Device_And_Context_Hooks 1461b14 1461>47 1461>62 1512l8 1512t39
+. 1533s10 1673s13
+1461m47 Dev{18|67M9} 1465r10 1466r22
+1461m62 Ctx_In{18|67M9} 1463r32
+1462V16 To_GetCtx[2|23]{306P9} 1495s13
+1463m7 Ctx{18|67M9} 1493r13 1495m68 1495r68 1499r10 1500r23
+1468m13 O_Tex{18|67M9} 1471m87 1471r87 1473r56
+1468m20 O_DSV{18|67M9} 1476m95 1476r95 1478r48
+1468m27 O_PS{18|67M9} 1481m90 1481r90 1483r55
+1468m33 O_Smp{18|67M9} 1486m91 1486r91 1488r56
+1502m13 O_SetPS{18|67M9} 1505m84 1505r84 1507r52
+1514V13 Hooked_CreateSwapChain{17|15I9} 1515>7 1516>7 1517^7 1518^7 1521b13
+. 1610l8 1610t30 1628r59
+1515m7 This{18|67M9} 1522b7 1549r41 1573r44 1582r41 1584r44 1588r38
+1516m7 Device{18|67M9} 1523b7 1532r10 1533r43 1549r47 1573r50 1582r47 1584r50
+. 1588r44
+1517p7 Desc(139R9) 1524b7 1535r10 1537r56 1573r58 1576r13 1578r56 1584r58
+. 1588r52
+1518p7 OutSwapChain(18|67M9) 1525b7 1549r72 1550r33 1550r63 1557r51 1558r22
+. 1573r64 1582r72 1584r64 1588r58 1591r27 1591r57 1592r25
+1527r7 Cfg{5|12R9} 1535r55 1545r16 1545r47 1546r76 1576r35 1576r66 1580r73
+1528i7 HR{17|15I9} 1549m13 1550r16 1572r97 1573m16 1582m13 1583r16 1584m16
+. 1588m10 1591r10 1609r14
+1537r13 HDR_Desc{139R9} 1540m13 1541m13 1542r16 1543m16 1546m16 1547m16 1549m55
+. 1549r55
+1552V28 To_QI[2|23]{250P9} 1557s26
+1553V28 To_CS1[2|23]{258P9} 1560s29
+1554m19 SC3{18|67M9} 1558m69 1558r69 1559r40 1560r55 1561r25 1568m36 1568r36
+1555i19 HR2{17|15I9} 1557m19 1559r22 1560m22 1562r25 1566r99
+1578r13 SDR_Desc{139R9} 1580m13 1581m13 1582m55 1582r55
+1594m13 Orig_P{18|67M9} 1597m82 1597r82 1599r44
+1594m21 Orig_R{18|67M9} 1602m89 1602r89 1604r49
+1612V13 Hooked_CreateDXGIFactory{17|15I9} 1613>7 1614^7 1617b13 1636l8 1636t32
+. 1800r43
+1613m7 RIID{18|67M9} 1618b7 1621r60
+1614p7 Factory(18|67M9) 1619b7 1621r66 1623r27 1623r52 1628r42
+1621i7 HR{17|15I9} 1623r10 1635r14
+1625m13 Orig_SC{18|67M9} 1628m91 1628r91 1630r53
+1638V13 Hooked_D3D11CreateDevice{17|15I9} 1639>7 1640>7 1641>7 1642>7 1643>7
+. 1644>7 1645>7 1646^7 1647>7 1648^7 1651b13 1678l8 1678t32 1807r44
+1639m7 Adapter{18|67M9} 1652b7 1665r12
+1640m7 DriverType{3|92M9} 1653b7 1665r21
+1641m7 Software{17|11M9} 1654b7 1665r33
+1642m7 Flags{3|92M9} 1655b7 1665r43
+1643m7 FeatureLevels{18|67M9} 1656b7 1665r50
+1644m7 NumLevels{3|92M9} 1657b7 1665r65
+1645m7 SDKVersion{3|92M9} 1658b7 1666r12
+1646p7 OutDevice(18|67M9) 1659b7 1666r24 1668r27 1668r54 1673r46
+1647m7 OutFeatureLevel{18|67M9} 1660b7 1666r35
+1648p7 OutContext(18|67M9) 1661b7 1666r52 1671r19 1671r43
+1663i7 HR{17|15I9} 1668r10 1677r14
+1670m13 Ctx_Val{18|67M9} 1673r61
+1683U14 Install_COM_VTable_Hooks_Via_Dummy 1683b14 1794l8 1794t42 1813s7
+1684V16 To_CreateDevSC[2|23]{191P9} 1727s67
+1686m7 H_D3D11{17|11M9} 1696r10 1699r34
+1687m7 Fn_Addr{18|67M9} 1699m7 1700r10 1727r83
+1688m7 Dummy_W{17|12M9} 1704m7 1707r10 1723r29 1785r31 1791r13 1792r37
+1689m7 Tmp_SC{18|67M9} 1732m26 1732r26 1736m29 1736r29 1740r27 1745r42 1750r42
+. 1784m21 1784r21 1790m24 1790r24
+1690m7 Tmp_Dev{18|67M9} 1732m41 1732r41 1736m44 1736r44 1740r59 1755r42 1760r42
+. 1765r42 1770r42 1783m21 1783r21 1789m24 1789r24
+1691m7 Tmp_Ctx{18|67M9} 1732m71 1732r71 1736m74 1736r74 1782m21 1782r21 1788m24
+. 1788r24
+1692i7 HR{17|15I9} 1730m10 1733r13 1734m13 1740r10 1779r86
+1693i7 Ign_B{17|14I9} 1694r28 1785m7 1792m13
+1713r10 Desc{139R9} 1732m13 1732r13 1736m16 1736r16
+1727p10 Create_Fn{191P9} 1730r16 1734r19
+1742m13 O_P{18|67M9} 1745m77 1745r77 1747r44
+1742m18 O_R{18|67M9} 1750m84 1750r84 1752r49
+1742m23 O_Tex{18|67M9} 1755m86 1755r86 1757r56
+1742m30 O_DSV{18|67M9} 1760m94 1760r94 1762r48
+1742m37 O_PS{18|67M9} 1765m89 1765r89 1767r55
+1742m43 O_Smp{18|67M9} 1770m90 1770r90 1772r56
+1797m7 Orig_F{18|67M9} 1800m77 1800r77 1802r54
+1797m15 Orig_D{18|67M9} 1807m78 1807r78 1809r53
+X 8 lunar_extras_hook.ads
+5K9*Lunar_Extras_Hook 7|15w6 15r35 8|16e22
+14U14*Sync_Extras_Hot_Config 7|1308s7
+X 9 lunar_fps_core.ads
+6K9*Lunar_FPS_Core 7|11w6 11r35 9|35e19
+10V13*Compute_Frame_Ticks{3|95M9} 7|1357s24
+18V13*Compute_Coarse_Sleep_Ms{natural} 7|1366s36
+X 10 lunar_hdr_core.ads
+6K9*Lunar_HDR_Core 7|12w6 12r35 10|90e19
+57V13*Should_Log_Texture_Alloc{boolean} 7|1041s18
+64V13*DXGI_Format_Name{string} 7|938s38
+X 11 lunar_hook_state.ads
+7K9*Lunar_Hook_State 7|14w6 14r35 11|40e21
+21V13*Current_Config{5|12R9} 7|996s36 1035s36 1170s37 1219s36 1304s14 1306s14
+. 1451s36 1527s36
+22U14*Maybe_Reload_Config 7|1303s7
+35U14*Log_Line 7|696s13 709s13 746s13 750s13 840s16 936s16 1011s19 1104s25
+. 1184s16 1189s16 1231s16 1288s34 1294s19 1323s13 1491s10 1508s16 1564s25
+. 1566s25 1572s16 1631s16 1708s10 1777s10 1779s10 1803s10 1810s10
+X 12 lunar_kslt_core.ads
+6K9*Lunar_KSLT_Core 7|10w6 10r35 12|84e20
+81V13*Hash_FNV1a_64{3|95M9} 7|1177s44
+X 13 lunar_render_hook.ads
+5K9*Lunar_Render_Hook 7|17w6 17r35 13|17e22
+15U14*Sync_Render_Hot_Config 7|1309s7
+X 14 lunar_telemetry.ads
+8K9*Lunar_Telemetry 7|16w6 16r35 14|49e20
+11U14*Sync_Telemetry_Dir 7|1307s7
+15V13*Is_AB_Bypass_Active{boolean} 7|1223s22 1311s14
+19U14*Poll_Dev_Hotkeys 7|1305s7
+25U14*Record_Present_Frame 7|1425s7
+26r7 Cfg{5|12R9} 7|1426r10
+27i7 Dt_Ms_Milli{natural} 7|1427r10
+28i7 FPS_Tenth{natural} 7|1428r10
+29b7 HDR_Active{boolean} 7|1429r10
+32U14*Record_Texture_Allocation 7|1044s10
+33r7 Cfg{5|12R9} 7|1045r13
+34m7 Width{3|92M9} 7|1046r13
+35m7 Height{3|92M9} 7|1047r13
+36m7 Format{3|92M9} 7|1048r13
+37m7 Bind_Flags{3|92M9} 7|1049r13
+38m7 Mip_Levels{3|92M9} 7|1050r13
+39m7 Sample_Count{3|92M9} 7|1051r13
+X 16 lunar_types.ads
+5K9*Lunar_Types 7|8w6 8r35 16|145e16
+21A9*Byte_Array(3|81M9)<integer> 7|1176r20
+24I12*Anisotropy_Level{positive}
+25I12*Percent_Range{natural}
+26I12*Small_Percent{natural}
+28I12*Peak_Nits_Range{positive}
+29I12*Paper_White_Range{positive}
+40I12*FPS_Target_Range{natural}
+75n7*AA_Vanilla_FXAA{74E9} 7|1224r33
+77n7*AA_SMAA_CAS{74E9} 7|860r53 942r67 1312r72
+X 17 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 7|13w6 13r35 17|275e20
+10M9*Win_Handle<3|95M9> 7|217r20
+11M9*Win_HModule<3|95M9> 7|182r25 194r25 218r20 645r23 1641r25 1654r25 1686r26
+12M9*Win_HWND<3|95M9> 7|144r22 216r20 219r36 222r32 1688r17
+13M9*Win_DWORD<3|92M9> 7|211r20 214r20 479r30 1372r42
+14I9*Win_BOOL<3|65I9> 7|145r22 222r49 1334r30 1346r26 1393r32 1693r17
+15I9*Win_HRESULT<3|65I9> 7|177r40 189r48 203r48 208r39 229r45 234r39 242r41
+. 248r39 253r37 260r40 266r39 272r39 278r39 284r39 290r39 297r38 304r38 313r39
+. 455r44 649r14 680r12 798r18 988r39 994r39 1026r39 1033r39 1036r13 1095r32
+. 1123r39 1130r39 1159r38 1167r38 1169r22 1243r37 1249r37 1253r21 1269r27
+. 1440r41 1449r41 1518r45 1525r45 1528r13 1555r25 1566r80 1572r78 1614r40
+. 1619r40 1621r21 1648r48 1661r48 1663r21 1692r17 1779r67
+18m4*Null_Handle{10M9} 7|1706r25
+19m4*Null_Module{11M9} 7|652r17 1696r20 1706r38 1731r30 1735r33
+29R9*GUID 7|42r40 50r43 58r43 17|35e6
+30m7*Data1{3|92M9} 7|43m7 51m7 59m7
+31m7*Data2{3|84M9} 7|44m7 52m7 60m7
+32m7*Data3{3|84M9} 7|45m7 53m7 61m7
+33a7*Data4{4|124A9} 7|46m7 54m7 62m7
+41V13*LoadLibraryA{11M9} 7|645s38 1686s41
+47V13*GetProcAddress{18|67M9} 7|655s15 1699s18
+105V13*QueryPerformanceFrequency{14I9} 7|1334s42
+108V13*QueryPerformanceCounter{14I9} 7|1349s25 1375s40 1393s44
+251V13*Hook_IAT_By_Name{boolean} 7|1799s10 1806s10
+264V13*Hook_VTable_Slot{boolean} 7|1284s34 1471s24 1476s24 1481s24 1486s24
+. 1505s24 1597s24 1602s24 1628s24 1745s24 1750s24 1755s24 1760s24 1765s24
+. 1770s24
+X 18 system.ads
+37K9*System 7|6w6 6r35 7r6 7r35 18|214e11
+67M9*Address 7|176r17 177r24 180r25 184r25 187r32 188r25 189r32 192r25 196r25
+. 200r32 201r32 202r25 203r32 206r16 207r16 208r23 219r20 226r22 227r22 229r29
+. 232r19 237r21 245r16 247r16 248r23 251r14 252r14 253r21 255r47 259r20 263r16
+. 265r16 266r23 269r16 271r16 272r23 275r16 276r16 277r16 278r23 281r16 282r16
+. 283r16 284r23 287r16 288r16 289r16 290r23 293r15 294r15 296r15 297r22 300r15
+. 301r15 303r15 304r22 307r16 308r23 311r16 313r23 316r18 317r18 318r18 322r18
+. 323r18 324r18 328r19 331r19 334r19 337r19 340r19 343r19 346r16 348r16 349r16
+. 352r16 354r16 355r16 358r14 362r14 366r21 371r15 376r15 381r16 382r16 385r16
+. 386r23 389r20 390r20 391r20 395r20 396r27 397r20 401r17 402r17 406r17 407r24
+. 411r17 412r17 415r17 416r24 419r16 420r23 421r16 422r16 425r16 426r23 427r16
+. 428r16 431r14 432r14 433r14 436r18 437r18 439r18 440r18 445r21 447r21 448r21
+. 449r21 454r28 455r28 457r51 457r67 459r52 488r61 491r24 492r24 493r24 494r24
+. 496r32 497r32 498r32 499r32 500r32 501r32 502r32 503r32 504r32 517r63 518r63
+. 519r63 520r63 521r63 522r63 523r63 524r63 525r63 526r63 528r37 528r69 529r14
+. 530r14 535r41 536r56 643r31 646r14 647r22 648r22 650r57 675r56 676r57 677r57
+. 678r57 679r37 764r42 765r59 766r59 767r59 768r59 769r59 770r59 771r59 772r59
+. 773r59 774r59 775r59 776r59 777r59 778r59 779r59 780r59 781r59 782r59 783r59
+. 784r59 785r59 786r59 787r59 788r59 789r59 790r59 793r17 794r60 796r26 871r50
+. 872r50 873r50 874r50 875r50 876r34 877r34 879r34 880r34 883r34 885r34 886r34
+. 887r34 888r34 889r34 890r34 986r16 988r23 992r16 994r23 1023r16 1025r16
+. 1026r23 1030r16 1032r16 1033r23 1086r72 1094r40 1120r16 1121r16 1122r16
+. 1123r23 1127r16 1128r16 1129r16 1130r23 1155r15 1156r15 1158r15 1159r22
+. 1163r15 1164r15 1166r15 1167r22 1196r39 1207r18 1208r18 1209r18 1214r18
+. 1215r18 1216r18 1241r17 1247r17 1265r68 1266r68 1267r35 1268r35 1282r41
+. 1435r21 1444r21 1461r53 1461r71 1462r59 1463r21 1468r41 1502r23 1515r22
+. 1516r22 1518r29 1522r22 1523r22 1525r29 1552r68 1553r68 1554r33 1594r30
+. 1613r17 1614r24 1618r17 1619r24 1625r23 1639r25 1643r25 1646r32 1647r25
+. 1648r32 1652r25 1656r25 1659r32 1660r25 1661r32 1670r32 1685r10 1687r17
+. 1689r25 1690r25 1691r25 1742r51 1797r24
+69m4*Null_Address{67M9} 7|491r35 492r35 493r35 494r35 496r43 497r43 498r43
+. 499r43 500r43 501r43 502r43 503r43 504r43 505r56 540r17 542r17 647r33 648r33
+. 653r17 656r17 657r17 663r10 663r24 663r38 669r17 682r45 688r21 693r13 701r21
+. 706r13 714r23 719r13 744r39 796r37 800r21 800r54 805r22 805r55 805r88 811r36
+. 818r66 832r69 833r47 835r41 838r36 845r24 845r60 845r96 866r54 872r62 872r76
+. 876r45 877r45 879r45 880r45 883r45 885r45 886r45 887r45 888r45 889r45 890r45
+. 908r86 908r100 909r86 909r100 910r86 910r100 911r86 911r100 912r87 912r101
+. 915r41 916r91 917r70 918r70 919r70 921r70 923r81 924r70 924r84 925r70 925r84
+. 926r70 926r84 927r53 941r73 958r79 959r79 960r79 961r79 962r51 1084r74
+. 1094r51 1099r54 1133r17 1134r25 1172r35 1173r54 1221r20 1228r32 1233r54
+. 1259r18 1259r55 1259r87 1260r27 1263r24 1267r46 1268r46 1274r52 1276r34
+. 1278r37 1465r17 1465r50 1493r19 1499r17 1499r51 1532r20 1533r51 1550r83
+. 1554r44 1559r47 1591r77 1623r67 1668r71 1671r63 1689r36 1690r36 1691r36
+. 1700r20 1706r51 1731r13 1731r46 1732r57 1735r16 1735r49 1736r60 1740r37
+. 1740r70
+81V14*"="{boolean} 7|540r14 656r15 682r43 688r18 701r18 714r20 800r19 800r52
+. 805r20 805r53 805r86 811r34 818r64 833r44 845r21 845r57 845r93 866r51 941r70
+. 1084r71 1099r51 1133r15 1134r22 1135r22 1172r32 1173r51 1199r32 1221r17
+. 1228r29 1259r15 1259r53 1259r85 1260r25 1263r22 1274r49 1276r32 1278r34
+. 1465r14 1465r48 1493r17 1499r14 1499r49 1532r17 1550r80 1559r44 1591r74
+. 1623r64 1668r68 1700r18 1740r34 1740r67
+X 28 s-stoele.ads
+43K16*Storage_Elements 7|7w13 7r42 28|104e28
+54I9*Storage_Offset<long_long_integer> 7|530r51
+74V14*"+"{18|67M9} 7|530r49
+

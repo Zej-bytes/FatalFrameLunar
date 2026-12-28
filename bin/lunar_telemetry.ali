@@ -1,0 +1,448 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_telemetry%b	lunar_telemetry.adb	62639342 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W lunar_hdr_core%s	lunar_hdr_core.adb	lunar_hdr_core.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+Z system.img_llu%s	s-imgllu.ads		s-imgllu.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U lunar_telemetry%s	lunar_telemetry.ads	4539c676 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_telemetry_core%s  lunar_telemetry_core.adb  lunar_telemetry_core.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-textio.ads		20260430083320 34ef47de ada.text_io%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hdr_core.ads	20261226213804 ab546cf5 lunar_hdr_core%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry.adb	20261226185358 6f00dce2 lunar_telemetry%b
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-imageu.ads		20260430083320 95851461 system.image_u%s
+D s-imgllu.ads		20260430083320 047fb1fb system.img_llu%s
+D s-imguns.ads		20260430083320 34f2a7d6 system.img_uns%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [initialize_telemetry lunar_telemetry 10 14 none]
+G c Z s b [sync_telemetry_dir lunar_telemetry 11 14 none]
+G c Z s b [shutdown_telemetry lunar_telemetry 12 14 none]
+G c Z s b [is_ab_bypass_active lunar_telemetry 15 13 none]
+G c Z s b [current_ab_postfx_mode lunar_telemetry 16 13 none]
+G c Z s b [poll_dev_hotkeys lunar_telemetry 19 14 none]
+G c Z s b [update_live_hdr_telemetry lunar_telemetry 22 14 none]
+G c Z s b [record_present_frame lunar_telemetry 25 14 none]
+G c Z s b [record_texture_allocation lunar_telemetry 32 14 none]
+G c Z s b [record_patch_status lunar_telemetry 42 14 none]
+G c Z b b [elapsed_ms lunar_telemetry 38 13 none]
+G c Z b b [close_files_locked lunar_telemetry 52 14 none]
+G c Z b b [open_files_locked lunar_telemetry 72 14 none]
+G c Z b b [ensure_dir_locked lunar_telemetry 128 14 none]
+G c Z b b [write_jsonl_locked lunar_telemetry 143 14 none]
+G c Z b b [emit_ab_event_locked lunar_telemetry 160 14 none]
+G c Z b b [is_key_down lunar_telemetry 251 13 none]
+G c Z b b [is_game_foreground lunar_telemetry 257 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [initializecriticalsection lunar_win32_ffi 93 14 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [queryperformancefrequency lunar_win32_ffi 105 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [to_string lunar_types 98 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [initialize_telemetry lunar_telemetry 10 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_telemetry_dir lunar_telemetry 11 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [sync_telemetry_dir lunar_telemetry 11 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [sync_telemetry_dir lunar_telemetry 11 14 none] [to_string lunar_types 98 13 none]
+G r c none [sync_telemetry_dir lunar_telemetry 11 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [sync_telemetry_dir lunar_telemetry 11 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [shutdown_telemetry lunar_telemetry 12 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [shutdown_telemetry lunar_telemetry 12 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s mod_config [poll_dev_hotkeys lunar_telemetry 19 14 none] [mod_configIP lunar_config 12 9 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [getforegroundwindow lunar_win32_ffi 114 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [getwindowthreadprocessid lunar_win32_ffi 117 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [getcurrentprocessid lunar_win32_ffi 122 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [getasynckeystate lunar_win32_ffi 111 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [to_string lunar_types 98 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [force_reload_config lunar_hook_state 23 14 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [next_ab_postfx_mode lunar_hdr_core 37 13 none]
+G r c none [poll_dev_hotkeys lunar_telemetry 19 14 none] [ab_mode_name lunar_hdr_core 34 13 none]
+G r c none [update_live_hdr_telemetry lunar_telemetry 22 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [update_live_hdr_telemetry lunar_telemetry 22 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [to_string lunar_types 98 13 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [format_frametime_csv lunar_telemetry_core 34 14 none]
+G r c none [record_present_frame lunar_telemetry 25 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [classify_texture_alloc lunar_hdr_core 50 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [dxgi_format_name lunar_hdr_core 64 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [shadow_tier_name lunar_hdr_core 31 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [format_tex_alloc_jsonl lunar_telemetry_core 53 14 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [to_string lunar_types 98 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [record_texture_allocation lunar_telemetry 32 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [format_patch_jsonl lunar_telemetry_core 72 14 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [to_string lunar_types 98 13 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [record_patch_status lunar_telemetry 42 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [elapsed_ms lunar_telemetry 38 13 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [open_files_locked lunar_telemetry 72 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [ensure_dir_locked lunar_telemetry 128 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [ensure_dir_locked lunar_telemetry 128 14 none] [to_string lunar_types 98 13 none]
+G r c none [ensure_dir_locked lunar_telemetry 128 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [write_jsonl_locked lunar_telemetry 143 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [write_jsonl_locked lunar_telemetry 143 14 none] [to_string lunar_types 98 13 none]
+G r c none [write_jsonl_locked lunar_telemetry 143 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [emit_ab_event_locked lunar_telemetry 160 14 none] [queryperformancecounter lunar_win32_ffi 108 13 none]
+G r c none [emit_ab_event_locked lunar_telemetry 160 14 none] [format_ab_snapshot_jsonl lunar_telemetry_core 91 14 none]
+G r c none [emit_ab_event_locked lunar_telemetry 160 14 none] [get_log_dir lunar_hook_state 27 13 none]
+G r c none [emit_ab_event_locked lunar_telemetry 160 14 none] [to_string lunar_types 98 13 none]
+G r c none [emit_ab_event_locked lunar_telemetry 160 14 none] [frametimes_csv_header lunar_telemetry_core 31 13 none]
+G r c none [is_key_down lunar_telemetry 251 13 none] [getasynckeystate lunar_win32_ffi 111 13 none]
+G r c none [is_game_foreground lunar_telemetry 257 13 none] [getforegroundwindow lunar_win32_ffi 114 13 none]
+G r c none [is_game_foreground lunar_telemetry 257 13 none] [getwindowthreadprocessid lunar_win32_ffi 117 13 none]
+G r c none [is_game_foreground lunar_telemetry 257 13 none] [getcurrentprocessid lunar_win32_ffi 122 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 26|3r6 4r6 19r24 20r24 54r10 56r13 57r13 62r10 64r13 65r13
+. 83r17 84r13 92r13 93r13 93r45 95r13 95r47 103r13 105r30 105r59 112r13 112r43
+. 114r13 114r45 118r31 119r13 120r13 136r21 149r10 151r13 152r13 404r27 406r13
+. 407r13
+X 5 a-direct.ads
+76K13*Directories 524e20 26|3w10 83r21 84r17 92r17 103r17 105r34 105r63
+118U14*Create_Path 26|84s29
+307I9*File_Size<long_long_integer> 26|105r46
+310V13*Exists{boolean} 26|83s33 92s29 103s29
+321V13*Size{307I9} 26|105s75
+X 17 a-textio.ads
+58K13*Text_IO 785e16 26|4w10 19r28 20r28 54r14 56r17 57r17 62r14 64r17 65r17
+. 93r17 93r49 95r17 95r51 112r17 112r47 114r17 114r49 118r35 119r17 120r17
+. 136r25 149r14 151r17 152r17 404r31 406r17 407r17
+67P9*File_Type 26|19r36 20r36
+69n32*Out_File{69E9} 26|95r59 114r57
+69n42*Append_File{69E9} 26|93r57 112r55
+99U14*Create 26|95s25 114s25
+115U14*Open 26|93s25 112s25
+131U14*Close 26|57s25 65s25
+176V13*Is_Open{boolean} 26|54s22 62s22 118s43 136s33 149s22 404s39
+212U14*Flush 26|56s25 64s25 120s25 152s25 407s25
+555U14*Put_Line 26|119s25 151s25 406s25
+X 19 interfac.ads
+47K9*Interfaces 247e15 25|3w6 3r32
+62I9*Integer_16<short_integer> 26|252r24
+65I9*Integer_32<integer> 26|251r31
+68I9*Integer_64<long_long_integer> 26|22r32 23r32 39r25
+92M9*Unsigned_32 25|34r22 35r22 36r22 37r22 38r22 39r22 45r21 26|421r22 422r22
+. 423r22 424r22 425r22 426r22 445r15 445r49 447r26 448r26 449r26 480r21
+95M9*Unsigned_64 26|24r24 25r24 38r31 46r20 332r22 366r16 384r43
+X 22 lunar_config.ads
+6K9*Lunar_Config 171e17 25|5w6 5r32
+12R9*Mod_Config 133e14 25|19r38 26r21 33r22 26|161r20 191r22 270r38 272r17
+. 361r21 420r22 484r22
+123e7*Shadow_Quality_Tier{28|48E9} 26|178r30 400r30 450r48 464r33
+124b7*Log_Shadow_Allocs{boolean} 26|442r14
+128b7*Enable_Telemetry{boolean} 26|168r18 377r18 453r14 497r43
+131i7*Telemetry_Sample_Ms{28|44I12} 26|384r60
+132b7*Enable_Dev_Hotkeys{boolean} 26|274r43
+X 23 lunar_hdr_core.ads
+6K9*Lunar_HDR_Core 90e19 26|5w6 5r28
+31V13*Shadow_Tier_Name{string} 26|450s26
+34V13*AB_Mode_Name{string} 26|320s41
+37V13*Next_AB_PostFX_Mode{28|53E9} 26|318s23
+50V13*Classify_Texture_Alloc{string} 26|430s32
+64V13*DXGI_Format_Name{string} 26|431s32
+X 24 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40e21 26|7w6 7r28
+21V13*Current_Config{22|12R9} 26|191s36 308s21 484s36
+23U14*Force_Reload_Config 26|307s10
+27V13*Get_Log_Dir{28|15R9} 26|129s42 213s67
+35U14*Log_Line 26|213s7 298s13 310s10 322s13 331s10 443s10 496s7
+X 25 lunar_telemetry.ads
+8K9*Lunar_Telemetry 49l5 49e20 26|9b14 520l5 520t20
+10U14*Initialize_Telemetry 26|188b14 219l8 219t28
+11U14*Sync_Telemetry_Dir 26|221b14 232l8 232t26 309s10
+12U14*Shutdown_Telemetry 26|234b14 246l8 246t26
+15V13*Is_AB_Bypass_Active{boolean} 26|248b13
+16V13*Current_AB_PostFX_Mode{28|53E9} 26|249b13
+19U14*Poll_Dev_Hotkeys 19>32 26|270b14 345l8 345t24
+19r32 Cfg{22|12R9} 26|270b32 274r39 300r35 324r35 334r32
+22U14*Update_Live_HDR_Telemetry 22>41 26|347b14 358l8 358t33
+22r41 Sample{27|14R9} 26|347b41 353r21
+25U14*Record_Present_Frame 26>7 27>7 28>7 29>7 26|360b14 417l8 417t28
+26r7 Cfg{22|12R9} 26|361b7 377r14 384r56 400r26
+27i7 Dt_Ms_Milli{natural} 26|362b7 395r26
+28i7 FPS_Tenth{natural} 26|363b7 375r27 396r26
+29b7 HDR_Active{boolean} 26|364b7 399r26
+32U14*Record_Texture_Allocation 33>7 34>7 35>7 36>7 37>7 38>7 39>7 26|419b14
+. 475l8 475t33
+33r7 Cfg{22|12R9} 26|420b7 442r10 450r44 453r10 464r29
+34m7 Width{19|92M9} 26|421b7 430r56 445r34 458r29
+35m7 Height{19|92M9} 26|422b7 430r63 445r68 459r29
+36m7 Format{19|92M9} 26|423b7 430r71 431r50 460r29
+37m7 Bind_Flags{19|92M9} 26|424b7 430r79 447r45 461r29
+38m7 Mip_Levels{19|92M9} 26|425b7 448r45 462r29
+39m7 Sample_Count{19|92M9} 26|426b7 449r45 463r29
+42U14*Record_Patch_Status 43>7 44>7 45>7 46>7 47>7 26|477b14 518l8 518t27
+43a7 Subsystem{string} 26|478b7 488r13 488r41 488r56 488r67 488r86
+44a7 Target_Name{string} 26|479b7 490r13 490r43 490r60 490r73 490r94
+45m7 RVA{19|92M9} 26|480b7 506r26
+46a7 Status{string} 26|481b7 492r13 492r38 492r50 492r58 492r74
+47a7 Detail{string} 26|482b7 494r13 494r39 494r51 494r59 494r75
+X 26 lunar_telemetry.adb
+12i4 Max_Tex_Log_Events{natural} 437r31
+14a4 G_Lock{29|37A9} 194m37 194r37 198m29 198r29 211m29 211r29 217m35 217r35
+. 226m29 226r29 228m29 228r29 231m32 231r32 239m29 239r29 242m29 242r29 245m32
+. 245r32 299m35 299r35 301m35 301r35 311m32 311r32 313m32 313r32 323m35 323r35
+. 325m35 325r35 333m32 333r32 335m32 335r32 352m29 352r29 354m29 354r29 357m32
+. 357r32 389m29 389r29 413m29 413r29 416m32 416r32 454m32 454r32 470m32 470r32
+. 501m29 501r29 514m29 514r29 517m32 517r32
+15b4 G_Lock_Ready{boolean} 193r14 195m10 216r13 223r14 236r14 274r14 349r14
+. 370r14 433r14 497r14
+16b4 G_Initialized{boolean} 199r14 200m10 241m7
+17r4 G_Active_Dir{28|15R9} 135r32 139m10 209r54
+19p4 G_JSONL_File{17|67P9} 54r31 56r32 57m32 57r32 93m31 93r31 95m33 95r33
+. 136r42 149r31 151r35 152r32
+20p4 G_CSV_File{17|67P9} 62r31 64r32 65m32 65r32 112m31 112r31 114m33 114r33
+. 118r52 119r35 120r32 404r48 406r35 407r32
+22i4 G_QPC_Freq{19|68I9} 43r10 46r66 201m44 201r44
+23i4 G_Start_QPC{19|68I9} 45r24 46r44 202m42 202r42
+24m4 G_Frame_Idx{19|95M9} 173r26 203m10 332r41 374m7 374r22 393r26 457r29
+25m4 G_Last_CSV_Ms{19|95M9} 204m10 382r10 383r28 384r27 390m7
+26i4 G_Last_FPS_Tenth{natural} 177r26 375m7
+27i4 G_Tex_Event_Count{natural} 205m10 437r10 440m7 440r28
+29b4 G_AB_Bypass{boolean} 175r26 248r52 293m10 293r29 296r19 397r26
+30e4 G_AB_Mode{28|53E9} 176r26 249r67 318m10 318r44 320r55 398r26
+31r4 G_Live_HDR{27|14R9} 179r26 353m7 401r26
+33b4 G_Prev_F8{boolean} 279m10 292r28 338m7
+34b4 G_Prev_F9{boolean} 280m10 306r28 339m7
+35b4 G_Prev_F10{boolean} 281m10 317r29 340m7
+36b4 G_Prev_F11{boolean} 282m10 330r29 341m7
+38V13 Elapsed_Ms{19|95M9} 38b13 50l8 50t18 172s26 381s17 456s29 503s26
+39i7 Now_QPC{19|68I9} 44m42 44r42 45r13 46r34
+40i7 Ign{29|14I9} 41r28 44m10
+52U14 Close_Files_Locked 52b14 70l8 70t26 77s7 240s7
+72U14 Open_Files_Locked 72b14 72>33 126l8 126t25 138s10
+72a33 Dir_Str{string} 73r39 74r39 78r10 83r41 84r42
+73a7 JSONL_Path=73:47{string} 92r37 93r70 95r69
+74a7 CSV_Path=74:47{string} 103r37 105r81 112r68 114r67
+75b7 Need_Hdr{boolean} 107m16 110m19 115m13 118r13
+105i16 Sz{5|307I9} 107r38
+128U14 Ensure_Dir_Locked 128b14 141l8 141t25 148s7 206s10 227s7 391s7
+129r7 Log_Dir{28|15R9} 130r47 139r26
+130a7 Dir_Str{string} 132r10 135r10 138r29
+143U14 Write_JSONL_Locked 143b14 143>34 158l8 158t26 184s10 468s13 512s10
+143a34 Line{string} 145r10 151r49
+160U14 Emit_AB_Event_Locked 160b14 161>7 162>7 163>7 186l8 186t28 207s10
+. 300s13 312s10 324s13 334s10
+161r7 Cfg{22|12R9} 168r14 178r26
+162a7 Event_Name{string} 174r26
+163a7 Note{string} 180r26
+165a7 Buf{27|10A12} 181m26 184r30
+166i7 Len{27|9I12} 182m26 183r10 184r40
+189i7 Ign{29|14I9} 190r28 201m10 202m10
+191r7 Cfg{22|12R9} 208r13
+251V13 Is_Key_Down{boolean} 251b13 251>26 255l8 255t19 286s16 287s16 288s16
+. 289s16
+251i26 VK{19|65I9} 252r56
+252i7 State{19|62I9} 254r14
+257V13 Is_Game_Foreground{boolean} 257b13 268l8 268t26 278s14
+258m7 FG{29|12M9} 263r10 266r40
+259m7 FG_PID{29|13M9} 266m44 266r44 267r14
+260m7 Ign{29|13M9} 261r28 266m7
+271b7 D_F8{boolean} 286m7 292r10 338r21
+271b13 D_F9{boolean} 287m7 306r10 339r21
+271b19 D_F10{boolean} 288m7 317r10 340r21
+271b26 D_F11{boolean} 289m7 330r10 341r21
+272r7 New_Cfg{22|12R9} 308m10 312r32
+295a13 Label{string} 298r66 300r53
+320a13 M_Name{string} 322r66 324r57
+366m7 Now_Ms{19|95M9} 381m7 383r18 384r18 390r24 394r26
+367a7 Buf{27|10A12} 402m26 406r47
+368i7 Len{27|9I12} 403m26 404r10 406r57
+428a7 Buf{27|10A12} 465m29 468r33
+429i7 Len{27|9I12} 466m29 467r13 468r43
+430a7 Cat{string} 444r33
+431a7 Fmt{string} 446r25
+484r7 Cfg{22|12R9} 497r39
+485a7 Buf{27|10A12} 509m26 512r30
+486i7 Len{27|9I12} 510m26 511r10 512r40
+487a7 S_Sub{string} 496r23 504r26
+489a7 S_Tgt{string} 496r38 505r26
+491a7 S_Sts{string} 496r55 507r26
+493a7 S_Dtl{string} 496r70 508r26
+X 27 lunar_telemetry_core.ads
+6K9*Lunar_Telemetry_Core 25|6w6 6r32 27|111e25
+9I12*Telemetry_Line_Length{natural} 26|166r13 368r16 429r13 486r13
+10A12*Telemetry_Line_Buffer{string}<integer> 26|165r13 367r16 428r13 485r13
+14R9*HDR_Telemetry_Sample 25|22r50 26|31r24 347r50 27|28e14
+31V13*Frametimes_CSV_Header{string} 26|119s47
+34U14*Format_Frametime_CSV 26|392s7
+35m7 Frame_Idx{19|95M9} 26|393r10
+36m7 Timestamp_Ms{19|95M9} 26|394r10
+37i7 Dt_Ms_Milli{natural} 26|395r10
+38i7 FPS_Tenth{natural} 26|396r10
+39b7 AB_Bypass{boolean} 26|397r10
+40e7 AB_Mode{28|53E9} 26|398r10
+41b7 HDR_Active{boolean} 26|399r10
+42e7 Shadow_Tier{28|48E9} 26|400r10
+43r7 HDR_Snap{14R9} 26|401r10
+44a7 Buf{10A12} 26|402r10
+45i7 Len{9I12} 26|403r10
+53U14*Format_Tex_Alloc_JSONL 26|455s10
+54m7 Timestamp_Ms{19|95M9} 26|456r13
+55m7 Frame_Idx{19|95M9} 26|457r13
+56m7 Width{19|92M9} 26|458r13
+57m7 Height{19|92M9} 26|459r13
+58m7 Format{19|92M9} 26|460r13
+59m7 Bind_Flags{19|92M9} 26|461r13
+60m7 Mip_Levels{19|92M9} 26|462r13
+61m7 Sample_Count{19|92M9} 26|463r13
+62e7 Shadow_Tier{28|48E9} 26|464r13
+63a7 Buf{10A12} 26|465r13
+64i7 Len{9I12} 26|466r13
+72U14*Format_Patch_JSONL 26|502s7
+73m7 Timestamp_Ms{19|95M9} 26|503r10
+74a7 Subsystem{string} 26|504r10
+75a7 Target_Name{string} 26|505r10
+76m7 RVA{19|92M9} 26|506r10
+77a7 Status{string} 26|507r10
+78a7 Detail{string} 26|508r10
+79a7 Buf{10A12} 26|509r10
+80i7 Len{9I12} 26|510r10
+91U14*Format_AB_Snapshot_JSONL 26|171s7
+92m7 Timestamp_Ms{19|95M9} 26|172r10
+93m7 Frame_Idx{19|95M9} 26|173r10
+94a7 Event_Name{string} 26|174r10
+95b7 AB_Bypass{boolean} 26|175r10
+96e7 AB_Mode{28|53E9} 26|176r10
+97i7 FPS_Tenth{natural} 26|177r10
+98e7 Shadow_Tier{28|48E9} 26|178r10
+99r7 HDR_Snap{14R9} 26|179r10
+100a7 Note{string} 26|180r10
+101a7 Buf{10A12} 26|181r10
+102i7 Len{9I12} 26|182r10
+X 28 lunar_types.ads
+5K9*Lunar_Types 25|4w6 4r32 28|145e16
+11I12*Path_Length{natural}
+13A12*Path_Buffer{string}<integer>
+15R9*Bounded_Path 26|17r24 129r26 28|18e14
+16a7*Data{13A12} 26|17m41
+17i7*Len{11I12} 26|17m66
+44I12*Telemetry_Interval_Ms{positive}
+53E9*AB_PostFX_Mode_Kind 25|16r43 26|30r24 249r43 28|57e29
+54n7*AB_All_Modded{53E9} 26|30r47
+98V13*To_String{string} 26|130s36 135s21 209s43 213s56
+X 29 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 26|6w6 6r28 29|275e20
+12M9*Win_HWND<19|95M9> 26|258r25
+13M9*Win_DWORD<19|92M9> 26|259r24 260r16
+14I9*Win_BOOL<19|65I9> 26|40r17 189r13
+37A9*CRITICAL_SECTION_Storage(19|95M9)<integer> 26|14r32
+93U14*InitializeCriticalSection 26|194s10
+96U14*EnterCriticalSection 26|198s7 226s7 239s7 299s13 311s10 323s13 333s10
+. 352s7 389s7 454s10 501s7
+99U14*LeaveCriticalSection 26|211s7 217s13 228s7 231s10 242s7 245s10 301s13
+. 313s10 325s13 335s10 354s7 357s10 413s7 416s10 470s10 514s7 517s10
+105V13*QueryPerformanceFrequency{14I9} 26|201s17
+108V13*QueryPerformanceCounter{14I9} 26|44s17 202s17
+111V13*GetAsyncKeyState{19|62I9} 26|252s38
+114V13*GetForegroundWindow{12M9} 26|258s37
+117V13*GetWindowThreadProcessId{13M9} 26|266s14
+122V13*GetCurrentProcessId{13M9} 26|267s23
+125i4*VK_F8{19|65I9} 26|286r29
+126i4*VK_F9{19|65I9} 26|287r29
+127i4*VK_F10{19|65I9} 26|288r29
+128i4*VK_F11{19|65I9} 26|289r29
+

@@ -1,0 +1,177 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U lunar_types%b		lunar_types.adb		9f471dbc NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.bignums%s	s-bignum.adb		s-bignum.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_types%s		lunar_types.ads		553c9be5 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_types.adb	20261227230828 5b6a7f98 lunar_types%b
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-bignum.ads		20260430083320 6cce4bfd system.bignums%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-shabig.ads		20260430083320 5417e075 system.shared_bignums%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [make_bounded_path lunar_types 94 13 none]
+G c Z s b [to_string lunar_types 98 13 none]
+G c Z s b [align_up_16_bytes lunar_types 101 13 none]
+G c Z s b [read_u16_le lunar_types 107 13 none]
+G c Z s b [read_i16_le lunar_types 113 13 none]
+G c Z s b [read_u32_le lunar_types 119 13 none]
+G c Z s b [write_u16_le lunar_types 125 14 none]
+G c Z s b [write_u32_le lunar_types 135 14 none]
+G c Z s s [bounded_pathIP lunar_types 15 9 none]
+G c Z s s [byte_arrayIP lunar_types 21 9 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r22
+62I9*Integer_16<short_integer> 5|113r69 6|44r69 48r17 50r17
+65I9*Integer_32<integer> 6|48r29
+81M9*Unsigned_8 5|21r51 6|72r27 73r27 82r27 83r27 84r27 85r27
+84M9*Unsigned_16 5|107r69 128r16 6|37r69 38r21 38r36 39r21 39r36 45r20 69r16
+92M9*Unsigned_32 5|119r69 138r16 6|54r69 55r21 55r36 56r21 56r36 57r21 57r36
+. 58r21 58r36 79r16
+129V13*Shift_Left{84M9} 6|41s20
+134V13*Shift_Right{84M9} 6|73s39
+154V13*Shift_Left{92M9} 6|61s17 62s17 63s17
+159V13*Shift_Right{92M9} 6|83s39 84s39 85s39
+X 5 lunar_types.ads
+5K9*Lunar_Types 145l5 145e16 6|3b14 88l5 88t16
+7N4*Max_Path_Length 11r46 12r47 95r31
+8N4*Max_Line_Length
+9N4*Max_Key_Length
+11I12*Path_Length{natural} 17r14
+12I12*Path_Index{positive} 13r35
+13A12*Path_Buffer{string}<integer> 16r14
+15R9*Bounded_Path 18e14 94r51 98r28 6|5r51 6r16 18r28
+16a7*Data{13A12} 6|12m20 23r19
+17i7*Len{11I12} 96r44 99r47 6|8m14 20r12 23r32
+20I12*Byte_Index{natural}
+21A9*Byte_Array(4|81M9)<integer> 107r32 113r32 119r32 126r23 136r23 6|37r32
+. 44r32 54r32 67r23 77r23
+24I12*Anisotropy_Level{positive}
+25I12*Percent_Range{natural}
+26I12*Small_Percent{natural}
+27I12*Shadow_Bias_Tenths{natural}
+28I12*Peak_Nits_Range{positive}
+29I12*Paper_White_Range{positive}
+30I12*Sub_Bass_Freq_Hz{positive}
+31I12*Sub_Bass_Gain_Tenth_dB{natural}
+32I12*Channel_Override_Count{natural}
+35I12*AI_Aggression_Range{positive}
+36I12*AI_Speed_Range{positive}
+37I12*AI_Warp_Pressure_Range{positive}
+38I12*AI_HP_Scale_Range{positive}
+39I12*AI_Fatal_Frame_Range{positive}
+40I12*FPS_Target_Range{natural}
+41I12*Gyro_Sens_Range{natural}
+42I12*Exposure_Scale_Range{positive}
+43I12*Adapt_Speed_Range{positive}
+44I12*Telemetry_Interval_Ms{positive}
+45I12*Render_Scale_Range{positive}
+46I12*Reactive_Audio_Range{natural}
+48E9*Shadow_Tier_Kind 51e20
+49n7*Shadow_Vanilla{48E9}
+50n7*Shadow_Enhanced{48E9}
+51n7*Shadow_Ultra{48E9}
+53E9*AB_PostFX_Mode_Kind 57e29
+54n7*AB_All_Modded{53E9}
+55n7*AB_Vanilla_HDR_Only{53E9}
+56n7*AB_Clean_No_Grain_Vig_DOF{53E9}
+57n7*AB_Raw_Minimal_PostFX{53E9}
+59E9*HUD_Mode_Kind 62e26
+60n7*HUD_Vanilla{59E9}
+61n7*HUD_Minimalist{59E9}
+62n7*HUD_Immersive_Zero{59E9}
+64E9*Spirit_Radio_Mode_Kind 67e28
+65n7*Radio_Off{64E9}
+66n7*Radio_Voices_Wii_Remote{64E9}
+67n7*Radio_Full_Telephone{64E9}
+69E9*Prompt_Pack_Kind 72e25
+70n7*Prompt_Vanilla{69E9}
+71n7*Prompt_PlayStation{69E9}
+72n7*Prompt_Custom_DDS{69E9}
+74E9*AA_Mode_Kind 77e19
+75n7*AA_Vanilla_FXAA{74E9}
+76n7*AA_Disable_FXAA{74E9}
+77n7*AA_SMAA_CAS{74E9}
+79E9*Spatial_Mode_Kind 83e24
+80n7*Spatial_Vanilla{79E9}
+81n7*Spatial_Force_5_1{79E9}
+82n7*Spatial_Force_7_1{79E9}
+83n7*Spatial_Binaural{79E9}
+85E9*Audio_Rate_Mode_Kind 87e28
+86n7*Audio_Rate_Native_48k{85E9}
+87n7*Audio_Rate_HiRes_96k{85E9}
+89E9*Preset_Kind 92e25
+90n7*Preset_Vanilla{89E9}
+91n7*Preset_Purist_Enhanced{89E9}
+92n7*Preset_HDR_Cinema{89E9}
+94V13*Make_Bounded_Path{15R9} 94>32 96r19 6|5b13
+94a32 S{string} 95r19 96r50 6|5b32 8r21 9r10 10r24 11r46 12r36 12r39
+98V13*To_String{string} 98>24 99r19 6|18b13
+98r24 P{15R9} 99r45 6|18b24 20r10 23r17 23r30
+101V13*Align_Up_16_Bytes{natural} 101>32 104r21 105r30 6|27b13
+101i32 V{natural} 103r21 104r49 6|27b32 28r36 31r17 33r17
+107V13*Read_U16_LE{4|84M9} 107>26 107>44 6|37b13 42l8 42t19 45s35
+107a26 Buf{21A9} 109r21 110r40 111r30 6|37b26 38r49 39r49
+107i44 Offset{natural} 109r34 110r30 111r41 6|37b44 38r54 39r54
+113V13*Read_I16_LE{4|62I9} 113>26 113>44 6|44b13 52l8 52t19
+113a26 Buf{21A9} 115r21 116r40 117r30 6|44b26 45r48
+113i44 Offset{natural} 115r34 116r30 117r41 6|44b44 45r53
+119V13*Read_U32_LE{4|92M9} 119>26 119>44 6|54b13 64l8 64t19
+119a26 Buf{21A9} 121r21 122r40 123r30 6|54b26 55r49 56r49 57r49 58r49
+119i44 Offset{natural} 121r34 122r30 123r41 6|54b44 55r54 56r54 57r54 58r54
+125U14*Write_U16_LE 126=7 127>7 128>7 6|66b14 74l8 74t20
+126a7 Buf{21A9} 130r23 131r22 132r41 133r31 6|67b7 72m7 73m7
+127i7 Offset{natural} 130r32 131r35 132r31 133r42 6|68b7 72r12 73r12
+128m7 Value{4|84M9} 130r40 6|69b7 72r39 73r52
+135U14*Write_U32_LE 136=7 137>7 138>7 6|76b14 86l8 86t20
+136a7 Buf{21A9} 140r23 141r22 142r41 143r31 6|77b7 82m7 83m7 84m7 85m7
+137i7 Offset{natural} 140r32 141r35 142r31 143r42 6|78b7 82r12 83r12 84r12
+. 85r12
+138m7 Value{4|92M9} 140r40 6|79b7 82r39 83r52 84r52 85r52
+X 6 lunar_types.adb
+6r7 Result{5|15R9} 8m7 12m13 15r14
+10i14 I{integer} 11r36 12r30 12r49
+28i7 Rem_16{natural} 30r10 33r27
+38m7 B0{4|84M9} 41r14
+39m7 B1{4|84M9} 41r32
+45m7 U{4|84M9} 47r10 48r41 50r29
+55m7 B0{4|92M9} 60r14
+56m7 B1{4|92M9} 61r29
+57m7 B2{4|92M9} 62r29
+58m7 B3{4|92M9} 63r29
+

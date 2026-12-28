@@ -1,0 +1,339 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_gyro_hook%b	lunar_gyro_hook.adb	573b4f47 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.fixed%s	a-strfix.adb		a-strfix.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_gyro_core%s	lunar_gyro_core.adb	lunar_gyro_core.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_gyro_hook%s	lunar_gyro_hook.ads	eb41103b EE NE OO PK
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strfix.ads		20260430083320 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_gyro_core.ads	20261227230404 b210ca39 lunar_gyro_core%s
+D lunar_gyro_hook.ads	20261225024708 eb41103b lunar_gyro_hook%s
+D lunar_gyro_hook.adb	20261225025312 5321d069 lunar_gyro_hook%b
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_gyro_hook lunar_gyro_hook 7 14 none]
+G c Z s b [shutdown_gyro_hook lunar_gyro_hook 10 14 none]
+G c Z b b [to_getclassdevs lunar_gyro_hook 82 13 none]
+G c Z b b [to_enumif lunar_gyro_hook 84 13 none]
+G c Z b b [to_getdetail lunar_gyro_hook 86 13 none]
+G c Z b b [to_destroylist lunar_gyro_hook 88 13 none]
+G c Z b b [sp_device_interface_dataIP lunar_gyro_hook 31 9 none]
+G c Z b b [mouseinput_tIP lunar_gyro_hook 38 9 none]
+G c Z b b [win64_input_mouseIP lunar_gyro_hook 48 9 none]
+G c Z b b [ensure_setupapi lunar_gyro_hook 97 13 none]
+G c Z b b [sendinput lunar_gyro_hook 123 13 none]
+G c Z b b [getforegroundwindow lunar_gyro_hook 129 13 none]
+G c Z b b [getwindowthreadprocessid lunar_gyro_hook 132 13 none]
+G c Z b b [getcurrentprocessid lunar_gyro_hook 137 13 none]
+G c Z b b [getasynckeystate lunar_gyro_hook 140 13 none]
+G c Z b b [win_sleep lunar_gyro_hook 143 14 none]
+G c Z b b [createthread lunar_gyro_hook 149 13 none]
+G c Z b b [to_lower_ascii lunar_gyro_hook 162 13 none]
+G c Z b b [classify_hid_path lunar_gyro_hook 173 13 none]
+G c Z b b [try_open_gyro_controller lunar_gyro_hook 194 14 none]
+G c Z b b [is_game_foreground lunar_gyro_hook 270 13 none]
+G c Z b b [gyro_worker_thread lunar_gyro_hook 283 13 none]
+G r c none [install_gyro_hook lunar_gyro_hook 7 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [shutdown_gyro_hook lunar_gyro_hook 10 14 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [ensure_setupapi lunar_gyro_hook 97 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [ensure_setupapi lunar_gyro_hook 97 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [write_u32_le lunar_types 135 14 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [peek_wide_string lunar_win32_ffi 272 13 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [try_open_gyro_controller lunar_gyro_hook 194 14 none] [createfilew_sys lunar_win32_ffi 195 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [reset_filter lunar_gyro_core 31 14 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [current_config lunar_hook_state 21 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [write_u32_le lunar_types 135 14 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [peek_wide_string lunar_win32_ffi 272 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [createfilew_sys lunar_win32_ffi 195 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [readfile_sys lunar_win32_ffi 217 13 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [parse_hid_imu_report lunar_gyro_core 37 14 none]
+G r c none [gyro_worker_thread lunar_gyro_hook 283 13 none] [process_gyro_sample lunar_gyro_core 47 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 14|3r6 4r6 83r10 85r10 87r10 89r10 176r10 177r13 178r20 181r16
+. 182r20 186r13 187r18
+X 4 a-string.ads
+16K13*Strings 35e16 14|3r10 176r14 177r17 178r24 181r20 182r24 186r17 187r22
+X 5 a-strfix.ads
+49K21*Fixed 1390e22 14|3w18 176r22 177r25 178r32 181r28 182r32 186r25 187r30
+252V13*Index{natural} 14|176s28 177s31 178s38 181s34 182s38 186s31 187s36
+X 8 a-unccon.ads
+23v14*Unchecked_Conversion 14|4w10 83r14 85r14 87r14 89r14
+X 9 interfac.ads
+47K9*Interfaces 247e15 14|5w6 5r35 6r6 6r35
+62I9*Integer_16<short_integer> 14|140r57
+65I9*Integer_32<integer> 14|29r37 39r21 40r21 126r16 140r38 348r52 349r52
+. 352r52
+81M9*Unsigned_8
+84M9*Unsigned_16
+92M9*Unsigned_32
+95M9*Unsigned_64 14|35r28 44r21
+X 10 i-c.ads
+33K20*C 605e17 14|6w17 6r46
+92M9*size_t 14|151r19
+109E9*char<character> 14|21r17 21r36 21r55 21r74 22r17 22r36 22r55 22r74
+124A9*char_array(109E9)<92M9>
+146V13*To_C{124A9} 14|103s39 107s45 108s45 109s45 110s45
+246E9*wchar_t<wide_character>
+262A9*wchar_array(246E9)<92M9> 14|240r40
+X 11 lunar_config.ads
+6K9*Lunar_Config 171e17 14|9w6 9r35
+12R9*Mod_Config 133e14 14|301r28
+95b7*Enable_Gyro_Aiming{boolean} 14|303r24
+96i7*Gyro_Sensitivity_Pct{16|41I12} 14|335r42
+97b7*Gyro_Invert_Y{boolean} 14|335r68
+98b7*Gyro_Require_Aim{boolean} 14|341r39
+X 12 lunar_gyro_core.ads
+6K9*Lunar_Gyro_Core 59e20 14|10w6 10r35
+8I12*Pixel_Delta_Type{9|65I9} 14|331r31
+10E9*Controller_IMU_Kind 14e22 14|173r54 196r18 236r39 289r16 315r31
+11n7*IMU_None{10E9} 14|191r14 205r15 238r32 289r39 307r28 326r28
+12n7*IMU_DualSense{10E9} 14|180r20
+13n7*IMU_DualShock4{10E9} 14|184r20
+14n7*IMU_Switch_Pro{10E9} 14|189r17
+16R9*Raw_IMU_Sample 21e14 14|330r28
+19b7*Aim_Held{boolean} 14|341r69
+23R9*Gyro_Filter_State 29e14 14|290r16
+31U14*Reset_Filter 14|297s7 313s19
+37U14*Parse_HID_IMU_Report 14|333s22
+47U14*Process_Gyro_Sample 14|334s22
+X 13 lunar_gyro_hook.ads
+3K9*Lunar_Gyro_Hook 12l5 12e20 14|14b14 402l5 402t20
+7U14*Install_Gyro_Hook 14|375b14 389l8 389t25
+10U14*Shutdown_Gyro_Hook 14|391b14 400l8 400t26
+X 14 lunar_gyro_hook.adb
+17r4 GUID_DEVINTERFACE_HID{17|29R9} 212r12 221r37
+24m4 DIGCF_PRESENT{17|13M9} 213r12
+25m4 DIGCF_DEVICEINTERFACE{17|13M9} 213r29
+26m4 FILE_SHARE_WRITE{17|13M9} 243r68
+27m4 INPUT_MOUSE{17|13M9} 49r27 347r52
+28m4 MOUSEEVENTF_MOVE{17|13M9} 350r52
+29i4 VK_RBUTTON{9|65I9} 339r77
+31R9 SP_DEVICE_INTERFACE_DATA 36e15 66r27 71r27 199r26
+32m7*cbSize{17|13M9} 219m18
+33r7*InterfaceClassGuid{17|29R9}
+34m7*Flags{17|13M9}
+35m7*Reserved{9|95M9}
+38R9 MOUSEINPUT_T 45e15 51r14
+39i7*dx{9|65I9} 348m41
+40i7*dy{9|65I9} 349m41
+41m7*mouseData{17|13M9}
+42m7*dwFlags{17|13M9} 350m41
+43m7*time{17|13M9}
+44m7*dwExtraInfo{9|95M9}
+48R9 WIN64_INPUT_MOUSE 52e15 125r23 345r48 352r64
+49m7*Kind{17|13M9} 347m38
+50m7*Pad{17|13M9}
+51r7*MI{38R9} 348m38 349m38 350m38
+54P9 SetupDiGetClassDevsW_Fn(17|10M9) 55^7 56>7 57>7 58>7 83r45 92r22
+55p7 ClassGuid(17|29R9)
+56m7 Enum{18|67M9}
+57m7 Parent{17|12M9}
+58m7 Flags{17|13M9}
+61P9 SetupDiEnumDeviceInterfaces_Fn(17|14I9) 62>7 63>7 64^7 65>7 66^7 85r45
+. 93r22
+62m7 DevInfoSet{17|10M9}
+63m7 DevInfo{18|67M9}
+64p7 ClassGuid(17|29R9)
+65m7 Idx{17|13M9}
+66p7 OutData(31R9)
+69P9 SetupDiGetDeviceInterfaceDetailW_Fn(17|14I9) 70>7 71^7 72>7 73>7 74^7
+. 75>7 87r45 94r22
+70m7 DevInfoSet{17|10M9}
+71p7 IfData(31R9)
+72m7 DetailBuf{18|67M9}
+73m7 DetailSize{17|13M9}
+74p7 ReqSize(17|13M9)
+75m7 DevInfo{18|67M9}
+78P9 SetupDiDestroyDeviceInfoList_Fn(17|14I9) 79>7 89r45 95r22
+79m7 DevInfoSet{17|10M9}
+82V13 To_GetClassDevs[8|23]{54P9} 116s26
+84V13 To_EnumIf[8|23]{61P9} 117s26
+86V13 To_GetDetail[8|23]{69P9} 118s26
+88V13 To_DestroyList[8|23]{78P9} 119s26
+91m4 G_SetupAPI_Mod{17|11M9} 103m7 104r10 107r29 108r29 109r29 110r29
+92p4 Fn_GetClassDevs{54P9} 100r10 116m7 211r9
+93p4 Fn_EnumIf{61P9} 117m7 220r20
+94p4 Fn_GetDetail{69P9} 118m7 229r16
+95p4 Fn_DestroyList{78P9} 119m7 260r16 263r13 266r22
+97V13 Ensure_SetupAPI{boolean} 97b13 121l8 121t23 206s14
+98m7 A1{18|67M9} 107m7 111r10 116r43
+98m11 A2{18|67M9} 108m7 111r36 117r37
+98m15 A3{18|67M9} 109m7 112r17 118r40
+98m19 A4{18|67M9} 110m7 112r43 119r42
+123V13 SendInput{17|16M9} 124>7 125^7 126>7 351s43
+124m7 Count{17|16M9}
+125p7 Inputs(48R9)
+126i7 CbSize{9|65I9}
+129V13 GetForegroundWindow{17|12M9} 271s34
+132V13 GetWindowThreadProcessId{17|13M9} 133>7 134^7 279s14
+133m7 W{17|12M9}
+134p7 PID(17|13M9)
+137V13 GetCurrentProcessId{17|13M9} 380s20
+140V13 GetAsyncKeyState{9|62I9} 140>31 339s59
+140i31 VKey{9|65I9}
+143U14 Win_Sleep 143>25 309s16 317s19 327s19
+143m25 Ms{17|13M9}
+146P9 Thread_Fn(17|13M9) 146>39 152r19
+146m39 Param{18|67M9}
+149V13 CreateThread{17|10M9} 150>7 151>7 152>7 153>7 154>7 155>7 382s20
+150m7 SecAttrs{18|67M9}
+151m7 StackSize{10|92M9}
+152p7 StartAddr{146P9}
+153m7 Param{18|67M9}
+154m7 Flags{17|13M9}
+155m7 ThreadID{18|67M9}
+158b4 G_Running{boolean} 299r13 377r10 381m7 387m10 395m7
+159m4 G_Thread{17|10M9} 382m7 384r10 396r10 397r36 398m10
+160m4 G_My_PID{17|13M9} 280r20 380m7
+162V13 To_Lower_ASCII{string} 162b13 162>29 171l8 171t22 174s32
+162a29 S{string} 163r21
+163a7 R{string} 165r16 166r13 167m13 167r52 170r14
+165i11 I{integer} 166r16 167r16 167r55
+173V13 Classify_HID_Path{12|10E9} 173b13 173>32 192l8 192t25 236s62
+173a32 Path{string} 174r48
+174a7 Low{string} 176r35 177r38 178r45 181r41 182r45 186r38 187r43
+194U14 Try_Open_Gyro_Controller 194b14 195<7 196<7 268l8 268t32 311s16
+195m7 HDev{17|10M9} 204m7 247m28
+196e7 Kind{12|10E9} 205m7 248m28
+198m7 Info_Set{17|10M9} 210m7 214r10 214r41 221r13 230r19 260r32 264r21 264r54
+. 266r38
+199r7 If_Data{31R9} 219m10 221m72 221r72 230m29 230r29
+200m7 Idx{17|13M9} 218r13 221r67 257m10 257r17
+201i7 Ign_B{17|14I9} 202r28 260m7 266m13
+224a13 Detail_Buf{16|21A9} 228m27 228r27 230m45 230r45 235m39 235r39
+225m13 Req_Sz{17|13M9} 231m25 231r25
+234a19 Dev_Path{string} 236r81 240r66
+236e19 Cand_K{12|10E9} 238r22 248r36
+240a25 W_P{10|262A9} 243r30
+241m25 H{17|10M9} 246r28 246r54 247r36
+270V13 Is_Game_Foreground{boolean} 270b13 281l8 281t26 337s60
+271m7 FG{17|12M9} 276r10 279r40
+272m7 PID{17|13M9} 279m44 279r44 280r14
+273m7 Ign{17|13M9} 274r28 279m7
+283V13 Gyro_Worker_Thread{17|13M9} 283>33 286b13 373l8 373t26 383r27
+283m33 Param{18|67M9} 286b33 287r28
+288m7 HDev{17|10M9} 304r19 305r45 306m19 310r19 311m42 312r19 321r33 324r45
+. 325m19 363r10 364r36 369r13 370r39
+289e7 Kind{12|10E9} 307m19 311m48 315r58 326m19 333r44
+290r7 Filter{12|23R9} 297m21 313m33 335m25 335r25
+291a7 Report{16|21A9} 321m39 321r39 333r50
+292m7 Got{17|13M9} 320m16 321m64 321r64 322r26 333r72
+293i7 Ign_B{17|14I9} 295r28 305m19 324m19 364m10 370m13
+294m7 Ign_U{17|16M9} 295r35 351m34
+301r13 Cfg{11|12R9} 303r20 335r38 335r64 341r35
+330r22 Smp{12|16R9} 333m83 335r33 341r65
+331i22 DX{12|8I12} 335m83 337r26 348r64
+331i26 DY{12|8I12} 335m87 337r42 349r64
+339b28 RMB_Held{boolean} 341r86
+340b28 Allow{boolean} 343r31
+345r34 Inp{48R9} 347m34 348m34 349m34 350m34 352m40 352r40
+392i7 Ign_B{17|14I9} 393r28 397m10
+X 15 lunar_hook_state.ads
+7K9*Lunar_Hook_State 14|12w6 12r35 15|40e21
+21V13*Current_Config{11|12R9} 14|301s42
+35U14*Log_Line 14|314s19 385s10
+X 16 lunar_types.ads
+5K9*Lunar_Types 14|8w6 8r35 16|145e16
+21A9*Byte_Array(9|81M9)<integer> 14|224r34 291r24
+41I12*Gyro_Sens_Range{natural}
+135U14*Write_U32_LE 14|228s13
+X 17 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 14|11w6 11r35 17|275e20
+10M9*Win_Handle<9|95M9> 14|58r37 62r20 70r20 79r20 155r35 159r16 195r18 198r18
+. 241r40 288r16
+11M9*Win_HModule<9|95M9> 14|91r21
+12M9*Win_HWND<9|95M9> 14|57r19 129r40 133r13 271r22
+13M9*Win_DWORD<9|92M9> 14|24r37 25r37 26r37 27r37 28r37 32r28 34r28 41r21
+. 42r21 43r21 49r14 50r14 58r19 65r20 73r20 74r27 134r20 134r38 137r40 143r30
+. 146r63 154r19 160r16 200r18 225r34 272r21 273r13 283r57 286r57 292r24
+14I9*Win_BOOL<9|65I9> 14|66r60 75r36 79r39 201r18 293r16 392r15
+16M9*Win_UINT<9|92M9> 14|124r16 126r35 294r16
+18m4*Null_Handle{10M9} 14|159r30 198r32 204r15 214r21 244r62 246r33 264r33
+. 288r30 304r27 306r28 310r26 312r27 325r28 363r18 369r21 384r22 396r22 398r22
+19m4*Null_Module{11M9} 14|91r36 104r27
+29R9*GUID 14|17r45 33r28 55r35 64r36 17|35e6
+30m7*Data1{9|92M9} 14|18m7
+31m7*Data2{9|84M9} 14|19m7
+32m7*Data3{9|84M9} 14|20m7
+33a7*Data4{10|124A9} 14|21m7
+41V13*LoadLibraryA{11M9} 14|103s25
+47V13*GetProcAddress{18|67M9} 14|107s13 108s13 109s13 110s13
+163m4*INVALID_HANDLE_VALUE{10M9} 14|214r52 246r59 264r66
+164m4*GENERIC_READ{13M9} 14|243r35
+165m4*FILE_SHARE_READ{13M9} 14|243r49
+166m4*OPEN_EXISTING{13M9} 14|244r44
+195V13*CreateFileW_Sys{10M9} 14|242s27
+217V13*ReadFile_Sys{14I9} 14|321s19
+225V13*CloseHandle_Sys{14I9} 14|305s28 324s28 364s19 370s22 397s19
+272V13*Peek_Wide_String{string} 14|235s21
+273V13*To_Wide_C{10|262A9} 14|240s55
+X 18 system.ads
+37K9*System 14|7w6 7r35 18|214e11
+67M9*Address 14|56r19 63r20 72r20 75r20 83r36 85r36 87r36 89r36 98r24 146r47
+. 150r19 153r19 155r19 283r41 286r41
+69m4*Null_Address{67M9} 14|111r15 111r41 112r22 112r48 212r42 221r23 231r40
+. 244r30 321r76 383r10 383r54 383r71
+81V14*"="{boolean} 14|111r13 111r39 112r20 112r46
+

@@ -1,0 +1,436 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+
+U lunar_stbin_vfs%b	lunar_stbin_vfs.adb	84e67c09 OO PK
+W ada%s			ada.ads			ada.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.fixed%s	a-strfix.adb		a-strfix.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_ktsr_core%s	lunar_ktsr_core.adb	lunar_ktsr_core.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+Z system.val_llu%s	s-valllu.ads		s-valllu.ali
+Z system.val_uns%s	s-valuns.ads		s-valuns.ali
+
+U lunar_stbin_vfs%s	lunar_stbin_vfs.ads	50cd86a8 EE NE OO PK
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-calend.ads		20260430083320 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260430083320 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260430083320 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260430083320 467e87a1 ada.directories%s
+D a-except.ads		20260430083320 8699d7ff ada.exceptions%s
+D a-finali.ads		20260430083320 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260430083320 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260430083320 cb01a8f8 ada.streams%s
+D a-string.ads		20260430083320 90ac6797 ada.strings%s
+D a-strfix.ads		20260430083320 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260430083320 f7e6ca10 ada.strings.maps%s
+D a-strsea.ads		20260430083320 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260430083320 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260430083320 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260430083320 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260430083320 2dbf449c ada.tags%s
+D a-textio.ads		20260430083320 34ef47de ada.text_io%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260430083320 ffd01b9d interfaces.c_streams%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_ktsr_core.ads	20261227230828 5b111b75 lunar_ktsr_core%s
+D lunar_stbin_vfs.ads	20261225021634 e0cbda9d lunar_stbin_vfs%s
+D lunar_stbin_vfs.adb	20261225022036 6c3eb06f lunar_stbin_vfs%b
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-atocou.ads		20260430083320 dc18efc3 system.atomic_counters%s
+D s-crtl.ads		20260430083320 823b6536 system.crtl%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260430083320 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260430083320 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260430083320 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-oslock.ads		20260430083320 88eb514b system.os_locks%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-putima.ads		20260430083320 1b989439 system.put_images%s
+D s-retsta.ads		20260430083320 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260430083320 5d88fdea system.soft_links%s
+D s-stache.ads		20260430083320 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20260430083320 80b8dafb system.stream_attributes%s
+D s-traent.ads		20260430083320 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D s-valllu.ads		20260430083320 6c4ea24d system.val_llu%s
+D s-valuns.ads		20260430083320 c639d3c7 system.val_uns%s
+D s-valueu.ads		20260430083320 099f68d2 system.value_u%s
+D s-wchcon.ads		20260430083320 d9032363 system.wch_con%s
+D s-win32.ads		20260430083320 f77987dc system.win32%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c b b b [b lunar_stbin_vfs 16 1 none]
+G c Z s b [install_stbin_vfs_hooks lunar_stbin_vfs 10 14 none]
+G c Z s b [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none]
+G c Z b b [stmap_entryIP lunar_stbin_vfs 21 9 none]
+G c Z b b [Tstmap_entry_arrayBIP lunar_stbin_vfs 28 4 none]
+G c Z b b [stmap_bankIP lunar_stbin_vfs 30 9 none]
+G c Z b b [TbanksBIP lunar_stbin_vfs 48 4 none]
+G c Z b b [open_stbin_slotIP lunar_stbin_vfs 37 9 none]
+G c Z b b [TslotsBIP lunar_stbin_vfs 49 4 none]
+G c Z b b [to_lower_ascii lunar_stbin_vfs 56 13 none]
+G c Z b b [detect_stbin_bank lunar_stbin_vfs 67 13 none]
+G c Z b b [load_stmap_locked lunar_stbin_vfs 79 14 none]
+G c Z b b [find_slot_locked lunar_stbin_vfs 159 13 none]
+G c Z b b [read_virtual_range lunar_stbin_vfs 235 14 none]
+G c Z b b [hooked_getfilesizeex lunar_stbin_vfs 340 13 none]
+G c Z b b [hooked_setfilepointerex lunar_stbin_vfs 371 13 none]
+G c Z b b [hooked_readfile lunar_stbin_vfs 427 13 none]
+G c Z b b [hooked_closehandle lunar_stbin_vfs 525 13 none]
+G r s bounded_path [b lunar_stbin_vfs 16 1 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [install_stbin_vfs_hooks lunar_stbin_vfs 10 14 none] [initializecriticalsection lunar_win32_ffi 93 14 none]
+G r c none [install_stbin_vfs_hooks lunar_stbin_vfs 10 14 none] [hook_iat_by_name lunar_win32_ffi 251 13 none]
+G r c none [install_stbin_vfs_hooks lunar_stbin_vfs 10 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [getfilesizeex_sys lunar_win32_ffi 205 13 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [get_vfs_root lunar_hook_state 26 13 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [to_string lunar_types 98 13 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [maybe_register_stbin_handle lunar_stbin_vfs 15 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [stmap_entryIP lunar_stbin_vfs 21 9 none] [bounded_pathIP lunar_types 15 9 none]
+G r s bounded_path [Tstmap_entry_arrayBIP lunar_stbin_vfs 28 4 none] [bounded_pathIP lunar_types 15 9 none]
+G r s bounded_path [stmap_bankIP lunar_stbin_vfs 30 9 none] [bounded_pathIP lunar_types 15 9 none]
+G r s bounded_path [TbanksBIP lunar_stbin_vfs 48 4 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [load_stmap_locked lunar_stbin_vfs 79 14 none] [get_vfs_root lunar_hook_state 26 13 none]
+G r c none [load_stmap_locked lunar_stbin_vfs 79 14 none] [to_string lunar_types 98 13 none]
+G r c none [load_stmap_locked lunar_stbin_vfs 79 14 none] [make_bounded_path lunar_types 94 13 none]
+G r c none [load_stmap_locked lunar_stbin_vfs 79 14 none] [log_line lunar_hook_state 35 14 none]
+G r s bounded_path [read_virtual_range lunar_stbin_vfs 235 14 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [build_kovs_header lunar_ktsr_core 115 14 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [to_string lunar_types 98 13 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [createfilew_sys lunar_win32_ffi 195 13 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [setfilepointerex_sys lunar_win32_ffi 210 13 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [readfile_sys lunar_win32_ffi 217 13 none]
+G r c none [read_virtual_range lunar_stbin_vfs 235 14 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [hooked_getfilesizeex lunar_stbin_vfs 340 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_getfilesizeex lunar_stbin_vfs 340 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [hooked_setfilepointerex lunar_stbin_vfs 371 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_setfilepointerex lunar_stbin_vfs 371 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+G r s bounded_path [hooked_readfile lunar_stbin_vfs 427 13 none] [bounded_pathIP lunar_types 15 9 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [build_kovs_header lunar_ktsr_core 115 14 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [to_string lunar_types 98 13 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [createfilew_sys lunar_win32_ffi 195 13 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [setfilepointerex_sys lunar_win32_ffi 210 13 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [readfile_sys lunar_win32_ffi 217 13 none]
+G r c none [hooked_readfile lunar_stbin_vfs 427 13 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [hooked_closehandle lunar_stbin_vfs 525 13 none] [entercriticalsection lunar_win32_ffi 96 14 none]
+G r c none [hooked_closehandle lunar_stbin_vfs 525 13 none] [leavecriticalsection lunar_win32_ffi 99 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 27|3r6 4r6 5r6 6r6 70r10 72r13 84r18 90r41 94r7 94r28 96r20
+. 101r18 101r42 101r68 105r25 107r31 109r31 124r36 144r10 147r16 148r16 548r30
+. 549r30 550r30 551r30
+X 5 a-direct.ads
+76K13*Directories 524e20 27|3w10 90r45 124r40
+310V13*Exists{boolean} 27|90s57 124s52
+X 10 a-string.ads
+16K13*Strings 35e16 27|4r10 70r14 72r17 101r22 101r72 105r29 107r35 109r35
+33n37*Both{33E9} 27|101r80
+X 11 a-strfix.ads
+49K21*Fixed 1390e22 27|4w18 70r22 72r25 101r30 105r37 107r43 109r43
+176V13*Index{natural} 27|107s49 109s49
+252V13*Index{natural} 27|70s28 72s31 105s43
+1133V13*Trim{string} 27|101s36
+X 18 a-textio.ads
+58K13*Text_IO 785e16 27|5w10 84r22 94r11 94r32 96r24 101r46 144r14 147r20
+. 148r20
+67P9*File_Type 27|84r30
+69n23*In_File{69E9} 27|94r40
+115U14*Open 27|94s19
+131U14*Close 27|144s22 148s28
+176V13*Is_Open{boolean} 27|147s28
+341V13*End_Of_File{boolean} 27|96s32
+549V13*Get_Line{string} 27|101s54
+X 19 a-unccon.ads
+23v14*Unchecked_Conversion 27|6w10 548r34 549r34 550r34 551r34
+X 20 interfac.ads
+47K9*Interfaces 247e15 27|7w6 7r35 8r6 8r35
+65I9*Integer_32<integer>
+68I9*Integer_64<long_long_integer> 27|178r26 289r45 290r27 298r44 342r25
+. 347r25 361r29 373r20 374r27 380r20 381r27 385r17 387r25 397r47 398r47 404r26
+. 481r42 484r60
+81M9*Unsigned_8 27|323r43
+92M9*Unsigned_32 27|24r20 118r42 119r27 276r42 276r57
+95M9*Unsigned_64 27|22r20 23r20 33r21 41r21 42r21 43r21 114r42 115r27 116r42
+. 117r27 121r42 204r27 204r42 220r40 237r21 249r32 249r59 271r42 272r42 274r33
+. 282r65 290r53 350r14 386r17 403r19 406r35 412r16 443r17 444r17 445r17 468r37
+. 470r34 478r44 497r44 497r65 508r47
+X 21 i-c.ads
+33K20*C 605e17 27|8w17 8r46
+246E9*wchar_t<wide_character>
+262A9*wchar_array(246E9)<92M9> 27|292r45
+X 23 lunar_config.ads
+6K9*Lunar_Config 171e17 27|12w6 12r35
+12R9*Mod_Config 133e14 27|176r27
+14b7*Enable_VFS{boolean} 27|183r18
+87b7*Enable_Audio_Swaps{boolean} 27|183r45
+X 24 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40e21 27|14w6 14r35
+21V13*Current_Config{23|12R9} 27|176s41
+26V13*Get_VFS_Root{28|15R9} 27|80s48
+35U14*Log_Line 27|153s10 579s7
+X 25 lunar_ktsr_core.ads
+6K9*Lunar_KTSR_Core 171e20 27|13w6 13r35
+27A12*KOVS_Header_Buffer{28|21A9}<integer> 27|277r33
+115U14*Build_KOVS_Header 27|280s19
+X 26 lunar_stbin_vfs.ads
+5K9*Lunar_Stbin_VFS 19l5 19e20 27|16b14 582l5 582t20
+10U14*Install_Stbin_VFS_Hooks 27|546b14 580l8 580t31
+15U14*Maybe_Register_Stbin_Handle 16>7 17>7 27|172b14 233l8 233t35
+16a7 Orig_Path{string} 27|173b7 187r38
+17m7 HFile{29|10M9} 27|174b7 180r32 180r60 192r29 218r40
+X 27 lunar_stbin_vfs.adb
+18N4 Max_Map_Entries 28r42 97r46
+19N4 Max_Open_Handles 49r33
+21R9 Stmap_Entry 26e14 28r62 252r23 258r26
+22m7*Virt_Off{20|95M9} 128m31 260r36 260r67 271r69
+23m7*KOVS_Size{20|95M9} 129m31 260r83 272r61 276r74
+24m7*Loop_Start{20|92M9} 130m31 280r51
+25r7*Ogg_Path{28|15R9} 131m31 293r53
+28A9 Stmap_Entry_Array(21R9)<integer> 34r21
+30R9 Stmap_Bank 35e14 48r39
+31b7*Loaded{boolean} 86m24 198r34
+32i7*Count{natural} 87m24 97r38 126m45 126r71 127r71 152r27 154r54 202r30
+. 256r48
+33m7*Total_End{20|95M9} 88m24 132r56 133m48 206r36 207r48
+34a7*Entries{28A9} 127m45 258m63
+37R9 Open_Stbin_Slot 44e14 49r54
+38b7*In_Use{boolean} 165r23 215r36 217m25 535m25
+39m7*Handle{29|10M9} 165r49 218m25 536m25
+40i7*Bank_Idx{integer} 219m25 455r36
+41m7*Retail_Size{20|95M9} 220m25 407r36 453r36
+42m7*Virt_Size{20|95M9} 221m25 356r32 398r71 403r54 404r50 454r36
+43m7*Cursor{20|95M9} 222m25 397r71 406m25 452r36 508m31
+46a4 Stbin_Lock{29|37A9} 196m29 196r29 232m29 232r29 255m35 255r35 267m35
+. 267r35 353m32 353r32 358m32 358r32 392m32 392r32 409m32 409r32 449m32 449r32
+. 457m32 457r32 506m38 506r38 510m38 510r38 532m32 532r32 538m32 538r32 554m37
+. 554r37
+47b4 Lock_Init{boolean} 180r14 352r10 391r10 448r10 531r10 553r14 555m10
+48a4 Banks(30R9) 86m7 87m7 88m7 97r21 126m28 126r54 127m28 127r54 132r39
+. 133m31 152r10 154r37 198r17 202r13 206r19 207r31 256r31 258r46
+49a4 Slots(37R9) 164r16 165r13 165r39 214r25 215r26 216m22 356r20 397r59
+. 398r59 403r42 404r38 406m13 407r24 452r24 453r24 454r24 455r24 508m19 535m13
+. 536m13
+51p4 Orig_GetFileSizeEx{29|171P9} 365r14 368r17 561m10
+52p4 Orig_SetFilePointerEx{29|176P9} 413r25 421r14 424r17 484r30 566m10
+53p4 Orig_ReadFile{29|183P9} 485r30 519r14 522r17 571m10
+54p4 Orig_CloseHandle{29|191P9} 540r14 543r17 576m10
+56V13 To_Lower_ASCII{string} 56b13 56>29 65l8 65t22 68s32
+56a29 S{string} 57r21
+57a7 R{string} 59r16 60r13 61m13 61r52 64r14
+59i11 I{integer} 60r16 61r16 61r55
+67V13 Detect_Stbin_Bank{natural} 67b13 67>32 77l8 77t25 187s19
+67a32 Path{string} 68r48
+68a7 Low{string} 70r35 72r38
+79U14 Load_Stmap_Locked 79b14 79>33 157l8 157t25 199s13
+79i33 Bank_Idx{positive} 82r13 86r14 87r14 88r14 97r28 126r35 126r61 127r35
+. 127r61 132r46 133r38 152r17 154r44
+80a7 VFS_Str{string} 83r37 90r10
+81a7 Map_Name{string} 83r66 153r32
+83a7 Map_Path=83:64{string} 90r65 94r49
+84p7 F{18|67P9} 94m25 94r25 96r45 101r64 144m29 144r29 147r37 148m35 148r35
+100a16 Line{string} 104r19 104r44 104r50 105r50 106r50 107r56 108r50 109r56
+. 110r27 111r35 115r46 115r52 117r46 119r46 120r52 120r68
+102i16 P1{natural} 105m19 106r29 106r45 107r67 110r22 110r52 115r66 117r52
+102i20 P2{natural} 106m19 108r29 108r45 109r67 110r47 110r73 117r62 119r52
+102i24 P3{natural} 108m19 110r68 111r30 119r62 120r58
+114m25 VOff{20|95M9} 121r57 128r45
+116m25 KSz{20|95M9} 121r64 123r28 129r45
+118m25 LoopS{20|92M9} 130r45
+120a25 OggP{string} 123r46 124r60 131r64
+121m25 End_P{20|95M9} 132r31 133r61
+159V13 Find_Slot_Locked{natural} 159b13 159>31 170l8 170t24 354s17 393s17
+. 450s17 507s19 533s17
+159m31 H{29|10M9} 161r10 161r34 165r58
+164i11 I{integer} 165r20 165r46 166r20
+176r7 Cfg{23|12R9} 183r14 183r41
+177i7 Bank_Idx{natural} 187m7 188r10 198r24 199r32 202r20 206r26 207r38 219r40
+178i7 Real_Sz{20|68I9} 192m36 192r36 192r64 204r55 220r53
+204m16 Virt_End{20|95M9} 206r48 207m19 210r19 211m19 211r31 211r49 221r40
+214i20 I{integer} 215r33 216r29
+235U14 Read_Virtual_Range 235b14 236>7 237>7 238>7 239>7 338l8 338t26 500s22
+236i7 Bank_Idx{positive} 256r38 258r53
+237m7 Start_Off{20|95M9} 249r47
+238m7 Dst_Buf{30|67M9} 242r25
+239i7 Byte_Count{natural} 241r30 247r19 250r43
+241a7 Dst{28|21A9} 245m7 283m22 308m31 308r31 321m37 322r39
+243i7 Pos{natural} 247r13 249r72 250r56 283r27 308r36 321r42 322r44 331m19
+. 331r26 334m16 334r23
+249m13 Cur_V{20|95M9} 260r22 260r54 271r57
+250i13 Rem_B{natural} 274r46 275r48
+251b13 Matched{boolean} 262m22 269r16
+252r13 Ent{21R9} 261m22 271r65 272r57 276r70 280r47 293r49
+256i17 E_Idx{integer} 258r72
+258r19 Cand{21R9} 260r31 260r62 260r78 261r33
+271m19 Rel_In_KOVS{20|95M9} 272r73 282r51 283r62 290r39
+272m19 Avail{20|95M9} 274r25 275r36
+273i19 Take{natural} 282r37 287r34 291r56 331r32
+276m19 Ogg_Len{20|92M9} 280r38
+277a19 KHdr{25|27A12} 280m63 283r47
+278i19 Local_Off{natural} 282r25 282r78 283r33 283r77 284m22 284r35 287r22
+. 290r66 291r63 308r42 321r48 322r50
+289i25 Ogg_Off{20|68I9} 305r37 314r31 316r75
+291i25 Ogg_Want{natural} 309r42
+292a25 W_Ogg{21|262A9} 296r30
+294m25 HOgg{29|10M9} 303r28 303r57 305r31 307r31 312r54
+298i25 New_P{20|68I9} 305m46 305r46
+299m25 Got_B{29|13M9} 310m31 310r31 314r54 318r58
+300i25 Ign_B{29|14I9} 301r46 304m28 306m28 312m28
+316i34 First_Ogg{natural} 318r72 323r55
+317i34 Max_Xor{natural} 320r48
+320i38 X{integer} 321r60 322r62 323r67
+340V13 Hooked_GetFileSizeEx{29|14I9} 341>7 342^7 345b13 369l8 369t28 559r43
+341m7 HFile{29|10M9} 346b7 354r35 365r34 368r37
+342p7 FileSize(20|68I9) 347b7 352r29 361r13 365r41 368r44
+349i7 Idx{natural} 354m10 355r13 356r27 360r13
+350m7 VSz{20|95M9} 356m13 361r41
+371V13 Hooked_SetFilePointerEx{29|14I9} 372>7 373>7 374^7 375>7 378b13 425l8
+. 425t31 564r46
+372m7 HFile{29|10M9} 379b7 393r35 413r48 421r37 424r40
+373i7 DistToMove{20|68I9} 380b7 396r47 397r81 398r84 399r47 421r44 424r47
+374p7 NewFilePtr(20|68I9) 381b7 415r16 416r16 421r56 424r59
+375m7 MoveMethod{29|13M9} 382b7 395r18 421r68 424r71
+384i7 Idx{natural} 393m10 394r13 397r66 398r66 403r49 404r45 406r20 407r31
+. 411r13
+385i7 Target{20|68I9} 396m37 397m37 398m37 399m37 401r16 402m16 403r32 404m16
+. 406r48 412r29 413r55 416r34
+386m7 Real_Sz{20|95M9} 407m13 412r39
+387i7 Ign_P{20|68I9} 413m63 413r63
+388i7 Ign_B{29|14I9} 389r28 413m16
+427V13 Hooked_ReadFile{29|14I9} 428>7 429>7 430>7 431^7 432>7 435b13 523l8
+. 523t23 569r38
+428m7 HFile{29|10M9} 436b7 450r35 484r53 486r25 507r37 519r29 522r32
+429m7 Buffer{30|67M9} 437b7 448r64 486r32 501r45 519r36 522r39
+430m7 BytesToRead{29|13M9} 438b7 460r39 470r47 471r58 519r44 522r47
+431p7 BytesRead(29|13M9) 439b7 461r19 462r19 512r19 513r19 519r57 522r60
+432m7 Overlapped{30|67M9} 440b7 448r29 519r68 522r71
+442i7 Idx{natural} 450m10 451r13 452r31 453r31 454r31 455r31 459r13 507r46
+. 508r26
+443m7 Cur{20|95M9} 452m13 460r16 468r62 475r19 478r38 479r49 484r72 497r59
+. 508r41
+444m7 Real_Sz{20|95M9} 453m13 475r25 478r28 479r39
+445m7 Virt_Sz{20|95M9} 454m13 460r23 468r52
+446i7 Bank_I{positive} 455m13 501r25
+468m16 Max_Avail{20|95M9} 470r22 471r33
+469i16 Want_Tot{natural} 478r57 479r59 495r30 498r55
+472i16 Done_Tot{natural} 490m22 495r19 497r78 498r66 501r70 502m22 502r34
+. 508r60 513r47
+477i22 Real_Want{natural} 486r51
+480m22 Got_R{29|13M9} 486m63 486r63 490r43
+481i22 New_P{20|68I9} 484m78 484r78
+482i22 Ok_R{29|14I9} 484m22 485m22 487r25
+497m22 Virt_Start{20|95M9} 501r33
+498i22 Virt_Want{natural} 501r81 502r45
+525V13 Hooked_CloseHandle{29|14I9} 525>33 528b13 544l8 544t26 574r41
+525m33 HObject{29|10M9} 528b33 533r35 540r32 543r35
+529i7 Idx{natural} 533m10 534r13 535r20 536r20
+547m7 Orig_Addr{30|67M9} 559m73 559r73 561r40 564m79 564r79 566r43 569m63
+. 569r63 571r34 574m69 574r69 576r37
+548V16 To_GFS[19|23]{29|171P9} 561s32
+549V16 To_SFP[19|23]{29|176P9} 566s35
+550V16 To_RF[19|23]{29|183P9} 571s27
+551V16 To_CH[19|23]{29|191P9} 576s30
+X 28 lunar_types.ads
+5K9*Lunar_Types 27|11w6 11r35 28|145e16
+7N4*Max_Path_Length 27|123r61
+15R9*Bounded_Path 27|25r20 28|18e14
+21A9*Byte_Array(20|81M9)<integer> 27|241r13
+94V13*Make_Bounded_Path{15R9} 27|131s45
+98V13*To_String{string} 27|80s37 293s38
+X 29 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 26|3w6 3r27 29|275e20
+10M9*Win_Handle<20|95M9> 26|17r19 27|39r21 159r35 174r19 294r45 341r18 346r18
+. 372r20 379r20 428r21 436r21 525r43 528r43
+13M9*Win_DWORD<20|92M9> 27|299r44 309r31 375r20 382r20 430r21 431r28 438r21
+. 439r28 480r42 486r40 513r36
+14I9*Win_BOOL<20|65I9> 27|300r36 342r44 347r44 375r38 382r38 388r17 432r37
+. 440r37 482r34 525r62 528r62
+18m4*Null_Handle{10M9} 27|39r36 161r14 180r40 297r48 303r36 536r35
+37A9*CRITICAL_SECTION_Storage(20|95M9)<integer> 27|46r29
+93U14*InitializeCriticalSection 27|554s10
+96U14*EnterCriticalSection 27|196s7 255s13 353s10 392s10 449s10 506s16 532s10
+99U14*LeaveCriticalSection 27|232s7 267s13 358s10 409s10 457s10 510s16 538s10
+163m4*INVALID_HANDLE_VALUE{10M9} 27|161r38 180r68 303r65
+164m4*GENERIC_READ{13M9} 27|296r37
+165m4*FILE_SHARE_READ{13M9} 27|296r51
+166m4*OPEN_EXISTING{13M9} 27|297r30
+167m4*FILE_BEGIN{13M9} 27|305r60 396r21 413r77 484r92
+168m4*FILE_CURRENT{13M9} 27|397r21
+169m4*FILE_END{13M9} 27|398r21
+171P9*GetFileSizeEx_Fn(14I9) 27|51r28 548r65
+176P9*SetFilePointerEx_Fn(14I9) 27|52r28 549r65
+183P9*ReadFile_Fn(14I9) 27|53r28 550r65
+191P9*CloseHandle_Fn(14I9) 27|54r28 551r65
+195V13*CreateFileW_Sys{10M9} 27|295s27
+205V13*GetFileSizeEx_Sys{14I9} 27|192s10
+210V13*SetFilePointerEx_Sys{14I9} 27|304s37
+217V13*ReadFile_Sys{14I9} 27|306s37
+225V13*CloseHandle_Sys{14I9} 27|312s37
+251V13*Hook_IAT_By_Name{boolean} 27|558s10 563s10 568s10 573s10
+273V13*To_Wide_C{21|262A9} 27|293s27
+X 30 system.ads
+37K9*System 27|9w6 9r35 10r6 10r35 30|214e11
+67M9*Address 27|238r21 429r21 432r21 437r21 440r21 547r19 548r56 549r56 550r56
+. 551r56
+69m4*Null_Address{67M9} 27|296r68 311r31 448r42 448r74 486r77 547r30
+81V14*"="{boolean} 27|448r40 448r71
+X 47 s-stoele.ads
+43K16*Storage_Elements 27|10w13 10r42 47|104e28
+54I9*Storage_Offset<long_long_integer> 27|501r54
+74V14*"+"{30|67M9} 27|501r52
+

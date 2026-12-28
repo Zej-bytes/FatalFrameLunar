@@ -1,0 +1,400 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_win32_ffi%b	lunar_win32_ffi.adb	6d30ef99 NE OO PK
+W system%s		system.ads		system.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+U lunar_win32_ffi%s	lunar_win32_ffi.ads	734170fd EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W system%s		system.ads		system.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D lunar_win32_ffi.adb	20261224022152 11e86744 lunar_win32_ffi%b
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s s [loadlibrarya lunar_win32_ffi 41 13 none]
+G c Z s s [getmodulehandlea lunar_win32_ffi 44 13 none]
+G c Z s s [getprocaddress lunar_win32_ffi 47 13 none]
+G c Z s s [getmodulefilenamea lunar_win32_ffi 52 13 none]
+G c Z s s [virtualprotect lunar_win32_ffi 58 13 none]
+G c Z s s [virtualalloc lunar_win32_ffi 65 13 none]
+G c Z s s [getcurrentprocess lunar_win32_ffi 72 13 none]
+G c Z s s [flushinstructioncache lunar_win32_ffi 75 13 none]
+G c Z s s [getfileattributesa lunar_win32_ffi 81 13 none]
+G c Z s s [getfileattributesa_ptr lunar_win32_ffi 84 13 none]
+G c Z s s [outputdebugstringa lunar_win32_ffi 87 14 none]
+G c Z s s [disablethreadlibrarycalls lunar_win32_ffi 90 13 none]
+G c Z s s [initializecriticalsection lunar_win32_ffi 93 14 none]
+G c Z s s [entercriticalsection lunar_win32_ffi 96 14 none]
+G c Z s s [leavecriticalsection lunar_win32_ffi 99 14 none]
+G c Z s s [gettickcount64 lunar_win32_ffi 102 13 none]
+G c Z s s [queryperformancefrequency lunar_win32_ffi 105 13 none]
+G c Z s s [queryperformancecounter lunar_win32_ffi 108 13 none]
+G c Z s s [getasynckeystate lunar_win32_ffi 111 13 none]
+G c Z s s [getforegroundwindow lunar_win32_ffi 114 13 none]
+G c Z s s [getwindowthreadprocessid lunar_win32_ffi 117 13 none]
+G c Z s s [getcurrentprocessid lunar_win32_ffi 122 13 none]
+G c Z s s [getfileattributesw_sys lunar_win32_ffi 159 13 none]
+G c Z s s [createfilew_sys lunar_win32_ffi 195 13 none]
+G c Z s s [getfilesizeex_sys lunar_win32_ffi 205 13 none]
+G c Z s s [setfilepointerex_sys lunar_win32_ffi 210 13 none]
+G c Z s s [readfile_sys lunar_win32_ffi 217 13 none]
+G c Z s s [closehandle_sys lunar_win32_ffi 225 13 none]
+G c Z s s [createfilemappingw_sys lunar_win32_ffi 230 13 none]
+G c Z s s [mapviewoffile_sys lunar_win32_ffi 239 13 none]
+G c Z s s [unmapviewoffile_sys lunar_win32_ffi 247 13 none]
+G c Z s b [hook_iat_by_name lunar_win32_ffi 251 13 none]
+G c Z s b [hook_iat_by_ordinal lunar_win32_ffi 257 13 none]
+G c Z s b [hook_vtable_slot lunar_win32_ffi 264 13 none]
+G c Z s b [peek_c_string lunar_win32_ffi 271 13 none]
+G c Z s b [peek_wide_string lunar_win32_ffi 272 13 none]
+G c Z s b [to_wide_c lunar_win32_ffi 273 13 none]
+G c Z s s [guidIP lunar_win32_ffi 29 9 none]
+G c Z s s [Tcritical_section_storageBIP lunar_win32_ffi 37 4 none]
+G c Z b b [to_lower lunar_win32_ffi 7 13 none]
+G c Z b b [equal_case_insensitive lunar_win32_ffi 12 13 none]
+G c Z b b [peek_u8 lunar_win32_ffi 25 13 none]
+G c Z b b [peek_u16 lunar_win32_ffi 31 13 none]
+G c Z b b [peek_u32 lunar_win32_ffi 37 13 none]
+G c Z b b [peek_u64 lunar_win32_ffi 43 13 none]
+G c Z b b [peek_addr lunar_win32_ffi 49 13 none]
+G c Z b b [poke_addr lunar_win32_ffi 55 14 none]
+G c Z b b [patch_pointer_slot lunar_win32_ffi 109 13 none]
+G c Z b b [hook_iat_internal lunar_win32_ffi 141 13 none]
+X 3 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r24 4r6 4r24 33r15
+62I9*Integer_16<short_integer> 5|111r57
+65I9*Integer_32<integer> 5|14r28 15r28 111r38 125r22 126r22 127r22 128r22
+68I9*Integer_64<long_long_integer> 5|105r54 108r51 173r25 178r20 179r27 207r25
+. 212r20 213r27
+81M9*Unsigned_8 6|25r45 26r11 70r26
+84M9*Unsigned_16 5|31r15 32r15 259r21 6|31r46 32r11 89r26 145r21 214r37 262r21
+92M9*Unsigned_32 5|13r28 16r28 30r15 6|37r46 38r11 151r18 153r18 185r33 186r33
+. 187r33 198r47
+95M9*Unsigned_64 5|10r28 11r28 12r28 37r55 102r35 6|43r46 44r11 204r52
+X 4 i-c.ads
+33K20*C 605e17 5|4w17 4r35 33r26
+92M9*size_t 5|60r18 67r19 78r15 244r21 6|103r15 105r12
+109E9*char<character>
+124A9*char_array(109E9)<92M9> 5|33r28 41r34 49r14 81r40 87r40
+246E9*wchar_t<wide_character> 6|103r30
+249e4*wide_nul{246E9} 6|105r34
+262A9*wchar_array(246E9)<92M9> 5|159r44 196r20 236r21 273r43 6|99r43 100r13
+X 5 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 275l5 275e20 6|5b14 297l5 297t20
+10M9*Win_Handle<3|95M9> 18r27 72r38 76r15 138r20 138r39 148r20 148r39 163r36
+. 172r18 177r20 184r21 192r17 202r20 202r39 206r18 211r20 218r21 225r40 231r21
+. 236r41 240r21
+11M9*Win_HModule<3|95M9> 19r27 41r53 44r54 48r14 53r14 90r47 6|149r27
+12M9*Win_HWND<3|95M9> 114r40 118r14
+13M9*Win_DWORD<3|92M9> 21r39 22r39 23r39 24r39 25r39 26r39 27r39 55r14 55r32
+. 61r18 62r25 68r19 69r19 81r59 84r60 119r21 119r39 122r40 133r20 134r20
+. 136r20 137r20 143r20 144r20 146r20 147r20 152r35 159r64 164r36 165r36 166r36
+. 167r36 168r36 169r36 180r20 186r21 187r28 197r20 198r20 200r20 201r20 214r20
+. 220r21 221r28 228r35 233r21 234r21 235r21 241r21 242r21 243r21 6|114r26
+. 115r26
+14I9*Win_BOOL<3|65I9> 62r43 78r30 90r67 105r73 108r70 156r35 173r44 180r38
+. 188r37 192r36 207r44 214r38 222r37 225r59 247r57 6|132r29
+15I9*Win_HRESULT<3|65I9>
+16M9*Win_UINT<3|92M9>
+18m4*Null_Handle{10M9}
+19m4*Null_Module{11M9} 6|157r21
+21m4*PAGE_READWRITE{13M9} 6|122r40
+22m4*PAGE_EXECUTE_READWRITE{13M9}
+23m4*MEM_COMMIT{13M9}
+24m4*MEM_RESERVE{13M9}
+25m4*INVALID_FILE_ATTRIBUTES{13M9}
+26m4*DLL_PROCESS_ATTACH{13M9}
+27m4*DLL_PROCESS_DETACH{13M9}
+29R9*GUID 35e6
+30m7*Data1{3|92M9}
+31m7*Data2{3|84M9}
+32m7*Data3{3|84M9}
+33a7*Data4{4|124A9}
+37A9*CRITICAL_SECTION_Storage(3|95M9)<integer> 93r53 96r48 99r48
+41V13*LoadLibraryA{11M9} 41>27
+41a27 Name{4|124A9}
+44V13*GetModuleHandleA{11M9} 44>31 6|149s42
+44m31 Name{7|67M9}
+47V13*GetProcAddress{7|67M9} 48>7 49>7
+48m7 HMod{11M9}
+49a7 Name{4|124A9}
+52V13*GetModuleFileNameA{13M9} 53>7 54>7 55>7
+53m7 HMod{11M9}
+54m7 Buf{7|67M9}
+55m7 Size{13M9}
+58V13*VirtualProtect{14I9} 59>7 60>7 61>7 62^7 6|122s10 133s12
+59m7 Addr{7|67M9}
+60m7 Size{4|92M9}
+61m7 New_Prot{13M9}
+62p7 Old_Prot(13M9)
+65V13*VirtualAlloc{7|67M9} 66>7 67>7 68>7 69>7
+66m7 Addr{7|67M9}
+67m7 Size{4|92M9}
+68m7 AllocType{13M9}
+69m7 Protect{13M9}
+72V13*GetCurrentProcess{10M9}
+75V13*FlushInstructionCache{14I9} 76>7 77>7 78>7
+76m7 HProc{10M9}
+77m7 Base{7|67M9}
+78m7 Size{4|92M9}
+81V13*GetFileAttributesA{13M9} 81>33
+81a33 Path{4|124A9}
+84V13*GetFileAttributesA_Ptr{13M9} 84>37
+84m37 Path{7|67M9}
+87U14*OutputDebugStringA 87>34
+87a34 Msg{4|124A9}
+90V13*DisableThreadLibraryCalls{14I9} 90>40
+90m40 HMod{11M9}
+93U14*InitializeCriticalSection 93^41
+93p41 CS(37A9)
+96U14*EnterCriticalSection 96^36
+96p36 CS(37A9)
+99U14*LeaveCriticalSection 99^36
+99p36 CS(37A9)
+102V13*GetTickCount64{3|95M9}
+105V13*QueryPerformanceFrequency{14I9} 105^40
+105p40 Freq(3|68I9)
+108V13*QueryPerformanceCounter{14I9} 108^38
+108p38 Cnt(3|68I9)
+111V13*GetAsyncKeyState{3|62I9} 111>31
+111i31 VKey{3|65I9}
+114V13*GetForegroundWindow{12M9}
+117V13*GetWindowThreadProcessId{13M9} 118>7 119^7
+118m7 HWnd{12M9}
+119p7 PID(13M9)
+122V13*GetCurrentProcessId{13M9}
+125i4*VK_F8{3|65I9}
+126i4*VK_F9{3|65I9}
+127i4*VK_F10{3|65I9}
+128i4*VK_F11{3|65I9}
+131P9*CreateFileA_Fn(10M9) 132>7 133>7 134>7 135>7 136>7 137>7 138>7
+132m7 File_Name{7|67M9}
+133m7 Access_Flg{13M9}
+134m7 Share_Mode{13M9}
+135m7 Sec_Attrs{7|67M9}
+136m7 Disp{13M9}
+137m7 Flags{13M9}
+138m7 Template{10M9}
+141P9*CreateFileW_Fn(10M9) 142>7 143>7 144>7 145>7 146>7 147>7 148>7
+142m7 File_Name{7|67M9}
+143m7 Access_Flg{13M9}
+144m7 Share_Mode{13M9}
+145m7 Sec_Attrs{7|67M9}
+146m7 Disp{13M9}
+147m7 Flags{13M9}
+148m7 Template{10M9}
+151P9*GetFileAttributesW_Fn(13M9) 152>7
+152m7 File_Name{7|67M9}
+155P9*PathFileExistsW_Fn(14I9) 156>7
+156m7 File_Name{7|67M9}
+159V13*GetFileAttributesW_Sys{13M9} 159>37
+159a37 Path{4|262A9}
+163m4*INVALID_HANDLE_VALUE{10M9}
+164m4*GENERIC_READ{13M9}
+165m4*FILE_SHARE_READ{13M9}
+166m4*OPEN_EXISTING{13M9}
+167m4*FILE_BEGIN{13M9}
+168m4*FILE_CURRENT{13M9}
+169m4*FILE_END{13M9}
+171P9*GetFileSizeEx_Fn(14I9) 172>7 173^7
+172m7 HFile{10M9}
+173p7 FileSize(3|68I9)
+176P9*SetFilePointerEx_Fn(14I9) 177>7 178>7 179^7 180>7
+177m7 HFile{10M9}
+178i7 DistToMove{3|68I9}
+179p7 NewFilePtr(3|68I9)
+180m7 MoveMethod{13M9}
+183P9*ReadFile_Fn(14I9) 184>7 185>7 186>7 187^7 188>7
+184m7 HFile{10M9}
+185m7 Buffer{7|67M9}
+186m7 BytesToRead{13M9}
+187p7 BytesRead(13M9)
+188m7 Overlapped{7|67M9}
+191P9*CloseHandle_Fn(14I9) 192>7
+192m7 HObject{10M9}
+195V13*CreateFileW_Sys{10M9} 196>7 197>7 198>7 199>7 200>7 201>7 202>7
+196a7 File_Name{4|262A9}
+197m7 Access_Flg{13M9}
+198m7 Share_Mode{13M9}
+199m7 Sec_Attrs{7|67M9}
+200m7 Disp{13M9}
+201m7 Flags{13M9}
+202m7 Template{10M9}
+205V13*GetFileSizeEx_Sys{14I9} 206>7 207^7
+206m7 HFile{10M9}
+207p7 FileSize(3|68I9)
+210V13*SetFilePointerEx_Sys{14I9} 211>7 212>7 213^7 214>7
+211m7 HFile{10M9}
+212i7 DistToMove{3|68I9}
+213p7 NewFilePtr(3|68I9)
+214m7 MoveMethod{13M9}
+217V13*ReadFile_Sys{14I9} 218>7 219>7 220>7 221^7 222>7
+218m7 HFile{10M9}
+219m7 Buffer{7|67M9}
+220m7 BytesToRead{13M9}
+221p7 BytesRead(13M9)
+222m7 Overlapped{7|67M9}
+225V13*CloseHandle_Sys{14I9} 225>30
+225m30 HObject{10M9}
+228m4*FILE_MAP_ALL_ACCESS{13M9}
+230V13*CreateFileMappingW_Sys{10M9} 231>7 232>7 233>7 234>7 235>7 236>7
+231m7 HFile{10M9}
+232m7 Sec_Attrs{7|67M9}
+233m7 Protect{13M9}
+234m7 Max_Size_Hi{13M9}
+235m7 Max_Size_Lo{13M9}
+236a7 Name{4|262A9}
+239V13*MapViewOfFile_Sys{7|67M9} 240>7 241>7 242>7 243>7 244>7
+240m7 HMap{10M9}
+241m7 Access_Flg{13M9}
+242m7 Offset_Hi{13M9}
+243m7 Offset_Lo{13M9}
+244m7 Num_Bytes{4|92M9}
+247V13*UnmapViewOfFile_Sys{14I9} 247>34
+247m34 Base{7|67M9}
+251V13*Hook_IAT_By_Name{boolean} 252>7 253>7 254>7 255<7 6|244b13 258l8 258t24
+252a7 Target_DLL{string} 6|245b7 252r25
+253a7 Func_Name{string} 6|246b7 254r25
+254m7 Replacement{7|67M9} 6|247b7 256r25
+255m7 Original{7|67M9} 6|248b7 257m25 257r25
+257V13*Hook_IAT_By_Ordinal{boolean} 258>7 259>7 260>7 261<7 6|260b13 274l8
+. 274t27
+258a7 Target_DLL{string} 6|261b7 268r25
+259m7 Ordinal{3|84M9} 6|262b7 271r25
+260m7 Replacement{7|67M9} 6|263b7 272r25
+261m7 Original{7|67M9} 6|264b7 273m25 273r25
+264V13*Hook_VTable_Slot{boolean} 265>7 266>7 267>7 268<7 6|276b13 295l8 295t24
+265m7 COM_Object{7|67M9} 6|277b7 286r10 289r28
+266i7 Slot_Index{natural} 6|278b7 293r40
+267m7 Replacement{7|67M9} 6|279b7 294r40
+268m7 Original{7|67M9} 6|280b7 285m7 294m53 294r53
+271V13*Peek_C_String{string} 271>28 271>43 6|61b13 78l8 78t21 194s21 220s39
+271m28 Ptr{7|67M9} 6|61b28 65r10 70r49
+271i43 Max_Len{positive} 6|61b43 62r26 68r19
+272V13*Peek_Wide_String{string} 272>31 272>46 6|80b13 97l8 97t24
+272m31 Ptr{7|67M9} 6|80b31 84r10 89r51
+272i46 Max_Len{positive} 6|80b46 81r26 87r19
+273V13*To_Wide_C{4|262A9} 273>24 6|99b13 107l8 107t17
+273a24 S{string} 6|99b24 100r31 102r21 103r58 103r61 105r20
+X 6 lunar_win32_ffi.adb
+7V13 To_Lower{character} 7b13 7>23 18s13 18s43
+7e23 C{character} 8r10 9r42 10r12
+12V13 Equal_Case_Insensitive{boolean} 12b13 12>37 12>40 23l8 23t30 196s22
+12a37 A{string} 14r10 17r21 18r23 18r26
+12a40 B{string} 14r22 18r53 18r56
+17i11 I{integer} 18r36 18r66
+25V13 Peek_U8{3|81M9} 25b13 25>22 29l8 29t15 70s40
+25m22 Addr{7|67M9} 26r46
+26m7 V{3|81M9} 28r14
+31V13 Peek_U16{3|84M9} 31b13 31>23 35l8 35t16 89s41 162s10 172s10
+31m23 Addr{7|67M9} 32r47
+32m7 V{3|84M9} 34r14
+37V13 Peek_U32{3|92M9} 37b13 37>23 41l8 41t16 166s17 167s10 177s18 185s48
+. 186s48 187s48
+37m23 Addr{7|67M9} 38r47
+38m7 V{3|92M9} 40r14
+43V13 Peek_U64{3|95M9} 43b13 43>23 47l8 47t16 205s33
+43m23 Addr{7|67M9} 44r47
+44m7 V{3|95M9} 46r14
+49V13 Peek_Addr{7|67M9} 49b13 49>24 53l8 53t17 126s19 289s17
+49m24 Addr{7|67M9} 50r43
+50m7 V{7|67M9} 52r14
+55U14 Poke_Addr 55b14 55>25 55>41 59l8 59t17 128s10
+55m25 Addr{7|67M9} 56r43
+55m41 Val{7|67M9} 58r12
+56m7 V{7|67M9} 58m7
+62a7 Buf{string} 74m13 77r14
+63i7 Len{natural} 68r13 70r71 73m13 73r20 74r18 77r24
+70m13 B{3|81M9} 72r23 74r41
+81a7 Buf{string} 93m13 96r14
+82i7 Len{natural} 87r13 89r73 92m13 92r20 93r18 96r24
+89m13 W{3|84M9} 91r23 93r30 93r68
+100a7 Res{4|262A9} 103m10 105m7 106r14
+102i11 I{integer} 103r23 103r71
+109V13 Patch_Pointer_Slot{boolean} 109b13 110>7 111>7 112<7 139l8 139t26
+. 215s44 225s47 294s14
+110m7 Slot_Addr{7|67M9} 118r10 122r26 126r30 128r21 133r28
+111m7 Replacement{7|67M9} 118r43 127r22 128r32
+112m7 Original{7|67M9} 117m7 126m7 127r10
+114m7 Old_Prot{5|13M9} 122m56 122r56 133r42
+115m7 Tmp_Prot{5|13M9} 133m52 133r52
+132i10 Ignored{5|14I9} 134r31
+141V13 Hook_IAT_Internal{boolean} 141b13 142>7 143>7 144>7 145>7 146>7 147<7
+. 242l8 242t25 251s14 267s14
+142a7 Target_DLL{string} 196r56 252r10 268r10
+143b7 By_Ordinal{boolean} 213r34 217r42 253r10 269r10
+144a7 Func_Name{string} 224r52 254r10 270r10
+145m7 Ordinal{3|84M9} 214r76 255r10 271r10
+146m7 Replacement{7|67M9} 215r75 225r78 256r10 272r10
+147m7 Original{7|67M9} 156m7 215m88 215r88 225m91 225r91 257r10 273r10
+149m7 Base_Mod{5|11M9} 157r10 161r44
+150m7 Base{7|67M9} 161m7 162r20 166r27 167r20 172r20 177r28 185r58 186r58
+. 187r58 194r36 205r43 207r33 221r42
+151m7 PE_Off{3|92M9} 166m7 167r43 171r34
+152i7 Opt_Off{12|54I9} 171m7 172r27 177r35
+153m7 Imp_RVA{3|92M9} 177m7 178r10 182r35
+154i7 Desc_Off{12|54I9} 182m7 185r65 186r65 187r65 238m10 238r22
+185m13 ILT_RVA{3|92M9} 189r45 199r31 199r49
+186m13 Name_RVA{3|92M9} 189r23 191r16 194r59
+187m13 IAT_RVA{3|92M9} 189r66 191r39 199r62 207r56
+193a19 DLL_Name{string} 196r46
+198m25 Lookup_RVA{3|92M9} 205r66
+200i25 Idx{12|54I9} 205r80 207r67 230m28 230r35 231r38
+204m31 Thunk_Val{3|95M9} 209r34 211r41 214r50 221r65
+206m31 Slot_Addr{7|67M9} 215r64 225r67
+208b31 Is_Ord{boolean} 213r54 217r68
+219a37 Hint_Name{string} 224r40
+282m7 VTable{7|67M9} 289m7 290r10 293r15
+283m7 Slot{7|67M9} 293m7 294r34
+X 7 system.ads
+37K9*System 5|5w6 5r24 6|3r6 3r35 7|214e11
+67M9*Address 5|44r38 49r33 54r14 59r18 66r19 69r37 77r15 84r44 132r20 135r20
+. 142r20 145r20 152r19 156r19 185r21 188r21 199r20 219r21 222r21 232r21 244r36
+. 247r41 254r21 255r25 260r21 261r25 265r21 267r21 268r25 271r34 272r37 6|25r29
+. 31r30 37r30 43r30 49r31 49r47 50r11 55r32 55r47 56r11 61r34 80r37 110r21
+. 111r21 112r25 146r21 147r25 150r18 206r52 247r21 248r25 263r21 264r25 277r21
+. 279r21 280r25 282r16 283r16
+69m4*Null_Address{67M9} 6|65r16 84r16 117r19 118r22 118r57 149r60 156r19
+. 285r19 286r23 290r19
+81V14*"="{boolean} 6|65r14 84r14 118r20 118r55 127r19 286r21 290r17
+X 12 s-stoele.ads
+43K16*Storage_Elements 6|3w13 3r42 12|104e28
+54I9*Storage_Offset<long_long_integer> 6|70r55 89r57 152r18 154r18 167r27
+. 171r18 182r19 194r43 200r31 205r50 207r40 221r49 293r24
+74V14*"+"{7|67M9} 6|70r53 89r55 166r32 167r25 172r25 177r33 177r43 185r63
+. 186r63 186r74 187r63 187r74 194r41 205r48 205r78 207r38 207r65 221r47 221r94
+. 293r22
+92M9*Integer_Address 6|161r27
+96V13*To_Address{7|67M9} 6|161s15
+

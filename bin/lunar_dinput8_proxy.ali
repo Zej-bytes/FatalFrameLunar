@@ -1,0 +1,185 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_SECONDARY_STACK
+RV NO_UNCHECKED_CONVERSION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_dinput8_proxy%b	lunar_dinput8_proxy.adb	be910a95 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_ai_hook%s	lunar_ai_hook.adb	lunar_ai_hook.ali
+W lunar_dx11_hook%s	lunar_dx11_hook.adb	lunar_dx11_hook.ali
+W lunar_extras_hook%s	lunar_extras_hook.adb	lunar_extras_hook.ali
+W lunar_gyro_hook%s	lunar_gyro_hook.adb	lunar_gyro_hook.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_render_hook%s	lunar_render_hook.adb	lunar_render_hook.ali
+W lunar_telemetry%s	lunar_telemetry.adb	lunar_telemetry.ali
+W lunar_warp_hook%s	lunar_warp_hook.adb	lunar_warp_hook.ali
+W lunar_xaudio_hook%s	lunar_xaudio_hook.adb	lunar_xaudio_hook.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U lunar_dinput8_proxy%s	lunar_dinput8_proxy.ads	41abd616 EE NE OO PK
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_ai_hook.ads	20261224154512 1cb930e9 lunar_ai_hook%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_dinput8_proxy.ads  20261224002600 782664cd lunar_dinput8_proxy%s
+D lunar_dinput8_proxy.adb  20261226212706 b39f5c22 lunar_dinput8_proxy%b
+D lunar_dx11_hook.ads	20261224002600 8c32767b lunar_dx11_hook%s
+D lunar_extras_hook.ads	20261225024916 d1d3e62f lunar_extras_hook%s
+D lunar_gyro_hook.ads	20261225024708 eb41103b lunar_gyro_hook%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_render_hook.ads	20261226185538 7e053f63 lunar_render_hook%s
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_warp_hook.ads	20261226212706 de90d0bc lunar_warp_hook%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D lunar_xaudio_hook.ads	20261226214016 ce42ceb4 lunar_xaudio_hook%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [dllmain lunar_dinput8_proxy 9 13 none]
+G c Z s b [directinput8create lunar_dinput8_proxy 16 13 none]
+G c Z b b [lunar_ada_init lunar_dinput8_proxy 18 14 none]
+G c Z b b [lunar_ada_final lunar_dinput8_proxy 21 14 none]
+G c Z b b [to_di8 lunar_dinput8_proxy 32 13 none]
+G c Z b b [ensure_real_dinput8 lunar_dinput8_proxy 64 14 none]
+G r c none [dllmain lunar_dinput8_proxy 9 13 none] [disablethreadlibrarycalls lunar_win32_ffi 90 13 none]
+G r c none [dllmain lunar_dinput8_proxy 9 13 none] [shutdown_warp_hook lunar_warp_hook 10 14 none]
+G r c none [dllmain lunar_dinput8_proxy 9 13 none] [shutdown_gyro_hook lunar_gyro_hook 10 14 none]
+G r c none [dllmain lunar_dinput8_proxy 9 13 none] [shutdown_telemetry lunar_telemetry 12 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [getprocaddress lunar_win32_ffi 47 13 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [initialize_runtime_state lunar_hook_state 18 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [initialize_telemetry lunar_telemetry 10 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_vfs_hook lunar_hook_state 38 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_dx11_hooks lunar_dx11_hook 10 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_xaudio_hooks lunar_xaudio_hook 10 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_ai_hooks lunar_ai_hook 8 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_extras_hooks lunar_extras_hook 11 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_render_hooks lunar_render_hook 11 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_warp_hook lunar_warp_hook 7 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [install_gyro_hook lunar_gyro_hook 7 14 none]
+G r c none [directinput8create lunar_dinput8_proxy 16 13 none] [log_line lunar_hook_state 35 14 none]
+G r c none [ensure_real_dinput8 lunar_dinput8_proxy 64 14 none] [loadlibrarya lunar_win32_ffi 41 13 none]
+G r c none [ensure_real_dinput8 lunar_dinput8_proxy 64 14 none] [getprocaddress lunar_win32_ffi 47 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 8|3r6 32r27
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 8|3w10 32r31
+X 3 interfac.ads
+47K9*Interfaces 247e15 8|4r6 4r29
+65I9*Integer_32<integer>
+92M9*Unsigned_32
+95M9*Unsigned_64
+X 4 i-c.ads
+33K20*C 605e17 8|4w17 4r40
+109E9*char<character>
+124A9*char_array(109E9)<92M9>
+146V13*To_C{124A9} 8|71s41 73s55
+X 5 lunar_ai_hook.ads
+3K9*Lunar_AI_Hook 10e18 8|8w6 8r29
+8U14*Install_AI_Hooks 8|102s10
+X 7 lunar_dinput8_proxy.ads
+6K9*Lunar_DInput8_Proxy 24l5 24e24 8|15b14 117l5 117t24
+9V13*DllMain{18|14I9} 10>7 11>7 12>7 8|39b13 62l8 62t15
+10m7 HInst{18|11M9} 8|40b7 51r48
+11m7 Reason{18|13M9} 8|41b7 48r10 52r13
+12m7 Reserved{20|67M9} 8|42b7 44r28
+16V13*DirectInput8Create{18|15I9} 17>7 18>7 19>7 20>7 21>7 8|80b13 115l8
+. 115t26
+17m7 HInst{18|11M9} 8|81b7 111r33
+18m7 Version{18|13M9} 8|82b7 111r40
+19m7 RIID{20|67M9} 8|83b7 111r49
+20m7 OutDI{20|67M9} 8|84b7 111r55
+21m7 Outer{20|67M9} 8|85b7 111r62
+X 8 lunar_dinput8_proxy.adb
+18U14 Lunar_Ada_Init 90s10
+21U14 Lunar_Ada_Final 58s13
+24P9 Real_DI8Create_Fn(18|15I9) 25>7 26>7 27>7 28>7 29>7 32r62 35r23
+25m7 HInst{18|11M9}
+26m7 Version{18|13M9}
+27m7 RIID{20|67M9}
+28m7 OutDI{20|67M9}
+29m7 Outer{20|67M9}
+32V13 To_DI8[2|23]{24P9} 75s31
+34m4 Real_DInput8_Mod{18|11M9} 71m7 72r10 73r37
+35p4 Real_DI8Create{24P9} 67r10 75m13 110r10 111r17
+36b4 Hooks_Installed{boolean} 95r14 96m10
+37b4 Ada_Initialized{boolean} 56r13 57m13 88r14 89m10
+45i7 Ignored{18|14I9} 46r28 51m10
+64U14 Ensure_Real_DInput8 64b14 78l8 78t27 93s7
+65m7 Fn_Addr{20|67M9} 73m10 74r13 75r39
+X 9 lunar_dx11_hook.ads
+3K9*Lunar_DX11_Hook 8|6w6 6r29 9|12e20
+10U14*Install_DX11_Hooks 8|100s10
+X 10 lunar_extras_hook.ads
+5K9*Lunar_Extras_Hook 8|9w6 9r29 10|16e22
+11U14*Install_Extras_Hooks 8|103s10
+X 11 lunar_gyro_hook.ads
+3K9*Lunar_Gyro_Hook 8|10w6 10r29 11|12e20
+7U14*Install_Gyro_Hook 8|106s10
+10U14*Shutdown_Gyro_Hook 8|54s10
+X 12 lunar_hook_state.ads
+7K9*Lunar_Hook_State 8|5w6 5r29 12|40e21
+18U14*Initialize_Runtime_State 8|97s10
+35U14*Log_Line 8|107s10
+38U14*Install_VFS_Hook 8|99s10
+X 13 lunar_render_hook.ads
+5K9*Lunar_Render_Hook 8|12w6 12r29 13|17e22
+11U14*Install_Render_Hooks 8|104s10
+X 14 lunar_telemetry.ads
+8K9*Lunar_Telemetry 8|11w6 11r29 14|49e20
+10U14*Initialize_Telemetry 8|98s10
+12U14*Shutdown_Telemetry 8|55s10
+X 17 lunar_warp_hook.ads
+3K9*Lunar_Warp_Hook 8|13w6 13r29 17|12e20
+7U14*Install_Warp_Hook 8|105s10
+10U14*Shutdown_Warp_Hook 8|53s10
+X 18 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 7|4w6 4r27 18|275e20
+11M9*Win_HModule<3|95M9> 7|10r18 17r17 8|25r17 34r23 40r18 81r17
+13M9*Win_DWORD<3|92M9> 7|11r18 18r17 8|26r17 41r18 82r17
+14I9*Win_BOOL<3|65I9> 7|12r34 8|42r34 45r17
+15I9*Win_HRESULT<3|65I9> 7|21r33 8|29r33 85r33
+19m4*Null_Module{11M9} 8|34r38 72r30
+26m4*DLL_PROCESS_ATTACH{13M9} 8|48r19
+27m4*DLL_PROCESS_DETACH{13M9} 8|52r22
+41V13*LoadLibraryA{11M9} 8|71s27
+47V13*GetProcAddress{20|67M9} 8|73s21
+90V13*DisableThreadLibraryCalls{14I9} 8|51s21
+X 19 lunar_xaudio_hook.ads
+3K9*Lunar_XAudio_Hook 8|7w6 7r29 19|16e22
+10U14*Install_XAudio_Hooks 8|101s10
+X 20 system.ads
+37K9*System 7|3w6 3r27 20|214e11
+67M9*Address 7|12r18 19r17 20r17 21r17 8|27r17 28r17 29r17 32r53 42r18 65r17
+. 83r17 84r17 85r17
+69m4*Null_Address{67M9} 8|74r24
+81V14*"="{boolean} 8|74r21
+

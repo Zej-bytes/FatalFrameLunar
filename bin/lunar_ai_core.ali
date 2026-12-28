@@ -1,0 +1,110 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL ZX
+
+RN
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_ai_core%b	lunar_ai_core.adb	498364cd NE OO PK
+Z system.assertions%s	s-assert.adb		s-assert.ali
+
+U lunar_ai_core%s	lunar_ai_core.ads	998e6421 EE NE OO PK
+W interfaces%s		interfac.ads		interfac.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-assert.ads		20260430083320 ba465f5c ada.assertions%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D lunar_ai_core.ads	20261224154402 ccb2ffc4 lunar_ai_core%s
+D lunar_ai_core.adb	20261224154402 85319b09 lunar_ai_core%b
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D system.ads		20260430083320 898beeee system%s
+D s-assert.ads		20260430083320 9c4520c7 system.assertions%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s s [is_safe_timer_state lunar_ai_core 35 13 none]
+G c Z s s [is_safe_speed_state lunar_ai_core 41 13 none]
+G c Z s b [is_player_busy_or_grabbed lunar_ai_core 49 13 none]
+G c Z s b [apply_extra_timer_tick lunar_ai_core 55 13 none]
+G c Z s b [scale_warp_cooldown_ticks lunar_ai_core 66 13 none]
+G c Z s b [scale_milli lunar_ai_core 76 13 none]
+G c Z s s [should_nudge_multi_ghost lunar_ai_core 85 13 none]
+G c Z s b [enhance_ability_mask lunar_ai_core 103 13 none]
+X 4 interfac.ads
+47K9*Interfaces 247e15 5|3w6 3r23
+65I9*Integer_32<integer> 5|9r37 10r37 11r37 12r37 13r37 14r37 15r37 16r37
+. 17r37 18r37 19r37 20r37 35r42 41r42 49r55 56r18 58r46 67r22 68r53 86r25
+. 87r25 88r25 89r25 90r25 6|5r55 14r18 16r46 21r30 22r9 36r22 37r53 47r17
+68I9*Integer_64<long_long_integer> 6|39r25 40r10 40r43 44r22 55r23 56r10
+. 56r36
+92M9*Unsigned_32 5|23r35 26r37 27r37 28r37 104r26 105r42 6|62r26 63r42 65r16
+159V13*Shift_Right{92M9} 6|10s15
+X 5 lunar_ai_core.ads
+6K9*Lunar_AI_Core 112l5 112e18 6|3b14 78l5 78t18
+9i4*State_Warp_Move{4|65I9} 36r16
+10i4*State_Post_Warp_Wait{4|65I9}
+11i4*State_Active_Chase{4|65I9} 42r15
+12i4*State_Enrage_Wait{4|65I9}
+13i4*State_Recovery_Turn{4|65I9}
+14i4*State_Orbit_Idle{4|65I9} 43r23 93r29
+15i4*State_Circle_Strafe{4|65I9} 44r23 93r66
+16i4*State_Flank_Retreat{4|65I9} 45r23 94r34
+17i4*State_Pre_Attack_Wait{4|65I9} 36r50
+18i4*State_Attack_Lunge{4|65I9}
+19i4*State_Hitstun_Start{4|65I9}
+20i4*State_Grab_Capture{4|65I9}
+23m4*Player_Busy_Bitmask{4|92M9} 6|10r28
+26m4*Ability_Phase2_Flank{4|92M9} 6|71r27
+27m4*Ability_Counter_Evade{4|92M9} 6|73r30
+28m4*Passive_Scripted_Mask{4|92M9} 107r59 6|67r44
+31I12*Clamped_Delta_Ms{natural} 57r18 6|15r18
+35V13*Is_Safe_Timer_State{boolean} 35b13 35>34
+35i34 State{4|65I9} 36r7 36r41
+41V13*Is_Safe_Speed_State{boolean} 41b13 41>34
+41i34 State{4|65I9} 42r7 43r15 44r15 45r15
+49V13*Is_Player_Busy_Or_Grabbed{boolean} 49>40 6|5b13 11l8 11t33
+49i40 Player_State{4|65I9} 6|5b40 7r10 7r35 10r58
+55V13*Apply_Extra_Timer_Tick{4|65I9} 56>7 57>7 58>7 60r41 61r27 62r36 6|13b13
+56i7 Timer{4|65I9} 60r25 60r73 62r69 6|14b7 24r10 25r17 28r10 31r17
+57i7 Delta_Ms{31I12} 6|15b7 22r22
+58i7 Rate_Pct{7|35I12} 6|16b7 18r39
+66V13*Scale_Warp_Cooldown_Ticks{4|65I9} 67>7 68>7 71r21 72r30 6|35b13
+67i7 Base_Ticks{4|65I9} 70r21 70r50 72r66 6|36b7 40r22 44r34 45r17
+68i7 Pressure_Pct{7|37I12} 6|37b7 40r55
+76V13*Scale_Milli{natural} 77>7 78>7 81r21 6|51b13
+77i7 Base_Milli{natural} 80r21 6|52b7 56r22
+78i7 Scale_Pct{positive} 80r55 6|53b7 56r48
+85V13*Should_Nudge_Multi_Ghost{boolean} 85b13 86>7 87>7 88>7 89>7 90>7 91>7
+86i7 Pre_State{4|65I9} 93r17 93r54
+87i7 Post_Next_State{4|65I9} 94r16
+88i7 Wait_Timer{4|65I9} 95r16
+89i7 Cooldown_Timer{4|65I9} 96r16
+90i7 Dist_Units{4|65I9} 97r16 98r16
+91b7 Player_Busy{boolean} 92r11
+103V13*Enhance_Ability_Mask{4|92M9} 104>7 105>7 108r25 110r26 6|61b13
+104m7 Orig_Mask{4|92M9} 107r25 107r47 108r55 110r58 110r71 6|62b7 65r31 67r10
+. 67r32 68r17
+105b7 Relentless_Evade{boolean} 6|63b7 72r10
+X 6 lunar_ai_core.adb
+18i7 Extra_Pct{natural} 22r37
+21i7 Extra_Ticks{4|65I9} 24r29 28r23 31r25
+39i7 Scaled{4|68I9} 42r10 44r13 47r29
+55i7 Prod{4|68I9} 58r23
+65m7 Result{4|92M9} 71m7 71r17 73m10 73r20 75r14
+X 7 lunar_types.ads
+5K9*Lunar_Types 5|4w6 4r23 7|145e16
+35I12*AI_Aggression_Range{positive} 5|58r18 6|16r18
+37I12*AI_Warp_Pressure_Range{positive} 5|68r22 6|37r22
+

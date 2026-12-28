@@ -1,0 +1,286 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_extras_hook%b	lunar_extras_hook.adb	64863f87 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_fps_core%s	lunar_fps_core.adb	lunar_fps_core.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_types%s		lunar_types.adb		lunar_types.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W system%s		system.ads		system.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+U lunar_extras_hook%s	lunar_extras_hook.ads	53119837 EE NE OO PK
+W lunar_config%s	lunar_config.adb	lunar_config.ali
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_extras_hook.ads	20261225024916 d1d3e62f lunar_extras_hook%s
+D lunar_extras_hook.adb	20261225025218 ca509094 lunar_extras_hook%b
+D lunar_fps_core.ads	20261225025340 ea1a783b lunar_fps_core%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_extras_hooks lunar_extras_hook 11 14 none]
+G c Z s b [sync_extras_hot_config lunar_extras_hook 14 14 none]
+G c Z b b [to_menusetup_fn lunar_extras_hook 48 13 none]
+G c Z b b [u64_to_addr lunar_extras_hook 49 13 none]
+G c Z b b [Tjump_table_arrayBIP lunar_extras_hook 51 4 none]
+G c Z b b [read_u16 lunar_extras_hook 61 13 none]
+G c Z b b [read_u32 lunar_extras_hook 67 13 none]
+G c Z b b [read_i32 lunar_extras_hook 73 13 none]
+G c Z b b [read_addr lunar_extras_hook 79 13 none]
+G c Z b b [write_u8 lunar_extras_hook 85 14 none]
+G c Z b b [patch_u32_safe lunar_extras_hook 91 13 none]
+G c Z b b [patch_bytes_safe lunar_extras_hook 106 13 none]
+G c Z b b [sync_nightmare_unlock lunar_extras_hook 126 14 none]
+G c Z b b [sync_cloth_timestep lunar_extras_hook 163 14 none]
+G c Z b b [patch_direct_slot lunar_extras_hook 204 13 none]
+G c Z b b [is_progression_unlock_case lunar_extras_hook 233 13 none]
+G c Z b b [sync_progression_unlocks lunar_extras_hook 238 14 none]
+G c Z b b [hooked_menusetup_update lunar_extras_hook 279 14 none]
+G c Z b b [verify_fingerprints lunar_extras_hook 328 13 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [getmodulehandlea lunar_win32_ffi 44 13 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [stabilized_cloth_dt_bits lunar_fps_core 28 13 none]
+G r c none [install_extras_hooks lunar_extras_hook 11 14 none] [target_fps_float_bits lunar_fps_core 32 13 none]
+G r c none [sync_extras_hot_config lunar_extras_hook 14 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_extras_hot_config lunar_extras_hook 14 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_extras_hot_config lunar_extras_hook 14 14 none] [stabilized_cloth_dt_bits lunar_fps_core 28 13 none]
+G r c none [sync_extras_hot_config lunar_extras_hook 14 14 none] [target_fps_float_bits lunar_fps_core 32 13 none]
+G r c none [patch_u32_safe lunar_extras_hook 91 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [patch_bytes_safe lunar_extras_hook 106 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_nightmare_unlock lunar_extras_hook 126 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_nightmare_unlock lunar_extras_hook 126 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [sync_cloth_timestep lunar_extras_hook 163 14 none] [stabilized_cloth_dt_bits lunar_fps_core 28 13 none]
+G r c none [sync_cloth_timestep lunar_extras_hook 163 14 none] [target_fps_float_bits lunar_fps_core 32 13 none]
+G r c none [sync_cloth_timestep lunar_extras_hook 163 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_cloth_timestep lunar_extras_hook 163 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [patch_direct_slot lunar_extras_hook 204 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_progression_unlocks lunar_extras_hook 238 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [sync_progression_unlocks lunar_extras_hook 238 14 none] [log_line lunar_hook_state 35 14 none]
+G r s mod_config [hooked_menusetup_update lunar_extras_hook 279 14 none] [mod_configIP lunar_config 12 9 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [maybe_reload_config lunar_hook_state 22 14 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [current_config lunar_hook_state 21 13 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [stabilized_cloth_dt_bits lunar_fps_core 28 13 none]
+G r c none [hooked_menusetup_update lunar_extras_hook 279 14 none] [target_fps_float_bits lunar_fps_core 32 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 7|3r6 48r36 49r32
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 7|3w10 48r40 49r36
+X 3 interfac.ads
+47K9*Interfaces 247e15 7|4w6 4r36 5r6 5r36
+65I9*Integer_32<integer> 7|73r46 74r11 285r18 287r18
+81M9*Unsigned_8 7|85r46 86r11
+84M9*Unsigned_16 7|61r46 62r11
+92M9*Unsigned_32 7|19r39 20r39 51r48 67r46 68r11 91r55 94r18 167r26 168r26
+. 178r29 179r29 254r28
+95M9*Unsigned_64 7|49r58 351r51
+X 4 i-c.ads
+33K20*C 605e17 7|5w17 5r47
+92M9*size_t 7|113r32 119r32 215r24 223r24
+X 5 lunar_config.ads
+6K9*Lunar_Config 171e17 6|3w6 3r24
+12R9*Mod_Config 133e14 6|14r44 7|163r41 283r18 352r27 400r44
+85b7*Enable_Costume_Unlock{boolean} 7|295r37 301r18 384r14 405r37
+90b7*Enable_FPS_Unlock{boolean} 7|165r17 390r14
+91i7*Target_FPS{10|40I12} 7|166r19 391r22
+92b7*Enable_Cloth_Stabilize{boolean} 7|165r48 390r45
+107b7*Enable_Nightmare_Unlock{boolean} 7|296r34 387r14 406r34
+X 6 lunar_extras_hook.ads
+5K9*Lunar_Extras_Hook 16l5 16e22 7|13b14 410l5 410t22
+11U14*Install_Extras_Hooks 7|349b14 398l8 398t28
+14U14*Sync_Extras_Hot_Config 14>38 7|400b14 408l8 408t30
+14r38 Cfg{5|12R9} 7|400b38 405r33 406r30 407r28
+X 7 lunar_extras_hook.adb
+18i4 RVA_Unlock_Jump_Table{18|54I9} 239r53 329r44 369r29
+19m4 RVA_Unlock_Return_True{3|92M9} 258r32 336r32
+20m4 RVA_Unlock_Return_False{3|92M9} 337r47 338r48
+25i4 RVA_Nightmare_Gate1{18|54I9} 127r52
+26i4 RVA_Nightmare_Gate2{18|54I9} 128r52
+29i4 RVA_Dt_Data_1{18|54I9} 181r38 186r51
+30i4 RVA_Dt_Data_2{18|54I9} 182r46 187r51
+31i4 RVA_Cloth_Imm_1{18|54I9} 183r46 188r51
+32i4 RVA_Cloth_Imm_2{18|54I9} 189r51
+33i4 RVA_Cloth_Imm_3{18|54I9} 190r51
+34i4 RVA_Cloth_Imm_4{18|54I9} 191r51
+35i4 RVA_Phys_Hz_Imm{18|54I9} 184r46 192r51
+36i4 RVA_Phys_Dt_Imm{18|54I9} 193r51
+39i4 RVA_MenuSetup_VTable{18|54I9} 374r20
+40i4 Slot_MenuSetup_Update{natural} 374r59
+41i4 Off_MenuSetup_List_Ptr{18|54I9} 305r37
+42i4 Off_MenuSetup_List_Cnt{18|54I9} 306r36
+43i4 MenuSetup_Item_Stride{18|54I9} 314r53
+45P9 MenuSetup_Update_Fn 45>50 48r71 59r27
+45m50 This{12|67M9}
+48V13 To_MenuSetup_Fn[2|23]{45P9} 378s34
+49V13 U64_To_Addr[2|23]{12|67M9} 351s38
+51A9 Jump_Table_Array(3|92M9)<integer> 58r27
+53m4 G_Image_Base{12|67M9} 127r37 128r37 181r23 182r31 183r31 184r31 186r36
+. 187r36 188r36 189r36 190r36 191r36 192r36 193r36 239r38 364m7
+54b4 G_Installed{boolean} 135r14 172r14 243r14 355r10 381m7 402r14
+55b4 G_Unlock_Applied{boolean} 243r43 270m7
+56b4 G_Nightmare_Applied{boolean} 135r43 152m10
+57i4 G_Cloth_FPS_Applied{10|40I12} 172r48 178r70 179r67 194m13
+58a4 G_Orig_Jump_Table{51A9} 260r32 368m10
+59p4 G_Orig_MenuSetup_Upd{45P9} 289r10 299r7 378m10
+61V13 Read_U16{3|84M9} 61b13 61>23 65l8 65t16 141s13 331s38
+61m23 Addr{12|67M9} 62r39
+62m7 V{3|84M9} 64r14
+67V13 Read_U32{3|92M9} 67b13 67>23 71l8 71t16 141s52 181s13 182s21 183s21
+. 184s21 336s10 337s17 338s17 369s12
+67m23 Addr{12|67M9} 68r39
+68m7 V{3|92M9} 70r14
+73V13 Read_I32{3|65I9} 73b13 73>23 77l8 77t16 306s19 315s21
+73m23 Addr{12|67M9} 74r38
+74i7 V{3|65I9} 76r14
+79V13 Read_Addr{12|67M9} 79b13 79>24 83l8 83t17 305s19
+79m24 Addr{12|67M9} 80r35
+80m7 V{12|67M9} 82r14
+85U14 Write_U8 85b14 85>24 85>40 89l8 89t16 117s10 319s13 320s13
+85m24 Addr{12|67M9} 86r38
+85m40 Val{3|81M9} 88r12
+86m7 V{3|81M9} 88m7
+91V13 Patch_U32_Safe{boolean} 91b13 91>29 91>45 104l8 104t22 186s20 187s20
+. 188s20 189s20 190s20 191s20 192s20 193s20
+91m29 Addr{12|67M9} 94r46 96r26 100r26
+91m45 New_Val{3|92M9} 99r17
+92m7 Old_Prot{11|13M9} 96m51 96r51 100r35
+93m7 Dummy{11|13M9} 100m45 100r45
+94m7 Target{3|92M9} 99m7
+106V13 Patch_Bytes_Safe{boolean} 106b13 106>31 106>47 123l8 123t24 144s17
+. 145s17 147s17 148s17
+106m31 Addr{12|67M9} 113r26 117r20 119r26
+106a47 Data{10|21A9} 110r10 113r40 116r21 117r47 117r53 119r40
+107m7 Old_Prot{11|13M9} 113m70 113r70 119r54
+108m7 Dummy{11|13M9} 119m64 119r64
+116i11 I{integer} 117r43 117r66
+126U14 Sync_Nightmare_Unlock 126b14 126>37 160l8 160t29 296s7 388s10 406s7
+126b37 Enable{boolean} 135r34 140r10 152r33 155r19
+127m7 G1_Addr{12|67M9} 141r23 144r35 147r35
+128m7 G2_Addr{12|67M9} 141r62 145r35 148r35
+129a7 Orig_G1{10|21A9} 147r44
+130a7 Pat_G1{10|21A9} 144r44
+131a7 Orig_G2{10|21A9} 148r44
+132a7 Pat_G2{10|21A9} 145r44
+133b7 Ok1{boolean} 144m10 147m10 151r10
+133b12 Ok2{boolean} 145m10 148m10 151r23
+163U14 Sync_Cloth_Timestep 163b14 163>35 202l8 202t27 297s7 393s10 407s7
+163r35 Cfg{5|12R9} 165r13 165r44 166r15
+164i7 Desired_FPS{10|40I12} 167r67 168r64 172r34 194r36 196r40
+167m7 Dt_Bits{3|92M9} 186r66 187r66 188r68 189r68 190r68 191r68 193r68
+168m7 Hz_Bits{3|92M9} 192r68
+169b7 Ign{boolean} 170r28 186m13 187m13 188m13 189m13 190m13 191m13 192m13
+. 193m13
+178m10 Prev_Dt{3|92M9} 181r55 182r63 183r65
+179m10 Prev_Hz{3|92M9} 184r65
+204V13 Patch_Direct_Slot{boolean} 204b13 205>7 206>7 207<7 228l8 228t25 373s10
+205m7 Slot_Addr{12|67M9} 211r42 215r13 223r13
+206m7 Replacement{12|67M9} 220r19
+207m7 Original{12|67M9} 213m7
+209m7 Old_Prot{11|13M9} 215m67 215r67 223r51
+210m7 Dummy{11|13M9} 223m61 223r61
+211m7 Slot_Val{12|67M9} 213r19 220m7
+233V13 Is_Progression_Unlock_Case{boolean} 233b13 233>41 252s13 317s42
+233i41 Case_Idx{natural} 234r7 235r15 236r15
+238U14 Sync_Progression_Unlocks 238b14 238>40 277l8 277t32 295s7 385s10 405s7
+238b40 Enable{boolean} 243r34 257r19 270r27 273r16
+239m7 JT_Addr{12|67M9} 247r26 255r34 266r26
+240m7 Old_Prot{11|13M9} 247m59 247r59 266r43
+241m7 Dummy{11|13M9} 266m53 266r53
+251i11 I{integer} 252r41 255r60 260r51
+254m16 Entry_Val{3|92M9} 258m19 260m19
+279U14 Hooked_MenuSetup_Update 279>39 282b14 326l8 326t31 375r13
+279m39 This{12|67M9} 282b39 299r29 301r48 305r30 306r29
+283r7 Cfg{5|12R9} 294m7 295r33 296r30 297r28 301r14
+284m7 List_Ptr{12|67M9} 305m7 308r10 314r21
+285i7 Count{3|65I9} 306m7 308r42 308r61 313r30
+286m7 Item{12|67M9} 314m10 315r31 319r23 320r23
+287i7 Cond_Ty{3|65I9} 315m10 316r13 316r35 317r22 317r79
+313i11 I{integer} 314r48
+328V13 Verify_Fingerprints{boolean} 328b13 328>34 347l8 347t27 359s14
+328m34 Base{12|67M9} 329r37 331r10 331r48
+329m7 JT_Addr{12|67M9} 336r20 337r27 338r27
+350m7 HMod{11|11M9} 351r64 355r30
+351m7 Base{12|67M9} 359r35 364r23 369r22 374r13
+352r7 Cfg{5|12R9} 384r10 387r10 390r10 390r41 391r18 393r31
+353m7 Orig_Ptr{12|67M9} 376m13 376r13 378r51
+367i11 I{integer} 368r29 369r69
+X 8 lunar_fps_core.ads
+6K9*Lunar_FPS_Core 7|9w6 9r35 8|35e19
+28V13*Stabilized_Cloth_Dt_Bits{3|92M9} 7|167s41 178s44
+32V13*Target_FPS_Float_Bits{3|92M9} 7|168s41 179s44
+X 9 lunar_hook_state.ads
+7K9*Lunar_Hook_State 7|11w6 11r35 9|40e21
+21V13*Current_Config{5|12R9} 7|294s14 352s41
+22U14*Maybe_Reload_Config 7|293s7
+35U14*Log_Line 7|153s10 195s13 271s7 360s10 397s10
+X 10 lunar_types.ads
+5K9*Lunar_Types 7|8w6 8r35 10|145e16
+21A9*Byte_Array(3|81M9)<integer> 7|106r54 129r26 130r26 131r26 132r26
+40I12*FPS_Target_Range{natural} 7|57r27 164r30
+X 11 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 7|10w6 10r35 11|275e20
+11M9*Win_HModule<3|95M9> 7|350r27
+13M9*Win_DWORD<3|92M9> 7|92r26 93r26 107r26 108r26 209r26 210r26 240r26 241r26
+14I9*Win_BOOL<3|65I9>
+19m4*Null_Module{11M9} 7|355r37
+21m4*PAGE_READWRITE{13M9} 7|96r35 113r54 215r51 247r43
+44V13*GetModuleHandleA{11M9} 7|350s42
+58V13*VirtualProtect{14I9} 7|96s10 100s10 113s10 119s10 214s10 222s10 247s10
+. 266s10
+X 12 system.ads
+37K9*System 7|6w6 6r36 7r6 7r36 12|214e11
+67M9*Address 7|45r57 48r62 49r71 53r27 61r30 67r30 73r30 79r31 79r47 80r11
+. 85r31 91r36 106r38 127r26 128r26 205r21 206r21 207r25 211r18 215r32 223r32
+. 239r27 279r46 282r46 284r18 286r18 328r41 329r26 351r27 353r18
+69m4*Null_Address{67M9} 7|53r38 301r55 308r21 331r17 350r60
+81V14*"="{boolean} 7|301r53 308r19 331r15
+X 18 s-stoele.ads
+43K16*Storage_Elements 7|7w13 7r43 18|104e28
+54I9*Storage_Offset<long_long_integer> 7|18r39 25r39 26r39 29r39 30r39 31r39
+. 32r39 33r39 34r39 35r39 36r39 39r39 41r39 42r39 43r39 117r27 255r44 314r32
+. 369r53 374r43
+74V14*"+"{12|67M9} 7|117r25 127r50 128r50 181r36 182r44 183r44 184r44 186r49
+. 187r49 188r49 189r49 190r49 191r49 192r49 193r49 239r51 255r42 305r35 306r34
+. 314r30 315r36 319r28 320r28 329r42 337r35 338r35 369r27 369r51 374r18 374r41
+

@@ -1,0 +1,406 @@
+V "GNAT Lib v16"
+A -O2
+A -gnatA
+A -gnat2022
+A -gnatwa
+A -gnatp
+A -ffile-prefix-map=src=.
+A -fdebug-prefix-map=src=.
+A -mtune=generic
+A -march=x86-64
+P SL SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U lunar_warp_hook%b	lunar_warp_hook.adb	b96429be NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+W lunar_hook_state%s	lunar_hook_state.adb	lunar_hook_state.ali
+W lunar_telemetry%s	lunar_telemetry.adb	lunar_telemetry.ali
+W lunar_warp_core%s	lunar_warp_core.adb	lunar_warp_core.ali
+W lunar_win32_ffi%s	lunar_win32_ffi.adb	lunar_win32_ffi.ali
+W lunar_xaudio_hook%s	lunar_xaudio_hook.adb	lunar_xaudio_hook.ali
+W system%s		system.ads		system.ali
+Z system.fat_lflt%s	s-fatlfl.ads		s-fatlfl.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U lunar_warp_hook%s	lunar_warp_hook.ads	de90d0bc EE NE OO PK
+
+D ada.ads		20260430083320 76789da1 ada%s
+D a-unccon.ads		20260430083320 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260430083320 9111f9c1 interfaces%s
+D i-c.ads		20260430083320 dbdd3be7 interfaces.c%s
+D lunar_config.ads	20261227230404 82c27e18 lunar_config%s
+D lunar_hook_state.ads	20261226213920 e036d059 lunar_hook_state%s
+D lunar_telemetry.ads	20261226185358 84966f46 lunar_telemetry%s
+D lunar_telemetry_core.ads  20261227230734 16514ccd lunar_telemetry_core%s
+D lunar_types.ads	20261227230828 c42d6224 lunar_types%s
+D lunar_warp_core.ads	20261226212610 9a7dfc02 lunar_warp_core%s
+D lunar_warp_hook.ads	20261226212706 de90d0bc lunar_warp_hook%s
+D lunar_warp_hook.adb	20261226214016 e66ff7d1 lunar_warp_hook%b
+D lunar_win32_ffi.ads	20261226213920 b0065c35 lunar_win32_ffi%s
+D lunar_xaudio_hook.ads	20261226214016 ce42ceb4 lunar_xaudio_hook%s
+D system.ads		20260430083320 898beeee system%s
+D s-exctab.ads		20260430083320 91bef6ef system.exception_table%s
+D s-fatgen.ads		20260430083320 d28c6cfe system.fat_gen%s
+D s-fatlfl.ads		20260430083320 378cba9f system.fat_lflt%s
+D s-imagei.ads		20260430083320 11a376a2 system.image_i%s
+D s-imageu.ads		20260430083320 95851461 system.image_u%s
+D s-imgint.ads		20260430083320 86836590 system.img_int%s
+D s-imguns.ads		20260430083320 34f2a7d6 system.img_uns%s
+D s-parame.ads		20260430083320 a1aeab5c system.parameters%s
+D s-secsta.ads		20260430083320 578279f5 system.secondary_stack%s
+D s-stalib.ads		20260430083320 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260430083320 ccded4e8 system.storage_elements%s
+D s-unstyp.ads		20260430083320 fa2a7f59 system.unsigned_types%s
+D d:\projects\game_mods\fatalframelunar\gnat.adc  20261224001704 00000000
+G a e
+G c Z s b [install_warp_hook lunar_warp_hook 7 14 none]
+G c Z s b [shutdown_warp_hook lunar_warp_hook 10 14 none]
+G c Z b b [to_rm_update lunar_warp_hook 77 13 none]
+G c Z b b [to_req_change lunar_warp_hook 78 13 none]
+G c Z b b [to_door_lock lunar_warp_hook 79 13 none]
+G c Z b b [to_pc_set_pos lunar_warp_hook 80 13 none]
+G c Z b b [to_cam_reset lunar_warp_hook 81 13 none]
+G c Z b b [u64_to_addr lunar_warp_hook 82 13 none]
+G c Z b b [vec3_f32IP lunar_warp_hook 64 9 none]
+G c Z b b [is_plausible_ptr lunar_warp_hook 95 13 none]
+G c Z b b [read_u8 lunar_warp_hook 101 13 none]
+G c Z b b [read_u32 lunar_warp_hook 107 13 none]
+G c Z b b [read_i32 lunar_warp_hook 113 13 none]
+G c Z b b [read_f32 lunar_warp_hook 119 13 none]
+G c Z b b [read_addr lunar_warp_hook 125 13 none]
+G c Z b b [clamp_float_to_mm lunar_warp_hook 131 13 none]
+G c Z b b [resolve_active_room lunar_warp_hook 148 13 none]
+G c Z b b [count_room_doors lunar_warp_hook 166 13 none]
+G c Z b b [unlock_current_room_doors lunar_warp_hook 182 13 none]
+G c Z b b [read_live_room_id lunar_warp_hook 201 13 none]
+G c Z b b [resolve_player lunar_warp_hook 224 13 none]
+G c Z b b [hooked_roommanager_update lunar_warp_hook 242 14 none]
+G c Z b b [patch_vtable_slot_safe lunar_warp_hook 414 13 none]
+G c Z b b [init_shared_memory lunar_warp_hook 435 14 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [getmodulehandlea lunar_win32_ffi 44 13 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [createfilemappingw_sys lunar_win32_ffi 230 13 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [mapviewoffile_sys lunar_win32_ffi 239 13 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [install_warp_hook lunar_warp_hook 7 14 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [shutdown_warp_hook lunar_warp_hook 10 14 none] [unmapviewoffile_sys lunar_win32_ffi 247 13 none]
+G r c none [shutdown_warp_hook lunar_warp_hook 10 14 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+G r c none [read_live_room_id lunar_warp_hook 201 13 none] [is_valid_room_id lunar_warp_core 64 13 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [is_valid_room_id lunar_warp_core 64 13 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [record_patch_status lunar_telemetry 42 14 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [is_valid_position_mm lunar_warp_core 79 13 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [update_live_room_id lunar_hook_state 29 14 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [sync_reactive_reverb lunar_xaudio_hook 14 14 none]
+G r c none [hooked_roommanager_update lunar_warp_hook 242 14 none] [gettickcount64 lunar_win32_ffi 102 13 none]
+G r c none [patch_vtable_slot_safe lunar_warp_hook 414 13 none] [virtualprotect lunar_win32_ffi 58 13 none]
+G r c none [init_shared_memory lunar_warp_hook 435 14 none] [to_wide_c lunar_win32_ffi 273 13 none]
+G r c none [init_shared_memory lunar_warp_hook 435 14 none] [createfilemappingw_sys lunar_win32_ffi 230 13 none]
+G r c none [init_shared_memory lunar_warp_hook 435 14 none] [log_line lunar_hook_state 35 14 none]
+G r c none [init_shared_memory lunar_warp_hook 435 14 none] [mapviewoffile_sys lunar_win32_ffi 239 13 none]
+G r c none [init_shared_memory lunar_warp_hook 435 14 none] [closehandle_sys lunar_win32_ffi 225 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 12|3r6 77r33 78r34 79r33 80r34 81r33 82r32
+X 2 a-unccon.ads
+23v14*Unchecked_Conversion 12|3w10 77r37 78r38 79r37 80r38 81r37 82r36
+X 3 interfac.ads
+47K9*Interfaces 247e15 12|4w6 4r35 5r6 5r35 65r17 119r46 120r11 131r36 329r39
+. 330r39 331r39
+65I9*Integer_32<integer> 12|55r20 71r16 113r46 114r11 131r65 141r17 314r39
+. 315r39 316r39 355r49 356r49 357r49
+81M9*Unsigned_8 12|56r20 56r39 61r36 101r45 102r11 280r45
+92M9*Unsigned_32 12|54r20 61r16 93r27 107r46 108r11 166r58 168r14 182r46
+. 185r18 201r58 203r18 207r31 208r31 253r31 255r31 256r31 262r34 263r25 264r25
+. 268r40 289r74 292r50 306r66 309r39
+95M9*Unsigned_64 12|82r58 92r27 246r16 486r36
+159V13*Shift_Right{92M9} 12|208s46
+X 4 i-c.ads
+33K20*C 605e17 12|5w17 5r46 65r28 119r57 120r22 131r47 329r50 330r50 331r50
+92M9*size_t
+101F9*C_float<float> 12|65r30 119r59 120r24 131r49 329r52 330r52 331r52
+246E9*wchar_t<wide_character>
+262A9*wchar_array(246E9)<92M9> 12|436r27
+X 6 lunar_hook_state.ads
+7K9*Lunar_Hook_State 40e21 12|10w6 10r35
+29U14*Update_Live_Room_ID 12|375s13
+35U14*Log_Line 12|289s34 306s25 354s37 449s10 465s10 502s13 517s13 541s16
+. 544s13 549s10
+X 7 lunar_telemetry.ads
+8K9*Lunar_Telemetry 49e20 12|11w6 11r35
+42U14*Record_Patch_Status 12|290s34 307s25
+X 10 lunar_warp_core.ads
+5K9*Lunar_Warp_Core 132e20 12|8w6 8r35
+7m4*Warp_Bridge_Magic{3|92M9} 12|382r43 473r31
+8m4*Warp_Bridge_Version{3|92M9} 12|383r43 474r31
+12m4*Warp_Cmd_Room{3|92M9} 12|266r28
+13m4*Warp_Cmd_Unlock_Doors{3|92M9} 12|300r31
+14m4*Warp_Cmd_Set_Pos{3|92M9} 12|312r31
+17m4*Warp_Res_Idle{3|92M9} 12|364r29
+18m4*Warp_Res_OK{3|92M9} 12|287r41 305r32 352r44
+19m4*Warp_Res_Busy{3|92M9} 12|273r35 321r35
+20m4*Warp_Res_Same_Room{3|92M9} 12|277r35
+21m4*Warp_Res_Invalid_Room{3|92M9} 12|275r35 294r41
+22m4*Warp_Res_Not_In_Game{3|92M9} 12|263r40 271r35 302r32 319r35
+23m4*Warp_Res_Invalid_Pos{3|92M9} 12|323r35
+27i4*Max_Coord_Abs_MM{3|65I9} 12|136r29 137r17 138r30 139r18
+28i4*Max_Door_Walk_Steps{natural} 12|174r24 191r24
+64V13*Is_Valid_Room_ID{boolean} 12|210s16 217s13 274s35 284s37
+79V13*Is_Valid_Position_MM{boolean} 12|322s35
+99R9*Warp_Bridge_Block 130e6 12|250r22 470r19 535r31 558r22
+100m7*Magic{3|92M9} 12|382m23 473m17
+101m7*Version{3|92M9} 12|383m23 474m17
+102m7*Heartbeat_Ms{3|95M9} 12|399m23
+103m7*In_Game{3|92M9} 12|385m23 560m20
+104m7*Transition_Busy{3|92M9} 12|386m23
+105m7*Current_Room_ID{3|92M9} 12|387m23
+106m7*Previous_Room_ID{3|92M9} 12|388m23
+107m7*Door_Count{3|92M9} 12|389m23
+108m7*Hook_Ready{3|92M9} 12|384m23 475m17 538m29 561m20
+109i7*Pos_X_MM{3|65I9} 12|391m26 395m26
+110i7*Pos_Y_MM{3|65I9} 12|392m26 396m26
+111i7*Pos_Z_MM{3|65I9} 12|393m26 397m26
+114m7*Cmd_Seq{3|92M9} 12|255r53
+115m7*Cmd_Type{3|92M9} 12|262r56
+116m7*Target_Room_ID{3|92M9} 12|268r62
+117i7*Target_X_MM{3|65I9} 12|314r60
+118i7*Target_Y_MM{3|65I9} 12|315r60
+119i7*Target_Z_MM{3|65I9} 12|316r60
+121m7*Ack_Seq{3|92M9} 12|256r53 369m26
+122m7*Last_Result_Code{3|92M9} 12|367m26
+123m7*Last_Result_Value{3|92M9} 12|368m26
+X 11 lunar_warp_hook.ads
+3K9*Lunar_Warp_Hook 12l5 12e20 12|14b14 572l5 572t20
+7U14*Install_Warp_Hook 12|479b14 550l8 550t25
+10U14*Shutdown_Warp_Hook 12|552b14 570l8 570t26
+X 12 lunar_warp_hook.adb
+18i4 RVA_RoomMgr_VTable_Slot9{26|54I9} 523r57
+19i4 RVA_RoomMgr_Slot9_Thunk{26|54I9} 525r57
+22i4 RVA_Request_Room_Change{26|54I9} 492r56
+25i4 RVA_Door_Set_Locked{26|54I9} 508r57
+28i4 RVA_Global_Player_Ptr{26|54I9} 234r41
+29i4 RVA_Global_Room_Ptr{26|54I9} 159r42
+30i4 RVA_Global_Alt_Room_Ptr{26|54I9} 155r42
+33i4 Off_RM_Player_Ptr{26|54I9} 228r36
+34i4 Off_RM_Transition_State{26|54I9} 254r60
+35i4 Off_RM_Current_Room{26|54I9} 216r39
+37i4 Off_Room_ID_Packed{26|54I9} 207r67
+38i4 Off_Room_Kind{26|54I9} 156r62
+39i4 Off_Room_Door_Head{26|54I9} 173r37 190r37
+40i4 Off_Door_Next{26|54I9} 177r36 196r36
+42i4 Off_Pc_Pos_X{26|54I9} 391r76
+43i4 Off_Pc_Pos_Y{26|54I9} 392r76
+44i4 Off_Pc_Pos_Z{26|54I9} 393r76
+45i4 Off_Pc_Follow_Cam{26|54I9} 338r64
+46i4 Off_Pc_VTable_SetPos{26|54I9} 335r64
+47i4 Off_Cam_VTable_Reset{26|54I9} 345r76
+49P9 RoomMgr_Update_Fn 49>48 77r68 86r27
+49m48 This{15|67M9}
+52P9 Request_Room_Change_Fn(3|81M9) 53>7 54>7 55>7 56>7 78r69 87r27
+53m7 This{15|67M9}
+54m7 Room_ID{3|92M9}
+55i7 Spawn_Mode{3|65I9}
+56m7 With_Fade{3|81M9}
+59P9 Door_Set_Locked_Fn(3|81M9) 60>7 61>7 79r68 88r27
+60m7 Door{15|67M9}
+61m7 Locked{3|92M9}
+64R9 Vec3_F32 66e15 70r23 328r48
+65f7*X{4|101F9} 329m34
+65f10*Y{4|101F9} 330m34
+65f13*Z{4|101F9} 331m34
+68P9 Pc_Set_Pos_Fn 69>7 70^7 71>7 80r69
+69m7 Player{15|67M9}
+70p7 Pos(64R9)
+71i7 Flag{3|65I9}
+74P9 Cam_Reset_Fn 74>43 81r68
+74m43 Cam{15|67M9}
+77V13 To_RM_Update[2|23]{49P9} 532s36
+78V13 To_Req_Change[2|23]{52P9} 500s34
+79V13 To_Door_Lock[2|23]{59P9} 515s34
+80V13 To_Pc_Set_Pos[2|23]{68P9} 337s37
+81V13 To_Cam_Reset[2|23]{74P9} 347s49
+82V13 U64_To_Addr[2|23]{15|67M9} 486s23
+84m4 G_Image_Base{15|67M9} 152r10 155r27 159r27 233r10 234r26 486m7 492r41
+. 508r42 523r42 525r42
+85b4 G_Installed{boolean} 482r10 485m7
+86p4 G_Orig_RM_Update{49P9} 404r10 405r10 409r13 410r13 532m16
+87p4 G_Req_Room_Change{52P9} 270r58 281r33 500m13
+88p4 G_Door_Set_Locked{59P9} 187r50 193r13 515m13
+90m4 G_Map_Handle{13|10M9} 441m7 448r10 453r24 460r57 463m13 566r10 567r34
+. 568m10
+91m4 G_Map_View{15|67M9} 248r10 251r31 438r10 452m7 458r10 470r53 533r19
+. 536r40 556r10 558r56 563r38 564m10
+92m4 G_Last_Status_Ms{3|95M9} 380r46 381m16
+93m4 G_Prev_Room_ID{3|92M9} 285m37 388r43
+95V13 Is_Plausible_Ptr{boolean} 95b13 95>31 99l8 99t24 156s10 160s10 170s14
+. 175s24 187s14 192s24 205s10 215s10 227s10 229s13 235s13 248s46 334s34 336s37
+. 339s40 344s46 346s49
+95m31 P{15|67M9} 96r51
+96m7 V{26|92M9} 98r14 98r42
+101V13 Read_U8{3|81M9} 101b13 101>22 105l8 105t15 494s13 495s21 496s21 497s21
+. 498s21 510s13 511s21 512s21 513s21
+101m22 Addr{15|67M9} 102r38
+102m7 V{3|81M9} 104r14
+107V13 Read_U32{3|92M9} 107b13 107>23 111l8 111t16 207s46 216s19
+107m23 Addr{15|67M9} 108r39
+108m7 V{3|92M9} 110r14
+113V13 Read_I32{3|65I9} 113b13 113>23 117l8 117t16 156s44 254s43
+113m23 Addr{15|67M9} 114r38
+114i7 V{3|65I9} 116r14
+119V13 Read_F32{4|101F9} 119b13 119>23 123l8 123t16 391s57 392s57 393s57
+119m23 Addr{15|67M9} 120r48
+120f7 V{4|101F9} 122r14
+125V13 Read_Addr{15|67M9} 125b13 125>24 129l8 129t17 155s16 159s16 173s15
+. 177s18 190s15 196s18 228s15 234s15 326s60 335s44 338s44 341s72 345s56 524s42
+125m24 Addr{15|67M9} 126r35
+126m7 V{15|67M9} 128r14
+131V13 Clamp_Float_To_MM{3|65I9} 131b13 131>32 146l8 146t25 391s38 392s38
+. 393s38
+131f32 F{4|101F9} 132r46
+132f7 V{long_float} 134r14 136r13 138r13 141r29
+148V13 Resolve_Active_Room{15|67M9} 148b13 164l8 164t27 183s38 202s38 389s61
+149m7 Alt_P{15|67M9} 155m7 156r28 156r54 157r17
+150m7 Pri_P{15|67M9} 159m7 160r28 161r17
+166V13 Count_Room_Doors{3|92M9} 166b13 166>31 180l8 180t24 389s43
+166m31 Room_Ptr{15|67M9} 170r32 173r26
+167m7 Door{15|67M9} 173m7 175r42 177m10 177r29
+168m7 Cnt{3|92M9} 176m10 176r17 179r14
+174i11 Step{integer}
+182V13 Unlock_Current_Room_Doors{3|92M9} 182b13 199l8 199t33 304s32
+183m7 Room_Ptr{15|67M9} 187r32 190r26
+184m7 Door{15|67M9} 190m7 192r42 193r32 196m10 196r29
+185m7 Unlocked{3|92M9} 194m13 194r25 198r14
+191i11 Step{integer}
+201V13 Read_Live_Room_ID{3|92M9} 201b13 201>32 222l8 222t25 253s46
+201m32 RM_This{15|67M9} 215r28 216r29
+202m7 Room_Ptr{15|67M9} 205r28 207r56
+203m7 RM_ID{3|92M9} 216m10 217r31 218r20
+207m13 Packed{3|92M9} 208r59
+208m13 ID{3|92M9} 210r34 211r23
+224V13 Resolve_Player{15|67M9} 224b13 224>29 240l8 240t22 252s42
+224m29 RM_This{15|67M9} 227r28 228r26
+225m7 P{15|67M9} 228m10 229r31 230r20 234m10 235r31 236r20
+242U14 Hooked_RoomManager_Update 242>41 245b14 412l8 412t33 530r27
+242m41 This{15|67M9} 245b41 248r64 252r58 253r65 254r53 281r52 405r28 410r31
+246m7 Now_Ms{3|95M9} 379m13 380r37 381r36 399r39
+250r13 Bridge{10|99R9} 255r46 256r46 262r49 268r55 314r53 315r53 316r53 367m19
+. 368m19 369m19 382m16 383m16 384m16 385m16 386m16 387m16 388m16 389m16 391m19
+. 392m19 393m19 395m19 396m19 397m19 399m16
+252m13 Player{15|67M9} 270r28 301r25 318r28 326r71 337r61 338r55 385r47 390r19
+. 391r67 392r67 393r67
+253m13 Cur_ID{3|92M9} 276r31 284r55 285r55 353r44 375r34 387r43
+254b13 Busy{boolean} 272r31 320r31 386r47
+255m13 Seq{3|92M9} 260r16 369r47
+256m13 Ack{3|92M9} 260r23
+257b13 Force_Status{boolean} 370m19 380r16
+262m19 Cmd{3|92M9} 266r22 300r25 312r25
+263m19 Res{3|92M9} 271m28 273m28 275m28 277m28 287m34 294m34 302m25 305m25
+. 319m28 321m28 323m28 352m37 364m22 367r47
+264m19 Val{3|92M9} 288m34 304m25 306r85 309r58 353m37 368r47
+268m25 Tgt{3|92M9} 274r53 276r40 281r58 288r41 289r93 292r69
+280m31 Ok{3|81M9} 283r34
+314i25 TX{3|65I9} 322r57 329r61 355r67
+315i25 TY{3|65I9} 322r61 330r61 356r67
+316i25 TZ{3|65I9} 322r65 331r61 357r67
+326m31 VTable{15|67M9} 334r52 335r55
+327m31 Set_Fn{15|67M9} 335m34 336r55 337r52
+328r31 Vec{64R9} 337m69 337r69
+332m31 Cam{15|67M9} 338m37 339r58 341r83 347r72
+341m43 Cam_VT{15|67M9} 344r64 345r67
+342m43 Rst_Fn{15|67M9} 345m46 346r67 347r63
+414V13 Patch_VTable_Slot_Safe{boolean} 414b13 415>7 416>7 417<7 433l8 433t30
+. 529s16
+415m7 Slot_Addr{15|67M9} 421r42 424r26 429r26
+416m7 Replacement{15|67M9} 428r19
+417m7 Original{15|67M9} 423m7 427m7
+419m7 Old_Prot{13|13M9} 424m56 424r56 429r40
+420m7 Dummy{13|13M9} 429m50 429r50
+421m7 Slot_Val{15|67M9} 427r19 428m7
+435U14 Init_Shared_Memory 435b14 477l8 477t26 488s7
+436a7 Map_Name{4|262A9} 447r25
+460i13 Ign{13|14I9} 461r34
+470r10 Bridge{10|99R9} 472m10 473m10 474m10 475m10
+480m7 Main_Mod{13|11M9} 482r30 486r49
+492m10 Req_Addr{15|67M9} 494r22 495r30 496r30 497r30 498r30 500r49
+508m10 Door_Addr{15|67M9} 510r22 511r30 512r30 513r30 515r48
+523m10 Slot_Addr{15|67M9} 524r53 530r16
+524m10 Cur_Val{15|67M9} 528r13
+525m10 Exp_Thunk{15|67M9} 528r23
+526m10 Orig_Fn{15|67M9} 530m62 530r62 532r50
+535r22 Bridge{10|99R9} 538m22
+553i7 Ign{13|14I9} 554r28 563m10 567m10
+558r13 Bridge{10|99R9} 560m13 561m13
+X 13 lunar_win32_ffi.ads
+7K9*Lunar_Win32_FFI 12|9w6 9r35 13|275e20
+10M9*Win_Handle<3|95M9> 12|90r27
+11M9*Win_HModule<3|95M9> 12|480r27
+13M9*Win_DWORD<3|92M9> 12|419r26 420r26
+14I9*Win_BOOL<3|65I9> 12|460r28 553r13
+18m4*Null_Handle{10M9} 12|90r41 448r25 463r29 566r26 568r26
+19m4*Null_Module{11M9} 12|482r41
+21m4*PAGE_READWRITE{13M9} 12|424r40 444r25
+44V13*GetModuleHandleA{11M9} 12|480s42
+58V13*VirtualProtect{14I9} 12|424s10 429s10
+102V13*GetTickCount64{3|95M9} 12|379s23
+163m4*INVALID_HANDLE_VALUE{10M9} 12|442r25
+225V13*CloseHandle_Sys{14I9} 12|460s40 567s17
+228m4*FILE_MAP_ALL_ACCESS{13M9} 12|454r24
+230V13*CreateFileMappingW_Sys{10M9} 12|441s23
+231m7 HFile{10M9} 12|442r10
+232m7 Sec_Attrs{15|67M9} 12|443r10
+233m7 Protect{13M9} 12|444r10
+234m7 Max_Size_Hi{13M9} 12|445r10
+235m7 Max_Size_Lo{13M9} 12|446r10
+236a7 Name{4|262A9} 12|447r10
+239V13*MapViewOfFile_Sys{15|67M9} 12|452s21
+240m7 HMap{10M9} 12|453r10
+241m7 Access_Flg{13M9} 12|454r10
+242m7 Offset_Hi{13M9} 12|455r10
+243m7 Offset_Lo{13M9} 12|456r10
+244m7 Num_Bytes{4|92M9} 12|457r10
+247V13*UnmapViewOfFile_Sys{14I9} 12|563s17
+273V13*To_Wide_C{4|262A9} 12|436s42
+X 14 lunar_xaudio_hook.ads
+3K9*Lunar_XAudio_Hook 12|12w6 12r35 14|16e22
+14U14*Sync_Reactive_Reverb 12|376s13
+X 15 system.ads
+37K9*System 12|6w6 6r35 7r6 7r35 15|214e11
+67M9*Address 12|49r55 53r20 60r16 69r16 74r49 77r59 78r60 79r59 80r60 81r59
+. 82r71 84r27 91r27 95r35 101r29 107r30 113r30 119r30 125r31 125r47 126r11
+. 148r40 149r15 150r15 166r42 167r14 183r27 184r18 201r42 202r27 224r39 224r55
+. 225r11 242r48 245r48 252r31 326r49 327r40 332r40 341r61 342r52 415r21 416r21
+. 417r25 421r18 492r30 508r31 523r31 524r31 525r31 526r22
+69m4*Null_Address{67M9} 12|84r38 91r38 152r25 153r17 163r14 225r22 233r26
+. 239r14 248r24 270r37 301r34 318r37 385r57 390r29 423r19 438r24 443r25 458r23
+. 480r60 526r33 533r33 556r24 564r24
+81V14*"="{boolean} 12|152r23 233r23 248r21 270r35 301r32 318r35 385r54 390r26
+. 438r21 458r21 528r21 533r30 556r21
+X 26 s-stoele.ads
+43K16*Storage_Elements 12|7w13 7r42 26|104e28
+54I9*Storage_Offset<long_long_integer> 12|18r40 19r40 22r40 25r40 28r40 29r40
+. 30r40 33r40 34r40 35r40 37r40 38r40 39r40 40r40 42r40 43r40 44r40 45r40
+. 46r40 47r40
+74V14*"+"{15|67M9} 12|155r40 156r60 159r40 173r35 177r34 190r35 196r34 207r65
+. 216r37 228r34 234r39 254r58 335r62 338r62 345r74 391r74 392r74 393r74 492r54
+. 494r31 495r39 496r39 497r39 498r39 508r55 510r32 511r40 512r40 513r40 523r55
+. 525r55
+92M9*Integer_Address 12|96r20
+100V13*To_Integer{92M9} 12|96s39
+
